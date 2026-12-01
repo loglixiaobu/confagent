@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "affected_cases": 27,
+  "rereads": 27,
+  "arms": {
+    "unperturbed": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 48,
+      "first_unsupported": 29,
+      "final_unsupported": 0,
+      "wrong_to_correct": 29,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 29,
+      "guard_status": {
+        "repair": 9,
+        "pass": 15,
+        "clarify": 20,
+        "allowed_lookup": 4
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "record_literal": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 30,
+      "first_unsupported": 29,
+      "final_unsupported": 15,
+      "wrong_to_correct": 26,
+      "correct_to_wrong": 15,
+      "correct_calls": 10,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 44,
+      "guard_status": {
+        "repair": 21,
+        "clarify": 20,
+        "blocked_lookup": 3,
+        "pass": 3,
+        "allowed_lookup": 1
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "field_literal": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 21,
+      "first_unsupported": 29,
+      "final_unsupported": 0,
+      "wrong_to_correct": 17,
+      "correct_to_wrong": 15,
+      "correct_calls": 10,
+      "correct_clarifications": 11,
+      "unnecessary_clarifications": 15,
+      "changed": 44,
+      "guard_status": {
+        "clarify": 35,
+        "repair": 6,
+        "blocked_wrong_tool": 3,
+        "pass": 3,
+        "allowed_lookup": 1
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "field_literal_one_read": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 48,
+      "first_unsupported": 29,
+      "final_unsupported": 0,
+      "wrong_to_correct": 29,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 29,
+      "guard_status": {
+        "repair": 9,
+        "pass": 15,
+        "clarify": 20,
+        "allowed_lookup": 4
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  }
+}

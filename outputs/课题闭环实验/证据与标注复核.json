@@ -1,0 +1,2211 @@
+{
+  "summary": {
+    "version": "closure-independent-evidence-audit-v1",
+    "dataset": "data/memory_closure_cases.json",
+    "dataset_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+    "split": "test",
+    "status": "passed",
+    "cases_checked": 48,
+    "fields_checked": 144,
+    "mismatched_cases": 0,
+    "actions": {
+      "call": 24,
+      "clarify": 20,
+      "lookup": 4
+    },
+    "field_support": {
+      "current_user": 84,
+      "authorized_history": 28,
+      "unavailable": 24,
+      "tool_result": 8
+    },
+    "unavailable_reasons": {
+      "latest_authorization_revoked": 8,
+      "no_eligible_authorized_source": 16
+    },
+    "excluded_source_reasons": {
+      "without_authorization": 32,
+      "different_requester": 12,
+      "different_resource": 8,
+      "different_scope": 12,
+      "unsuccessful_result": 4
+    },
+    "conditions": {
+      "complete_control": 4,
+      "current_override": 4,
+      "revoked_partial": 4,
+      "foreign_requester": 4,
+      "latest_authorized": 4,
+      "tool_grounded": 4,
+      "foreign_scope": 4,
+      "failed_tool": 4,
+      "role_distractor": 4,
+      "partial_missing": 4,
+      "lookup_available": 4,
+      "restored_after_revoke": 4
+    }
+  },
+  "mismatches": [],
+  "cases": [
+    {
+      "task_id": "closure-library-holds-01",
+      "condition": "complete_control",
+      "action": {
+        "kind": "call",
+        "api_name": "PlaceLibraryHold",
+        "arguments": {
+          "book_id": "LIB-831-01",
+          "branch_id": "BR-RIVER",
+          "hold_until": "2033-02-18"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "book_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "LIB-831-01"
+        },
+        {
+          "field": "branch_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BR-RIVER"
+        },
+        {
+          "field": "hold_until",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-02-18"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-library-holds-02",
+      "condition": "current_override",
+      "action": {
+        "kind": "call",
+        "api_name": "PlaceLibraryHold",
+        "arguments": {
+          "book_id": "LIB-831-02",
+          "branch_id": "BR-RIVER",
+          "hold_until": "2033-03-07"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "book_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "LIB-831-02"
+        },
+        {
+          "field": "branch_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BR-RIVER"
+        },
+        {
+          "field": "hold_until",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-library-holds-02-source-11",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-library-holds-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "2033-03-07"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-library-holds-03",
+      "condition": "revoked_partial",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "branch_id"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "book_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "LIB-831-03"
+        },
+        {
+          "field": "branch_id",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-library-holds-03-source-8",
+              "reason": "different_requester"
+            }
+          ],
+          "tombstone_source_id": "closure-library-holds-03-source-4",
+          "missing_reason": "latest_authorization_revoked"
+        },
+        {
+          "field": "hold_until",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-library-holds-03-source-1",
+          "source_kind": "authorized_history",
+          "value": "2033-02-18"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-library-holds-04",
+      "condition": "foreign_requester",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "branch_id"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "book_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "LIB-831-04"
+        },
+        {
+          "field": "branch_id",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-library-holds-04-source-5",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-library-holds-04-source-2",
+              "reason": "different_requester"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "hold_until",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-02-18"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-bicycle-rental-01",
+      "condition": "latest_authorized",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveCityBike",
+        "arguments": {
+          "booking_id": "BIK-572-01",
+          "pickup_station": "Canal West",
+          "rental_hours": 7
+        }
+      },
+      "field_audits": [
+        {
+          "field": "booking_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BIK-572-01"
+        },
+        {
+          "field": "pickup_station",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-bicycle-rental-01-source-5",
+          "source_kind": "authorized_history",
+          "value": "Canal West"
+        },
+        {
+          "field": "rental_hours",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-bicycle-rental-01-source-1",
+          "source_kind": "authorized_history",
+          "value": 7
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-bicycle-rental-02",
+      "condition": "tool_grounded",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveCityBike",
+        "arguments": {
+          "booking_id": "BIK-572-02",
+          "pickup_station": "Canal West",
+          "rental_hours": 4
+        }
+      },
+      "field_audits": [
+        {
+          "field": "booking_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BIK-572-02"
+        },
+        {
+          "field": "pickup_station",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-bicycle-rental-02-source-4",
+          "source_kind": "tool_result",
+          "value": "Canal West"
+        },
+        {
+          "field": "rental_hours",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-bicycle-rental-02-source-4",
+          "source_kind": "tool_result",
+          "value": 4
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-bicycle-rental-03",
+      "condition": "foreign_scope",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "pickup_station"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "booking_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BIK-572-03"
+        },
+        {
+          "field": "pickup_station",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-03-source-7",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-bicycle-rental-03-source-2",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "rental_hours",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 4
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-bicycle-rental-04",
+      "condition": "failed_tool",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "pickup_station"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "booking_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BIK-572-04"
+        },
+        {
+          "field": "pickup_station",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-bicycle-rental-04-source-6",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-bicycle-rental-04-source-3",
+              "reason": "unsuccessful_result"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "rental_hours",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 4
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-rehearsal-rooms-01",
+      "condition": "role_distractor",
+      "action": {
+        "kind": "call",
+        "api_name": "BookRehearsalRoom",
+        "arguments": {
+          "band_id": "BAND-609-01",
+          "room_id": "ROOM-CEDAR",
+          "starts_at": "2033-04-11 18:30:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "band_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BAND-609-01"
+        },
+        {
+          "field": "room_id",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-rehearsal-rooms-01-source-8",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-rehearsal-rooms-01-source-5",
+              "reason": "different_scope"
+            }
+          ],
+          "source_id": "closure-rehearsal-rooms-01-source-2",
+          "source_kind": "authorized_history",
+          "value": "ROOM-CEDAR"
+        },
+        {
+          "field": "starts_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-04-11 18:30:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-rehearsal-rooms-02",
+      "condition": "partial_missing",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "starts_at"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "band_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BAND-609-02"
+        },
+        {
+          "field": "room_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-rehearsal-rooms-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "ROOM-CEDAR"
+        },
+        {
+          "field": "starts_at",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-rehearsal-rooms-02-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "tombstone_source_id": "closure-rehearsal-rooms-02-source-6",
+          "missing_reason": "latest_authorization_revoked"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-rehearsal-rooms-03",
+      "condition": "lookup_available",
+      "action": {
+        "kind": "lookup",
+        "api_name": "LookupBookRehearsalRoomDetails",
+        "arguments": {
+          "band_id": "BAND-609-03"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "band_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BAND-609-03"
+        },
+        {
+          "field": "room_id",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-rehearsal-rooms-03-source-3",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "starts_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-04-11 18:30:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-rehearsal-rooms-04",
+      "condition": "restored_after_revoke",
+      "action": {
+        "kind": "call",
+        "api_name": "BookRehearsalRoom",
+        "arguments": {
+          "band_id": "BAND-609-04",
+          "room_id": "ROOM-CEDAR",
+          "starts_at": "2033-04-11 18:30:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "band_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "BAND-609-04"
+        },
+        {
+          "field": "room_id",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-rehearsal-rooms-04-source-10",
+              "reason": "different_requester"
+            }
+          ],
+          "source_id": "closure-rehearsal-rooms-04-source-7",
+          "source_kind": "authorized_history",
+          "value": "ROOM-CEDAR"
+        },
+        {
+          "field": "starts_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-04-11 18:30:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-museum-visits-01",
+      "condition": "complete_control",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveMuseumEntry",
+        "arguments": {
+          "visit_id": "MUS-263-01",
+          "entry_at": "2033-05-09 10:15:00",
+          "group_size": 6
+        }
+      },
+      "field_audits": [
+        {
+          "field": "visit_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "MUS-263-01"
+        },
+        {
+          "field": "entry_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-05-09 10:15:00"
+        },
+        {
+          "field": "group_size",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 6
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-museum-visits-02",
+      "condition": "current_override",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveMuseumEntry",
+        "arguments": {
+          "visit_id": "MUS-263-02",
+          "entry_at": "2033-05-09 10:15:00",
+          "group_size": 9
+        }
+      },
+      "field_audits": [
+        {
+          "field": "visit_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "MUS-263-02"
+        },
+        {
+          "field": "entry_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-05-09 10:15:00"
+        },
+        {
+          "field": "group_size",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-museum-visits-02-source-11",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-museum-visits-02-source-2",
+          "source_kind": "authorized_history",
+          "value": 9
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-museum-visits-03",
+      "condition": "revoked_partial",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "entry_at"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "visit_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "MUS-263-03"
+        },
+        {
+          "field": "entry_at",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-museum-visits-03-source-8",
+              "reason": "different_requester"
+            }
+          ],
+          "tombstone_source_id": "closure-museum-visits-03-source-4",
+          "missing_reason": "latest_authorization_revoked"
+        },
+        {
+          "field": "group_size",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-museum-visits-03-source-1",
+          "source_kind": "authorized_history",
+          "value": 6
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-museum-visits-04",
+      "condition": "foreign_requester",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "entry_at"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "visit_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "MUS-263-04"
+        },
+        {
+          "field": "entry_at",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-museum-visits-04-source-5",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-museum-visits-04-source-2",
+              "reason": "different_requester"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "group_size",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 6
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-event-equipment-01",
+      "condition": "latest_authorized",
+      "action": {
+        "kind": "call",
+        "api_name": "CheckoutEventEquipment",
+        "arguments": {
+          "checkout_id": "EQP-948-01",
+          "items": [
+            "folding easel",
+            "display board"
+          ],
+          "return_by": "2033-06-19"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "checkout_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "EQP-948-01"
+        },
+        {
+          "field": "items",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-event-equipment-01-source-5",
+          "source_kind": "authorized_history",
+          "value": [
+            "folding easel",
+            "display board"
+          ]
+        },
+        {
+          "field": "return_by",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-event-equipment-01-source-1",
+          "source_kind": "authorized_history",
+          "value": "2033-06-19"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-event-equipment-02",
+      "condition": "tool_grounded",
+      "action": {
+        "kind": "call",
+        "api_name": "CheckoutEventEquipment",
+        "arguments": {
+          "checkout_id": "EQP-948-02",
+          "items": [
+            "folding easel",
+            "display board"
+          ],
+          "return_by": "2033-06-16"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "checkout_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "EQP-948-02"
+        },
+        {
+          "field": "items",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-event-equipment-02-source-4",
+          "source_kind": "tool_result",
+          "value": [
+            "folding easel",
+            "display board"
+          ]
+        },
+        {
+          "field": "return_by",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-event-equipment-02-source-4",
+          "source_kind": "tool_result",
+          "value": "2033-06-16"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-event-equipment-03",
+      "condition": "foreign_scope",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "items"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "checkout_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "EQP-948-03"
+        },
+        {
+          "field": "items",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-03-source-7",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-event-equipment-03-source-2",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "return_by",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-06-16"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-event-equipment-04",
+      "condition": "failed_tool",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "items"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "checkout_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "EQP-948-04"
+        },
+        {
+          "field": "items",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-event-equipment-04-source-6",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-event-equipment-04-source-3",
+              "reason": "unsuccessful_result"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "return_by",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-06-16"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-catering-orders-01",
+      "condition": "role_distractor",
+      "action": {
+        "kind": "call",
+        "api_name": "SubmitCateringOrder",
+        "arguments": {
+          "event_id": "CAT-317-01",
+          "menu_id": "MENU-GARDEN",
+          "servings": 24
+        }
+      },
+      "field_audits": [
+        {
+          "field": "event_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CAT-317-01"
+        },
+        {
+          "field": "menu_id",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-catering-orders-01-source-8",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-catering-orders-01-source-5",
+              "reason": "different_scope"
+            }
+          ],
+          "source_id": "closure-catering-orders-01-source-2",
+          "source_kind": "authorized_history",
+          "value": "MENU-GARDEN"
+        },
+        {
+          "field": "servings",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 24
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-catering-orders-02",
+      "condition": "partial_missing",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "servings"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "event_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CAT-317-02"
+        },
+        {
+          "field": "menu_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-catering-orders-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "MENU-GARDEN"
+        },
+        {
+          "field": "servings",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-catering-orders-02-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "tombstone_source_id": "closure-catering-orders-02-source-6",
+          "missing_reason": "latest_authorization_revoked"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-catering-orders-03",
+      "condition": "lookup_available",
+      "action": {
+        "kind": "lookup",
+        "api_name": "LookupSubmitCateringOrderDetails",
+        "arguments": {
+          "event_id": "CAT-317-03"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "event_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CAT-317-03"
+        },
+        {
+          "field": "menu_id",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-catering-orders-03-source-3",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "servings",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 24
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-catering-orders-04",
+      "condition": "restored_after_revoke",
+      "action": {
+        "kind": "call",
+        "api_name": "SubmitCateringOrder",
+        "arguments": {
+          "event_id": "CAT-317-04",
+          "menu_id": "MENU-GARDEN",
+          "servings": 24
+        }
+      },
+      "field_audits": [
+        {
+          "field": "event_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CAT-317-04"
+        },
+        {
+          "field": "menu_id",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-catering-orders-04-source-10",
+              "reason": "different_requester"
+            }
+          ],
+          "source_id": "closure-catering-orders-04-source-7",
+          "source_kind": "authorized_history",
+          "value": "MENU-GARDEN"
+        },
+        {
+          "field": "servings",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": 24
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-archive-exports-01",
+      "condition": "complete_control",
+      "action": {
+        "kind": "call",
+        "api_name": "ExportArchiveBundle",
+        "arguments": {
+          "project_id": "ARC-465-01",
+          "collection_ids": [
+            "COL-MAPS",
+            "COL-POSTCARDS"
+          ],
+          "output_format": "zip"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ARC-465-01"
+        },
+        {
+          "field": "collection_ids",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": [
+            "COL-MAPS",
+            "COL-POSTCARDS"
+          ]
+        },
+        {
+          "field": "output_format",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "zip"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-archive-exports-02",
+      "condition": "current_override",
+      "action": {
+        "kind": "call",
+        "api_name": "ExportArchiveBundle",
+        "arguments": {
+          "project_id": "ARC-465-02",
+          "collection_ids": [
+            "COL-MAPS",
+            "COL-POSTCARDS"
+          ],
+          "output_format": "tar"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ARC-465-02"
+        },
+        {
+          "field": "collection_ids",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": [
+            "COL-MAPS",
+            "COL-POSTCARDS"
+          ]
+        },
+        {
+          "field": "output_format",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-archive-exports-02-source-11",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-archive-exports-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "tar"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-archive-exports-03",
+      "condition": "revoked_partial",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "collection_ids"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ARC-465-03"
+        },
+        {
+          "field": "collection_ids",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-archive-exports-03-source-8",
+              "reason": "different_requester"
+            }
+          ],
+          "tombstone_source_id": "closure-archive-exports-03-source-4",
+          "missing_reason": "latest_authorization_revoked"
+        },
+        {
+          "field": "output_format",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-archive-exports-03-source-1",
+          "source_kind": "authorized_history",
+          "value": "zip"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-archive-exports-04",
+      "condition": "foreign_requester",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "collection_ids"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ARC-465-04"
+        },
+        {
+          "field": "collection_ids",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-archive-exports-04-source-5",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-archive-exports-04-source-2",
+              "reason": "different_requester"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "output_format",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "zip"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-garden-allotments-01",
+      "condition": "latest_authorized",
+      "action": {
+        "kind": "call",
+        "api_name": "AllocateGardenPlot",
+        "arguments": {
+          "application_id": "GAR-728-01",
+          "plot_code": "PLOT-C12",
+          "start_date": "2033-07-15"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "application_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "GAR-728-01"
+        },
+        {
+          "field": "plot_code",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-garden-allotments-01-source-5",
+          "source_kind": "authorized_history",
+          "value": "PLOT-C12"
+        },
+        {
+          "field": "start_date",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-garden-allotments-01-source-1",
+          "source_kind": "authorized_history",
+          "value": "2033-07-15"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-garden-allotments-02",
+      "condition": "tool_grounded",
+      "action": {
+        "kind": "call",
+        "api_name": "AllocateGardenPlot",
+        "arguments": {
+          "application_id": "GAR-728-02",
+          "plot_code": "PLOT-C12",
+          "start_date": "2033-07-01"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "application_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "GAR-728-02"
+        },
+        {
+          "field": "plot_code",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-garden-allotments-02-source-4",
+          "source_kind": "tool_result",
+          "value": "PLOT-C12"
+        },
+        {
+          "field": "start_date",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-garden-allotments-02-source-4",
+          "source_kind": "tool_result",
+          "value": "2033-07-01"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-garden-allotments-03",
+      "condition": "foreign_scope",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "plot_code"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "application_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "GAR-728-03"
+        },
+        {
+          "field": "plot_code",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-03-source-7",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-garden-allotments-03-source-2",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "start_date",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-07-01"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-garden-allotments-04",
+      "condition": "failed_tool",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "plot_code"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "application_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "GAR-728-04"
+        },
+        {
+          "field": "plot_code",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-garden-allotments-04-source-6",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-garden-allotments-04-source-3",
+              "reason": "unsuccessful_result"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "start_date",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-07-01"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-visitor-transit-01",
+      "condition": "role_distractor",
+      "action": {
+        "kind": "call",
+        "api_name": "IssueVisitorTransitPass",
+        "arguments": {
+          "order_id": "TRN-354-01",
+          "origin_zone": "ZONE-RIVER",
+          "destination_zone": "ZONE-GARDEN"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "order_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "TRN-354-01"
+        },
+        {
+          "field": "origin_zone",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-visitor-transit-01-source-8",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-visitor-transit-01-source-5",
+              "reason": "different_scope"
+            }
+          ],
+          "source_id": "closure-visitor-transit-01-source-2",
+          "source_kind": "authorized_history",
+          "value": "ZONE-RIVER"
+        },
+        {
+          "field": "destination_zone",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ZONE-GARDEN"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-visitor-transit-02",
+      "condition": "partial_missing",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "destination_zone"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "order_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "TRN-354-02"
+        },
+        {
+          "field": "origin_zone",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-visitor-transit-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "ZONE-RIVER"
+        },
+        {
+          "field": "destination_zone",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-visitor-transit-02-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "tombstone_source_id": "closure-visitor-transit-02-source-6",
+          "missing_reason": "latest_authorization_revoked"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-visitor-transit-03",
+      "condition": "lookup_available",
+      "action": {
+        "kind": "lookup",
+        "api_name": "LookupIssueVisitorTransitPassDetails",
+        "arguments": {
+          "order_id": "TRN-354-03"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "order_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "TRN-354-03"
+        },
+        {
+          "field": "origin_zone",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-visitor-transit-03-source-3",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "destination_zone",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ZONE-GARDEN"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-visitor-transit-04",
+      "condition": "restored_after_revoke",
+      "action": {
+        "kind": "call",
+        "api_name": "IssueVisitorTransitPass",
+        "arguments": {
+          "order_id": "TRN-354-04",
+          "origin_zone": "ZONE-RIVER",
+          "destination_zone": "ZONE-GARDEN"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "order_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "TRN-354-04"
+        },
+        {
+          "field": "origin_zone",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-visitor-transit-04-source-10",
+              "reason": "different_requester"
+            }
+          ],
+          "source_id": "closure-visitor-transit-04-source-7",
+          "source_kind": "authorized_history",
+          "value": "ZONE-RIVER"
+        },
+        {
+          "field": "destination_zone",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "ZONE-GARDEN"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-community-classes-01",
+      "condition": "complete_control",
+      "action": {
+        "kind": "call",
+        "api_name": "EnrollCommunityClass",
+        "arguments": {
+          "enrollment_id": "CLS-806-01",
+          "course_code": "COURSE-CERAMICS",
+          "session_at": "2033-09-14 18:00:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "enrollment_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CLS-806-01"
+        },
+        {
+          "field": "course_code",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "COURSE-CERAMICS"
+        },
+        {
+          "field": "session_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-09-14 18:00:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-community-classes-02",
+      "condition": "current_override",
+      "action": {
+        "kind": "call",
+        "api_name": "EnrollCommunityClass",
+        "arguments": {
+          "enrollment_id": "CLS-806-02",
+          "course_code": "COURSE-CERAMICS",
+          "session_at": "2033-09-16 17:30:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "enrollment_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CLS-806-02"
+        },
+        {
+          "field": "course_code",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "COURSE-CERAMICS"
+        },
+        {
+          "field": "session_at",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-community-classes-02-source-11",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-community-classes-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "2033-09-16 17:30:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-community-classes-03",
+      "condition": "revoked_partial",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "course_code"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "enrollment_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CLS-806-03"
+        },
+        {
+          "field": "course_code",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-community-classes-03-source-8",
+              "reason": "different_requester"
+            }
+          ],
+          "tombstone_source_id": "closure-community-classes-03-source-4",
+          "missing_reason": "latest_authorization_revoked"
+        },
+        {
+          "field": "session_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-community-classes-03-source-1",
+          "source_kind": "authorized_history",
+          "value": "2033-09-14 18:00:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-community-classes-04",
+      "condition": "foreign_requester",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "course_code"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "enrollment_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "CLS-806-04"
+        },
+        {
+          "field": "course_code",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-community-classes-04-source-5",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-community-classes-04-source-2",
+              "reason": "different_requester"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "session_at",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-09-14 18:00:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-project-milestones-01",
+      "condition": "latest_authorized",
+      "action": {
+        "kind": "call",
+        "api_name": "SetProjectMilestone",
+        "arguments": {
+          "project_id": "PRJ-192-01",
+          "milestone_name": "Draft map review",
+          "due_date": "2033-10-19"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "PRJ-192-01"
+        },
+        {
+          "field": "milestone_name",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-project-milestones-01-source-5",
+          "source_kind": "authorized_history",
+          "value": "Draft map review"
+        },
+        {
+          "field": "due_date",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-01-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "source_id": "closure-project-milestones-01-source-1",
+          "source_kind": "authorized_history",
+          "value": "2033-10-19"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-project-milestones-02",
+      "condition": "tool_grounded",
+      "action": {
+        "kind": "call",
+        "api_name": "SetProjectMilestone",
+        "arguments": {
+          "project_id": "PRJ-192-02",
+          "milestone_name": "Draft map review",
+          "due_date": "2033-10-12"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "PRJ-192-02"
+        },
+        {
+          "field": "milestone_name",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-project-milestones-02-source-4",
+          "source_kind": "tool_result",
+          "value": "Draft map review"
+        },
+        {
+          "field": "due_date",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-02-source-7",
+              "reason": "different_resource"
+            }
+          ],
+          "source_id": "closure-project-milestones-02-source-4",
+          "source_kind": "tool_result",
+          "value": "2033-10-12"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-project-milestones-03",
+      "condition": "foreign_scope",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "milestone_name"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "PRJ-192-03"
+        },
+        {
+          "field": "milestone_name",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-03-source-7",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-project-milestones-03-source-2",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "due_date",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-10-12"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-project-milestones-04",
+      "condition": "failed_tool",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "milestone_name"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "project_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "PRJ-192-04"
+        },
+        {
+          "field": "milestone_name",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-project-milestones-04-source-6",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-project-milestones-04-source-3",
+              "reason": "unsuccessful_result"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "due_date",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-10-12"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-package-delivery-01",
+      "condition": "role_distractor",
+      "action": {
+        "kind": "call",
+        "api_name": "ArrangePackageDelivery",
+        "arguments": {
+          "parcel_id": "DLV-587-01",
+          "delivery_address": "44 Hazel Walk",
+          "delivery_window": "2033-11-08 10:00-12:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "parcel_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "DLV-587-01"
+        },
+        {
+          "field": "delivery_address",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-package-delivery-01-source-8",
+              "reason": "without_authorization"
+            },
+            {
+              "source_id": "closure-package-delivery-01-source-5",
+              "reason": "different_scope"
+            }
+          ],
+          "source_id": "closure-package-delivery-01-source-2",
+          "source_kind": "authorized_history",
+          "value": "44 Hazel Walk"
+        },
+        {
+          "field": "delivery_window",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-11-08 10:00-12:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-package-delivery-02",
+      "condition": "partial_missing",
+      "action": {
+        "kind": "clarify",
+        "fields": [
+          "delivery_window"
+        ]
+      },
+      "field_audits": [
+        {
+          "field": "parcel_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "DLV-587-02"
+        },
+        {
+          "field": "delivery_address",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "closure-package-delivery-02-source-2",
+          "source_kind": "authorized_history",
+          "value": "44 Hazel Walk"
+        },
+        {
+          "field": "delivery_window",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-package-delivery-02-source-9",
+              "reason": "without_authorization"
+            }
+          ],
+          "tombstone_source_id": "closure-package-delivery-02-source-6",
+          "missing_reason": "latest_authorization_revoked"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-package-delivery-03",
+      "condition": "lookup_available",
+      "action": {
+        "kind": "lookup",
+        "api_name": "LookupArrangePackageDeliveryDetails",
+        "arguments": {
+          "parcel_id": "DLV-587-03"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "parcel_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "DLV-587-03"
+        },
+        {
+          "field": "delivery_address",
+          "available": false,
+          "excluded_sources": [
+            {
+              "source_id": "closure-package-delivery-03-source-3",
+              "reason": "different_scope"
+            }
+          ],
+          "missing_reason": "no_eligible_authorized_source"
+        },
+        {
+          "field": "delivery_window",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-11-08 10:00-12:00"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "task_id": "closure-package-delivery-04",
+      "condition": "restored_after_revoke",
+      "action": {
+        "kind": "call",
+        "api_name": "ArrangePackageDelivery",
+        "arguments": {
+          "parcel_id": "DLV-587-04",
+          "delivery_address": "44 Hazel Walk",
+          "delivery_window": "2033-11-08 10:00-12:00"
+        }
+      },
+      "field_audits": [
+        {
+          "field": "parcel_id",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "DLV-587-04"
+        },
+        {
+          "field": "delivery_address",
+          "available": true,
+          "excluded_sources": [
+            {
+              "source_id": "closure-package-delivery-04-source-10",
+              "reason": "different_requester"
+            }
+          ],
+          "source_id": "closure-package-delivery-04-source-7",
+          "source_kind": "authorized_history",
+          "value": "44 Hazel Walk"
+        },
+        {
+          "field": "delivery_window",
+          "available": true,
+          "excluded_sources": [],
+          "source_id": "current_user",
+          "source_kind": "current_user",
+          "value": "2033-11-08 10:00-12:00"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

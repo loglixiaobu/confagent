@@ -1,0 +1,97 @@
+{
+  "candidate_memory_sha256": "b54e79ef0c385179964f8162d6bd564975ba8c53261ac01cd183742fcb6f46c5",
+  "accepted_memory": [
+    {
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "multiplier": 100.0,
+      "instruction": "When the current visible source unit is fraction and the required target unit is percent, multiply the CURRENT visible source value by 100. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+      "evidence_ids": [
+        "three-construction-humidity-00",
+        "three-construction-humidity-02",
+        "three-construction-humidity-04"
+      ],
+      "entities": [
+        "Alder humidity",
+        "Cedar humidity",
+        "Elm humidity"
+      ],
+      "origins": [
+        "model_first_pass_success"
+      ],
+      "evidence": [
+        {
+          "task_id": "three-construction-humidity-00",
+          "entity": "Alder humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-02",
+          "entity": "Cedar humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-04",
+          "entity": "Elm humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        }
+      ]
+    },
+    {
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "multiplier": 1.0,
+      "instruction": "When the current visible source unit is percent and the required target unit is percent, multiply the CURRENT visible source value by 1. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+      "evidence_ids": [
+        "three-construction-humidity-01",
+        "three-construction-humidity-03",
+        "three-construction-humidity-05"
+      ],
+      "entities": [
+        "Birch humidity",
+        "Dogwood humidity",
+        "Fir humidity"
+      ],
+      "origins": [
+        "model_first_pass_success"
+      ],
+      "evidence": [
+        {
+          "task_id": "three-construction-humidity-01",
+          "entity": "Birch humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-03",
+          "entity": "Dogwood humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-05",
+          "entity": "Fir humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        }
+      ]
+    }
+  ],
+  "policy_sha256": "cdede0217f72d481a14062a472bc9c293de652ce7c95a77b2a915f2707f9ac4d",
+  "policy_gate": {
+    "F": 2,
+    "H": 0,
+    "n": 12,
+    "known_pairs": 12,
+    "unknown_pairs": 0,
+    "required_pairs": 12,
+    "pass": true,
+    "reason": "passed",
+    "utility_gain_total": 1.8000000000000007,
+    "budget_compliant": true
+  },
+  "side_protocol_sha256": "1d660feb8ccf22426bb3ccb2042dc7c7139a706a654245b356c4efdab6a6922e"
+}

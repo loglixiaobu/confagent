@@ -1,0 +1,176 @@
+{
+  "memory_closure_boundary_v1": {
+    "verification_final": {
+      "left": "A",
+      "right": "B",
+      "metric": "最终正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 0,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 0,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 0,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_first": {
+      "left": "B",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 1,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 1,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 3,
+      "regressed_families": 0,
+      "difference_pp": 25.0,
+      "exact_family_p": 0.25,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        50.0
+      ]
+    },
+    "experience_final": {
+      "left": "B",
+      "right": "C",
+      "metric": "最终正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 1,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 1,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 3,
+      "regressed_families": 0,
+      "difference_pp": 25.0,
+      "exact_family_p": 0.25,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        50.0
+      ]
+    },
+    "experience_vs_note_first": {
+      "left": "D",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 0,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 0,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 1,
+      "regressed_families": 0,
+      "difference_pp": 8.333333333333334,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        25.0
+      ]
+    }
+  }
+}

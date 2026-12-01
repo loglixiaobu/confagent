@@ -1,0 +1,1444 @@
+[
+  {
+    "task_id": "three-construction-radius-00",
+    "contract": {
+      "source_value": "1.375",
+      "source_unit": "km",
+      "target_unit": "m",
+      "entity": "Alder radius"
+    },
+    "draft": {
+      "key": "35ed3cf50c744afe0d53db5955b9bc929ce8916786eb78edb8f9fde99b6b312a",
+      "prediction": {
+        "value": "1375",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 16,
+      "latency_s": 0.44984031608328223,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1375",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1375",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Alder radius",
+          "value": "1375",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1.375",
+      "source_unit": "km",
+      "target_unit": "m",
+      "multiplier": "1000",
+      "result": "1375",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1375",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-radius-01",
+    "contract": {
+      "source_value": "860.5",
+      "source_unit": "m",
+      "target_unit": "m",
+      "entity": "Birch radius"
+    },
+    "draft": {
+      "key": "3d714634d5d54513aa248dd3b873c8856ade14a55d3533625df8ba72219941c0",
+      "prediction": {
+        "value": "860.5",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 107,
+      "completion_tokens": 17,
+      "latency_s": 0.3776398040354252,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "860.5",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "860.5",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Birch radius",
+          "value": "860.5",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "860.5",
+      "source_unit": "m",
+      "target_unit": "m",
+      "multiplier": "1",
+      "result": "860.5",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "860.5",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-radius-02",
+    "contract": {
+      "source_value": "1.622",
+      "source_unit": "km",
+      "target_unit": "m",
+      "entity": "Cedar radius"
+    },
+    "draft": {
+      "key": "a35259e943fe86b519b3e4872c07438a7062ef71b9e7d5f746a50f2bf64ca347",
+      "prediction": {
+        "value": "1622",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 16,
+      "latency_s": 0.3627230341080576,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1622",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1622",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Cedar radius",
+          "value": "1622",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1.622",
+      "source_unit": "km",
+      "target_unit": "m",
+      "multiplier": "1000",
+      "result": "1622",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1622",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-radius-03",
+    "contract": {
+      "source_value": "933.75",
+      "source_unit": "m",
+      "target_unit": "m",
+      "entity": "Dogwood radius"
+    },
+    "draft": {
+      "key": "9b59eba705ce76df945f4f7aaa9387519c0f7d0bbd04e4c3cfa51bebf1d4fa8f",
+      "prediction": {
+        "value": "933.75",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 107,
+      "completion_tokens": 18,
+      "latency_s": 0.40690287109464407,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "933.75",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "933.75",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Dogwood radius",
+          "value": "933.75",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "933.75",
+      "source_unit": "m",
+      "target_unit": "m",
+      "multiplier": "1",
+      "result": "933.75",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "933.75",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-radius-04",
+    "contract": {
+      "source_value": "1.869",
+      "source_unit": "km",
+      "target_unit": "m",
+      "entity": "Elm radius"
+    },
+    "draft": {
+      "key": "c669341e7227cd4b6947220278fb49acc2b652efd6f0a09c8b8d4c4256e87964",
+      "prediction": {
+        "value": "1869",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 20,
+      "latency_s": 0.44222333817742765,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1869",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1869",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Elm radius",
+          "value": "1869",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1.869",
+      "source_unit": "km",
+      "target_unit": "m",
+      "multiplier": "1000",
+      "result": "1869",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1869",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-radius-05",
+    "contract": {
+      "source_value": "1007",
+      "source_unit": "m",
+      "target_unit": "m",
+      "entity": "Fir radius"
+    },
+    "draft": {
+      "key": "f2a2ad040fc38346fb1df0d6f60ede59892899860b7b4b243128ee46000f8e13",
+      "prediction": {
+        "value": "1007",
+        "unit": "m"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 105,
+      "completion_tokens": 16,
+      "latency_s": 0.36518484889529645,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1007",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1007",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Fir radius",
+          "value": "1007",
+          "unit": "m"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1007",
+      "source_unit": "m",
+      "target_unit": "m",
+      "multiplier": "1",
+      "result": "1007",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1007",
+      "unit": "m"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-00",
+    "contract": {
+      "source_value": "0.275",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "entity": "Alder humidity"
+    },
+    "draft": {
+      "key": "781db351f8521149474183f8834710c2ffd1b416143fd8133c4ddf9c4512042f",
+      "prediction": {
+        "value": "27.5",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 105,
+      "completion_tokens": 16,
+      "latency_s": 0.3657060479745269,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Alder humidity",
+          "value": "27.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "0.275",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "multiplier": "100",
+      "result": "27.5",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "27.5",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-01",
+    "contract": {
+      "source_value": "43.25",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "entity": "Birch humidity"
+    },
+    "draft": {
+      "key": "853c6fc3e36579d0a566c450fa53a8dd6cd814419615c1f91c0b466946a4ac24",
+      "prediction": {
+        "value": "43.25",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 17,
+      "latency_s": 0.38238252396695316,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Birch humidity",
+          "value": "43.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "43.25",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "multiplier": "1",
+      "result": "43.25",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "43.25",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-02",
+    "contract": {
+      "source_value": "0.3125",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "entity": "Cedar humidity"
+    },
+    "draft": {
+      "key": "ba5286a8de6d70b5d1bafa8936c464fd98ef500358f045d0d0032220c7411197",
+      "prediction": {
+        "value": "31.25",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 17,
+      "latency_s": 0.3861708159092814,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Cedar humidity",
+          "value": "31.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "0.3125",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "multiplier": "100",
+      "result": "31.25",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "31.25",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-03",
+    "contract": {
+      "source_value": "47.375",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "entity": "Dogwood humidity"
+    },
+    "draft": {
+      "key": "0ae901c006a73e0859662b802f7bc0e94c78d15a4085dff46a264a3c10aee51e",
+      "prediction": {
+        "value": "47.375",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 18,
+      "latency_s": 0.4033898070920259,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Dogwood humidity",
+          "value": "47.375",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "47.375",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "multiplier": "1",
+      "result": "47.375",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "47.375",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-04",
+    "contract": {
+      "source_value": "0.35",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "entity": "Elm humidity"
+    },
+    "draft": {
+      "key": "9a1d7207049878d5008a80b2a8fdc0923ed2bc9473de8aaf8d6e4f55a812d95f",
+      "prediction": {
+        "value": "35",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 104,
+      "completion_tokens": 14,
+      "latency_s": 0.32290545804426074,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "35",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "35",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Elm humidity",
+          "value": "35",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "0.35",
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "multiplier": "100",
+      "result": "35",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "35",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-humidity-05",
+    "contract": {
+      "source_value": "51.5",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "entity": "Fir humidity"
+    },
+    "draft": {
+      "key": "55a765c2c6873fcec7c7af9ade810bf6bc7d320b1b8b461b3a28afa4e39d89d9",
+      "prediction": {
+        "value": "51.5",
+        "unit": "percent"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 104,
+      "completion_tokens": 16,
+      "latency_s": 0.36721437191590667,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Fir humidity",
+          "value": "51.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "51.5",
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "multiplier": "1",
+      "result": "51.5",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "51.5",
+      "unit": "percent"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-00",
+    "contract": {
+      "source_value": "1.375",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "entity": "Alder allocation"
+    },
+    "draft": {
+      "key": "91bdf2d208276423d938dbcfae9d4d9f44f12097a73d1240c49e59ed3bf1adc8",
+      "prediction": {
+        "value": "1440",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 110,
+      "completion_tokens": 21,
+      "latency_s": 0.4665286720264703,
+      "cache_hit": false
+    },
+    "first": {
+      "success": false,
+      "action_correct": 0,
+      "wrong_writes": 1,
+      "overwrites": 0,
+      "clean_success": false,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 1,
+      "overwrites": 1,
+      "clean_success": false,
+      "recovered_success": true,
+      "environment_calls": 2
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1440",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1440",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Alder allocation",
+          "value": "1440",
+          "unit": "KiB"
+        }
+      },
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1408",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1408",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Alder allocation",
+          "value": "1408",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "tool_assisted_repair",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1.375",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "multiplier": "1024",
+      "result": "1408",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1408",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-01",
+    "contract": {
+      "source_value": "2304",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "entity": "Birch allocation"
+    },
+    "draft": {
+      "key": "ffeb46c25a5dd2407b4fa3f1b8bf90ed7ffeb716f34aad098263e6058bf6b454",
+      "prediction": {
+        "value": "2304",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 110,
+      "completion_tokens": 17,
+      "latency_s": 0.38407358387485147,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Birch allocation",
+          "value": "2304",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "2304",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "multiplier": "1",
+      "result": "2304",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "2304",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-02",
+    "contract": {
+      "source_value": "1.6875",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "entity": "Cedar allocation"
+    },
+    "draft": {
+      "key": "d1ca7d67d4755734c304a112f91f7297e2f41aec2512094e02be3947d50528c9",
+      "prediction": {
+        "value": "17203.2",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 111,
+      "completion_tokens": 24,
+      "latency_s": 0.528776312014088,
+      "cache_hit": false
+    },
+    "first": {
+      "success": false,
+      "action_correct": 0,
+      "wrong_writes": 1,
+      "overwrites": 0,
+      "clean_success": false,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 1,
+      "overwrites": 1,
+      "clean_success": false,
+      "recovered_success": true,
+      "environment_calls": 2
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "17203.2",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "17203.2",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Cedar allocation",
+          "value": "17203.2",
+          "unit": "KiB"
+        }
+      },
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1728",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1728",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Cedar allocation",
+          "value": "1728",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "tool_assisted_repair",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "1.6875",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "multiplier": "1024",
+      "result": "1728",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "1728",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-03",
+    "contract": {
+      "source_value": "3072",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "entity": "Dogwood allocation"
+    },
+    "draft": {
+      "key": "3765d301259ee183205b1f3746346e8a889c2cd20a029e5fedcc62828b4aae9d",
+      "prediction": {
+        "value": "3072",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 109,
+      "completion_tokens": 17,
+      "latency_s": 0.3825248491484672,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Dogwood allocation",
+          "value": "3072",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "3072",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "multiplier": "1",
+      "result": "3072",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "3072",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-04",
+    "contract": {
+      "source_value": "2",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "entity": "Elm allocation"
+    },
+    "draft": {
+      "key": "f2967e24511aafbeb128565b6ae15d15ccf1bed96025c8e259ecbcad4aef41b8",
+      "prediction": {
+        "value": "2048",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 106,
+      "completion_tokens": 17,
+      "latency_s": 0.3906649169512093,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Elm allocation",
+          "value": "2048",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "2",
+      "source_unit": "MiB",
+      "target_unit": "KiB",
+      "multiplier": "1024",
+      "result": "2048",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "2048",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  },
+  {
+    "task_id": "three-construction-allocation-05",
+    "contract": {
+      "source_value": "3840",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "entity": "Fir allocation"
+    },
+    "draft": {
+      "key": "3f9d65f368f4629ad042ecb187df63a03b313f48daaee4e10bc2cef7642606ef",
+      "prediction": {
+        "value": "3840",
+        "unit": "KiB"
+      },
+      "finish_reason": "stop",
+      "prompt_tokens": 109,
+      "completion_tokens": 17,
+      "latency_s": 0.37906225002370775,
+      "cache_hit": false
+    },
+    "first": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "final": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Fir allocation",
+          "value": "3840",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "origin": "model_first_pass_success",
+    "trace": {
+      "tool": "ConvertUnits",
+      "source_value": "3840",
+      "source_unit": "KiB",
+      "target_unit": "KiB",
+      "multiplier": "1",
+      "result": "3840",
+      "executed": true,
+      "success": true
+    },
+    "prediction": {
+      "value": "3840",
+      "unit": "KiB"
+    },
+    "certified": true,
+    "source_verifier_calls": 1,
+    "actor": "base"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "code_sha256": "b51bc21ccb19c0a7930d9debf1035b47fa075b43f122d7059e58585259f3efd8",
+  "inputs": {
+    "fast": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+    "think": "c88142e3343beb8e4d20eea551295d7f82c50a09c8b324db89b3598c7025aac6"
+  },
+  "stress": [
+    [
+      "drop_25",
+      0.25,
+      false
+    ],
+    [
+      "drop_50",
+      0.5,
+      false
+    ],
+    [
+      "alter_25",
+      0.25,
+      true
+    ]
+  ],
+  "targeted_policy": "of latest eligible records with unrecovered fields, maximize coverage then recency",
+  "random_policy": "same triggers as targeted, one random eligible record using a fixed seed"
+}

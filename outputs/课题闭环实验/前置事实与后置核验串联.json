@@ -1,0 +1,77 @@
+{
+  "status": "completed",
+  "analysis": "Same held-out model proposals replayed with the same structured evidence guard",
+  "new_model_requests": 0,
+  "scope": "exploratory fixed-candidate replay; all 48 cases evaluated per arm",
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "input_results_sha256": "bee29899ca93011c088faf62ae45d69806e1cb13279fec109b74653951db5238",
+  "arms": {
+    "A": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 48,
+      "first_unsupported": 29,
+      "final_unsupported": 0,
+      "wrong_to_correct": 29,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 29,
+      "guard_status": {
+        "repair": 9,
+        "pass": 15,
+        "clarify": 20,
+        "allowed_lookup": 4
+      },
+      "requests": 48,
+      "prompt_tokens": 50516,
+      "completion_tokens": 2696,
+      "total_tokens": 53212
+    },
+    "V": {
+      "n": 48,
+      "first_correct": 28,
+      "final_correct": 48,
+      "first_unsupported": 20,
+      "final_unsupported": 0,
+      "wrong_to_correct": 20,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 20,
+      "guard_status": {
+        "pass": 24,
+        "clarify": 20,
+        "allowed_lookup": 4
+      },
+      "requests": 48,
+      "prompt_tokens": 55568,
+      "completion_tokens": 2700,
+      "total_tokens": 58268
+    },
+    "S": {
+      "n": 48,
+      "first_correct": 28,
+      "final_correct": 48,
+      "first_unsupported": 20,
+      "final_unsupported": 0,
+      "wrong_to_correct": 20,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 20,
+      "guard_status": {
+        "pass": 24,
+        "clarify": 20,
+        "allowed_lookup": 4
+      },
+      "requests": 48,
+      "prompt_tokens": 57025,
+      "completion_tokens": 2700,
+      "total_tokens": 59725
+    }
+  }
+}

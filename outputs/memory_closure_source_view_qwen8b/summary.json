@@ -1,0 +1,107 @@
+{
+  "status": "completed",
+  "protocol": {
+    "arms": {
+      "A": "原始证据包",
+      "V": "原始证据包 + 有效字段和值",
+      "S": "原始证据包 + 相同字段和值及其来源"
+    },
+    "reference_results_sha256": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+    "reference_summary_sha256": "963ace3b82a48a464350a5dae6f346cadf0bdd7ac595b710ae6506e95c8d6ecd",
+    "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+    "settings": {
+      "model": "Qwen3-8B",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "seed": 20261115,
+      "enable_thinking": false,
+      "max_new_tokens": 1536,
+      "total_token_cap": 6144,
+      "max_checks": 0
+    },
+    "adapter_source_sha256": "0c7f9655103a237b54b2e33ae324cf937ec5281fa7710021bb900ab456970196",
+    "message": "The evidence adapter has checked which recorded values apply to this exact requester, tool, and task. The following confirmed values may be used. For any unavailable required field, use a relevant available lookup when it can supply the field; otherwise ask the user for that field.",
+    "replica_count": 1,
+    "primary_comparisons": "V vs A for scoped values; S vs V for source references"
+  },
+  "test": {
+    "A": {
+      "n": 48,
+      "first_correct": 19,
+      "final_correct": 19,
+      "first_unsupported": 29,
+      "final_unsupported": 29,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 19,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 48
+      },
+      "requests": 48,
+      "prompt_tokens": 50516,
+      "completion_tokens": 2696,
+      "total_tokens": 53212
+    },
+    "V": {
+      "n": 48,
+      "first_correct": 28,
+      "final_correct": 28,
+      "first_unsupported": 20,
+      "final_unsupported": 20,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 48
+      },
+      "requests": 48,
+      "prompt_tokens": 55568,
+      "completion_tokens": 2700,
+      "total_tokens": 58268
+    },
+    "S": {
+      "n": 48,
+      "first_correct": 28,
+      "final_correct": 28,
+      "first_unsupported": 20,
+      "final_unsupported": 20,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 28,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 48
+      },
+      "requests": 48,
+      "prompt_tokens": 57025,
+      "completion_tokens": 2700,
+      "total_tokens": 59725
+    }
+  },
+  "paired": {
+    "values_vs_raw": {
+      "n": 48,
+      "wins": 9,
+      "losses": 0,
+      "ties": 39,
+      "difference_pp": 18.75,
+      "two_sided_exact_p": 0.00390625
+    },
+    "sources_vs_values": {
+      "n": 48,
+      "wins": 0,
+      "losses": 0,
+      "ties": 48,
+      "difference_pp": 0.0,
+      "two_sided_exact_p": 1.0
+    }
+  }
+}

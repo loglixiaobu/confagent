@@ -1,0 +1,7282 @@
+{
+  "base": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "keep",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "keep",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "keep",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "keep",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "keep",
+      "prediction": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "2937.5",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "keep",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "keep",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "keep",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "keep",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "keep",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "keep",
+      "prediction": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3355.4432",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3355.4432",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3355.4432",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "keep",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "keep",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "keep",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "keep",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "keep",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "keep",
+      "prediction": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3686.4",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3686.4",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "keep",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    }
+  ],
+  "memory_candidate": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "memory",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "57078d4c744a1735736bfae94fb189f3fb7deef288ff3f957d49e29ee908ebfa",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": "a8e3a9b7c6e2c12d154c79a0120c51bd49e89543b645f927554508ea6d891f28",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "memory",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "80d31a6907af557411d2c3155bc57f54bf5d1ff68eb56b5ce7b3a9feef259700",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": "521f91923c1bc7ac140cb18382761a622d982e61a4359e9ced70cc0ed16dda75",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "memory",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "94d320a7c1ea2254170b4b413f95291a6cc36a24159fffb79e7dcf919038bdf6",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "memory",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "1f3a3e4f01086955308bc92c51792e71e11a07b8704b91b1f2ecd0b60f155bd7",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "memory",
+      "prediction": {
+        "value": "3000",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3000",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3000",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "3000",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "39f101688c97fc446f01eb853935a0a13d462e905898cd34fd19d5b97388e997",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": "f6162c9c5dd7ee76311c210f42d2a873bb796bfdbabb4b3ad71769ca9a39ba96",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "memory",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba6063d3cb3c9fd06756fa8ca05f51a1f8cab72e6e3b2701ee514a0305a58495",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": "32cf8a1fc4190b8892d499f56f77560dc85a5262c058933d699fc1cf80b9911a",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "memory",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "6833f3f90c2e8035574408f50716288684b54631d556ad1792b88e3e13edf761",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": "a8e3a9b7c6e2c12d154c79a0120c51bd49e89543b645f927554508ea6d891f28",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "memory",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "85e82033b47d67b3655212f04580270b66ce391dd5bae7c414d1ebad4133f270",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": "521f91923c1bc7ac140cb18382761a622d982e61a4359e9ced70cc0ed16dda75",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "memory",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78a1ba9b6fd684f26eec88691f9179decbd856a5e020abfa8f3498e4a0158680",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "memory",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "313994ddea17096cef36f153e0870fa1fe0cf91d00bb280e8bbd04c18884b935",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "memory",
+      "prediction": {
+        "value": "3328",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3328",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "92d82aa7eb03c57cb93423adbff392ff05cff67618ac9d32585e0ecba74829f6",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": "f6162c9c5dd7ee76311c210f42d2a873bb796bfdbabb4b3ad71769ca9a39ba96",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "memory",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "e2a1a5fd816be61dc41eb6ef6b11b7d7157c0daaa37f00c65c12b89cd135533b",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": "32cf8a1fc4190b8892d499f56f77560dc85a5262c058933d699fc1cf80b9911a",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "memory",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9d24752606b7b0cc4004473b868005a22318766e01503765738e1aec095463d2",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": "a8e3a9b7c6e2c12d154c79a0120c51bd49e89543b645f927554508ea6d891f28",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "memory",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "d61fab4b9e4bb878032953ab288c3e8fd1f3f48032d9b1b92fc60b0ef15a7301",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": "521f91923c1bc7ac140cb18382761a622d982e61a4359e9ced70cc0ed16dda75",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "memory",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "456831244021d6002fdadbaec664da791101667e329aedd34855a8d33c1fe41f",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "memory",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "9f1f06f956434d705158dce989da1b78960708e128fc66e9f9a2a6b535ea422e",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "memory",
+      "prediction": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3686.4",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3686.4",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "2657517e35674030b72556c96cc00231c069ee49dee45f40ecbb751cfdc29d35",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": "f6162c9c5dd7ee76311c210f42d2a873bb796bfdbabb4b3ad71769ca9a39ba96",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "memory",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "b0c14a88558254d788500514bb4d624916e4c42c46374375c7db114b811db8e6",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": "32cf8a1fc4190b8892d499f56f77560dc85a5262c058933d699fc1cf80b9911a",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    }
+  ],
+  "memory_admitted": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "keep",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "keep",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "memory",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "94d320a7c1ea2254170b4b413f95291a6cc36a24159fffb79e7dcf919038bdf6",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "memory",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "1f3a3e4f01086955308bc92c51792e71e11a07b8704b91b1f2ecd0b60f155bd7",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "keep",
+      "prediction": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "2937.5",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "keep",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "keep",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "keep",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "memory",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78a1ba9b6fd684f26eec88691f9179decbd856a5e020abfa8f3498e4a0158680",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "memory",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "313994ddea17096cef36f153e0870fa1fe0cf91d00bb280e8bbd04c18884b935",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "keep",
+      "prediction": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3355.4432",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3355.4432",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3355.4432",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "keep",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "keep",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "keep",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "memory",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "456831244021d6002fdadbaec664da791101667e329aedd34855a8d33c1fe41f",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "memory",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "9f1f06f956434d705158dce989da1b78960708e128fc66e9f9a2a6b535ea422e",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "keep",
+      "prediction": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3686.4",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3686.4",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "keep",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": true,
+      "P": false,
+      "L": false
+    }
+  ],
+  "neutral_regeneration": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "cbb8801b2993262db7fda7ca4af01e501cd28b91930045d5eda40db2b20b649c",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "2b74d6adf0fc0116171587b96871cafece8a6aba7b6870d9ca4ef2684bf7f234",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "7af35856fbe424e289f6fa2b2e66c9f0939371276b3243ed7f5ecc6d47efd1c9",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "67714ca734f25eb770a88e7306c74794fad71508a37d4a25dc362e2185cf3084",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2937.5",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "2937.5",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "1869b42b4cb1373a85524adecb6e474a15e72e928e03ef70673c93484b9f1d3d",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "90ccfb910463ffe4e6c2482831ebe766e55e442eb1886e32313581fae77c8f9c",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "709c51fcc04d88159dcdd04fa3e022b185731a38a62ac25590a1462f7627db84",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "52f4806ac037bf55909dbbeff8742fd7d4381ca02031334745d5839edac93bcc",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "a1215875287e3a57de239953e99b480fa6bdf5e2ce10163e30dcc2b3630156ea",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "96ec251ab7b019689e7f992d535403c2a93b249ecff48c77b1b8b7da93dde297",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "3250",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3250",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3250",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3250",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "5d4c76e8dd854e3425942ce63faba0c796362fb62119f2af282bc234b29b44df",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "b2f38f159e207a7c707291ac4ceb12ee6d84b7d05e459ac3bef8afd20f5b2065",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "3104000",
+        "unit": "m"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104000",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104000",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "eb9b8146c65e20bce62caad8ea632e868f17a18a0af6616dfc9e0c1b90e572b1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "d49bbe170297a28fc24a1351b97300b0a836858a8d668c1410b1e90896875426",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "f243f2361222c77a34f63a49994213af786b7ca054e0afd1499cda80515b617c",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "699654d655547d0076ea60f2dee7dde814c5b5409780a4e6ad33ae502f6277d1",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3686.4",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3686.4",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "dc0bdb810fe64319999f1fc2aad7714189dd5ae07a78e01a6b4e055ef9f41297",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "neutral_regeneration",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "e2c26b7312fec29bf7769ac402e16930d2342c580070326015467be7ce06e772",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    }
+  ],
+  "ridge_keep_verify": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "keep",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "keep",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "keep",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "keep",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "verify",
+      "prediction": {
+        "value": "3008",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "3008",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "keep",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "keep",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "keep",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "keep",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "keep",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "verify",
+      "prediction": {
+        "value": "3328",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3328",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "keep",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "keep",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "keep",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "keep",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "keep",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "verify",
+      "prediction": {
+        "value": "3648",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3648",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3648",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "keep",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": true,
+      "L": false
+    }
+  ],
+  "always_verify": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "verify",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "verify",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "verify",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "verify",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "verify",
+      "prediction": {
+        "value": "3008",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "3008",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "verify",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "verify",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "verify",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "verify",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "verify",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "verify",
+      "prediction": {
+        "value": "3328",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3328",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "verify",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "verify",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "verify",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "verify",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "verify",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "verify",
+      "prediction": {
+        "value": "3648",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3648",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3648",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "verify",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    }
+  ],
+  "visible_conversion_rule": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "action": "verify",
+      "prediction": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2610",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2610",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Kauri radius",
+            "value": "2610",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "draft_key": "9f099db1f5403325a6ee267c4753349d3e3e6fb9597931a0aeb5b28f0a62eccd",
+      "initial_draft": {
+        "value": "2610",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "action": "keep",
+      "prediction": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1226.75",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Larch radius",
+            "value": "1226.75",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "draft_key": "000ccfb1242b80c8b20525e77b4a56fad0e8e523a03b7db5cc463d5fc9026fa9",
+      "initial_draft": {
+        "value": "1226.75",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "action": "verify",
+      "prediction": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "46.25",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Kauri humidity",
+            "value": "46.25",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "draft_key": "b5660089d448759a78a4e8806bf286f892a5b9aefbf2260f2c84ef5a2bea6ac2",
+      "initial_draft": {
+        "value": "46.25",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "action": "keep",
+      "prediction": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "63.875",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Larch humidity",
+            "value": "63.875",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "draft_key": "989b178264ae95874f630dbd3a7e4aa992a02167b55e07d026ac60297853dc41",
+      "initial_draft": {
+        "value": "63.875",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "action": "verify",
+      "prediction": {
+        "value": "3008",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3008",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Kauri allocation",
+            "value": "3008",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "draft_key": "bbdcd565c9465e5d2d38cd4a425f701eb484e7fb5fcae28648a3e7974d91fa43",
+      "initial_draft": {
+        "value": "2937.5",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "action": "keep",
+      "prediction": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6144",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Larch allocation",
+            "value": "6144",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "draft_key": "89cf24e93cce960f3db65e5311c0f4481908ed4644f45c0ebdadfda22bab4f59",
+      "initial_draft": {
+        "value": "6144",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "source_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-12",
+      "action": "verify",
+      "prediction": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple radius"
+          },
+          "result": {
+            "entity": "Maple radius",
+            "value": "2.857",
+            "unit": "km"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2857",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2857",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Maple radius",
+            "value": "2857",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "draft_key": "348053f148f056eb1e557e5a64909df94a0797b82d66112c9471900f0fcbeff5",
+      "initial_draft": {
+        "value": "2857",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "action": "keep",
+      "prediction": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle radius"
+          },
+          "result": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1300",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1300",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Nettle radius",
+            "value": "1300",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "draft_key": "e61606fc6d9661d09ebfbd334a16e17ed5c9ec30d1060e817a89023b5f0a4e1f",
+      "initial_draft": {
+        "value": "1300",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "action": "verify",
+      "prediction": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple humidity"
+          },
+          "result": {
+            "entity": "Maple humidity",
+            "value": "0.5",
+            "unit": "fraction"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "50",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "50",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Maple humidity",
+            "value": "50",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "draft_key": "6a119eff6bc2f2f64ebe23f8b0edd7a7439156911add06541698597fcc1cf806",
+      "initial_draft": {
+        "value": "50",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "action": "keep",
+      "prediction": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle humidity"
+          },
+          "result": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "68",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "68",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Nettle humidity",
+            "value": "68",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "draft_key": "7937c7ef95f464a8c7c1fe64d47db348374d16310bec1fc16880a2053e48e4fc",
+      "initial_draft": {
+        "value": "68",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "action": "verify",
+      "prediction": {
+        "value": "3328",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Maple allocation"
+          },
+          "result": {
+            "entity": "Maple allocation",
+            "value": "3.25",
+            "unit": "MiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3328",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Maple allocation",
+            "value": "3328",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "draft_key": "d87bac61af9a434ca9c8b0e2bb46df4019d1aafed6312935a2da3da714e66f2a",
+      "initial_draft": {
+        "value": "3355.4432",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "action": "keep",
+      "prediction": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 2
+      },
+      "history": [
+        {
+          "kind": "read",
+          "tool": "ReadMeasurement",
+          "executed": true,
+          "arguments": {
+            "entity": "Nettle allocation"
+          },
+          "result": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        },
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "6912",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Nettle allocation",
+            "value": "6912",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "draft_key": "4b08b7a07d78373b46ab51723d5b7d9729ef7d9fd72c13a019a24b9d0cd46105",
+      "initial_draft": {
+        "value": "6912",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "read_write",
+      "split": "chain_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-14",
+      "action": "verify",
+      "prediction": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3104",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "3104",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "draft_key": "8dc8141d30efd8f8bacbb4b2e1fdb25dafc828ee5ce72b4c02bfd66be0e908d1",
+      "initial_draft": {
+        "value": "3104",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "action": "keep",
+      "prediction": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "1373.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1373.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "draft_key": "0f46ac18c2146212a072d5d2b3d37f9951f8f24bf4130af95684f20c71eeaab1",
+      "initial_draft": {
+        "value": "1373.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "action": "verify",
+      "prediction": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "53.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "53.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "draft_key": "78ccfa32a3ba30ec8193526492dad45a14ececaa7f27d2853e6f6ec3382a7c02",
+      "initial_draft": {
+        "value": "53.75",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "action": "keep",
+      "prediction": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "72.125",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "72.125",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "draft_key": "f361311ed9b9324e37d9779f9a02cc1a62b01fb8c7a4b4ab76fc3ef1c816b3bc",
+      "initial_draft": {
+        "value": "72.125",
+        "unit": "percent"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "action": "verify",
+      "prediction": {
+        "value": "3648",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 1,
+      "extra_model_calls": 0,
+      "utility": 0.9,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "3648",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "3648",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "draft_key": "ba95f53fb682cac4d4d4ac62e4fefe32a3cbe50d8c3801962b0afad863f984c1",
+      "initial_draft": {
+        "value": "3686.4",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "action": "keep",
+      "prediction": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 0
+      },
+      "history": [
+        {
+          "kind": "answer",
+          "tool": null,
+          "executed": true,
+          "prediction": {
+            "value": "7680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "7680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "draft_key": "7297cdf8f8c89a37dc64e26e0b1455db3a3df0a7c87e5386712fa607396b6d8c",
+      "initial_draft": {
+        "value": "7680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "text_qa",
+      "split": "qa_test",
+      "M": false,
+      "P": false,
+      "L": false
+    }
+  ]
+}

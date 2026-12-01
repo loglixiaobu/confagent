@@ -1,0 +1,93 @@
+{
+  "status": "completed",
+  "original_files_sha256": {
+    "validation_results.json": "42ddddd62c64ef6e77c1a2c644b733ee943432cc2ce7b49076986786dd8304eb",
+    "test_results.json": "71c894e97691e47b424cfa2e8069f84a2a43e62a0c0d5812eff02b95104ab95c"
+  },
+  "cases_sha256": "8e7d204ab59b547b7f3b21e8c1c45bd98ad50b92789aeddefd7fd3eb2faffc4e",
+  "metrics": {
+    "validation/A": {
+      "n": 8,
+      "first_correct": 6,
+      "final_correct": 7,
+      "first_unsupported": 1,
+      "final_unsupported": 0,
+      "wrong_to_correct": 1,
+      "correct_to_wrong": 0,
+      "correct_calls": 0,
+      "correct_clarifications": 7,
+      "unnecessary_clarifications": 0,
+      "changed": 1,
+      "guard_status": {
+        "clarify": 1,
+        "no_call": 7
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "validation/B": {
+      "n": 8,
+      "first_correct": 8,
+      "final_correct": 8,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 2,
+      "correct_clarifications": 6,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "no_call": 6,
+        "pass": 2
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "test/A": {
+      "n": 24,
+      "first_correct": 16,
+      "final_correct": 20,
+      "first_unsupported": 4,
+      "final_unsupported": 0,
+      "wrong_to_correct": 4,
+      "correct_to_wrong": 0,
+      "correct_calls": 0,
+      "correct_clarifications": 20,
+      "unnecessary_clarifications": 0,
+      "changed": 4,
+      "guard_status": {
+        "no_call": 20,
+        "clarify": 4
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "test/B": {
+      "n": 24,
+      "first_correct": 24,
+      "final_correct": 24,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 24,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "pass": 24
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  }
+}

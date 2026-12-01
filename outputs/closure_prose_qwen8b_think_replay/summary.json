@@ -1,0 +1,300 @@
+{
+  "status": "completed",
+  "scope": "复用上一轮 Qwen3-8B 的真实候选，模拟上游无遗漏抽取、字段缺失与错误取值。这组衡量核验对证据质量的依赖。",
+  "arms": {
+    "A": {
+      "n": 48,
+      "first_correct": 16,
+      "final_correct": 16,
+      "first_unsupported": 24,
+      "final_unsupported": 24,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 16,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 48
+      },
+      "requests": 48,
+      "prompt_tokens": 50324,
+      "completion_tokens": 50216,
+      "total_tokens": 100540
+    },
+    "N": {
+      "n": 48,
+      "first_correct": 16,
+      "final_correct": 4,
+      "first_unsupported": 24,
+      "final_unsupported": 32,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 12,
+      "correct_calls": 4,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 21,
+      "guard_status": {
+        "pass": 19,
+        "no_call": 8,
+        "repair": 17,
+        "blocked_wrong_tool": 4
+      },
+      "requests": 48,
+      "prompt_tokens": 50324,
+      "completion_tokens": 50216,
+      "total_tokens": 100540
+    },
+    "V": {
+      "n": 48,
+      "first_correct": 16,
+      "final_correct": 40,
+      "first_unsupported": 24,
+      "final_unsupported": 0,
+      "wrong_to_correct": 24,
+      "correct_to_wrong": 0,
+      "correct_calls": 22,
+      "correct_clarifications": 18,
+      "unnecessary_clarifications": 0,
+      "changed": 24,
+      "guard_status": {
+        "pass": 12,
+        "no_call": 8,
+        "clarify": 18,
+        "allowed_lookup": 4,
+        "repair": 6
+      },
+      "requests": 48,
+      "prompt_tokens": 50324,
+      "completion_tokens": 50216,
+      "total_tokens": 100540
+    },
+    "S": {
+      "n": 48,
+      "first_correct": 16,
+      "final_correct": 40,
+      "first_unsupported": 24,
+      "final_unsupported": 0,
+      "wrong_to_correct": 24,
+      "correct_to_wrong": 0,
+      "correct_calls": 22,
+      "correct_clarifications": 18,
+      "unnecessary_clarifications": 0,
+      "changed": 24,
+      "guard_status": {
+        "pass": 12,
+        "no_call": 8,
+        "clarify": 18,
+        "allowed_lookup": 4,
+        "repair": 6
+      },
+      "requests": 48,
+      "prompt_tokens": 50324,
+      "completion_tokens": 50216,
+      "total_tokens": 100540
+    }
+  },
+  "paired": {
+    "V_vs_A": {
+      "n": 48,
+      "wins": 24,
+      "losses": 0,
+      "ties": 24,
+      "difference_pp": 50.0,
+      "two_sided_exact_p": 1.1920928955078125e-07
+    },
+    "V_vs_N": {
+      "n": 48,
+      "wins": 36,
+      "losses": 0,
+      "ties": 12,
+      "difference_pp": 75.0,
+      "two_sided_exact_p": 2.9103830456733704e-11
+    },
+    "S_vs_V": {
+      "n": 48,
+      "wins": 0,
+      "losses": 0,
+      "ties": 48,
+      "difference_pp": 0.0,
+      "two_sided_exact_p": 1.0
+    }
+  },
+  "evidence": {
+    "N": {
+      "expected": 120,
+      "selected": 144,
+      "value_correct": 92,
+      "value_and_source_correct": 92,
+      "unavailable_but_selected": 24
+    },
+    "V": {
+      "expected": 120,
+      "selected": 120,
+      "value_correct": 120,
+      "value_and_source_correct": 120,
+      "unavailable_but_selected": 0
+    }
+  },
+  "stress": {
+    "drop_25": {
+      "N": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 8,
+        "first_unsupported": 24,
+        "final_unsupported": 16,
+        "wrong_to_correct": 3,
+        "correct_to_wrong": 11,
+        "correct_calls": 6,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 7,
+        "changed": 29,
+        "guard_status": {
+          "pass": 10,
+          "no_call": 8,
+          "repair": 11,
+          "clarify": 15,
+          "allowed_lookup": 1,
+          "blocked_wrong_tool": 3
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      },
+      "V": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 24,
+        "first_unsupported": 24,
+        "final_unsupported": 0,
+        "wrong_to_correct": 14,
+        "correct_to_wrong": 6,
+        "correct_calls": 12,
+        "correct_clarifications": 12,
+        "unnecessary_clarifications": 9,
+        "changed": 30,
+        "guard_status": {
+          "pass": 7,
+          "no_call": 8,
+          "clarify": 27,
+          "allowed_lookup": 3,
+          "repair": 2,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      }
+    },
+    "drop_50": {
+      "N": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 4,
+        "first_unsupported": 24,
+        "final_unsupported": 8,
+        "wrong_to_correct": 1,
+        "correct_to_wrong": 13,
+        "correct_calls": 3,
+        "correct_clarifications": 1,
+        "unnecessary_clarifications": 10,
+        "changed": 35,
+        "guard_status": {
+          "clarify": 26,
+          "no_call": 8,
+          "repair": 6,
+          "pass": 4,
+          "blocked_wrong_tool": 3,
+          "allowed_lookup": 1
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      },
+      "V": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 8,
+        "first_unsupported": 24,
+        "final_unsupported": 0,
+        "wrong_to_correct": 3,
+        "correct_to_wrong": 11,
+        "correct_calls": 5,
+        "correct_clarifications": 3,
+        "unnecessary_clarifications": 14,
+        "changed": 35,
+        "guard_status": {
+          "clarify": 32,
+          "no_call": 8,
+          "pass": 4,
+          "blocked_wrong_tool": 3,
+          "allowed_lookup": 1
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      }
+    },
+    "alter_25": {
+      "N": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 4,
+        "first_unsupported": 24,
+        "final_unsupported": 32,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 12,
+        "correct_calls": 4,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 0,
+        "changed": 30,
+        "guard_status": {
+          "pass": 10,
+          "no_call": 8,
+          "repair": 26,
+          "blocked_wrong_tool": 4
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      },
+      "V": {
+        "n": 48,
+        "first_correct": 16,
+        "final_correct": 24,
+        "first_unsupported": 24,
+        "final_unsupported": 0,
+        "wrong_to_correct": 14,
+        "correct_to_wrong": 6,
+        "correct_calls": 12,
+        "correct_clarifications": 12,
+        "unnecessary_clarifications": 9,
+        "changed": 30,
+        "guard_status": {
+          "pass": 7,
+          "no_call": 8,
+          "clarify": 27,
+          "allowed_lookup": 3,
+          "repair": 2,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 48,
+        "prompt_tokens": 50324,
+        "completion_tokens": 50216,
+        "total_tokens": 100540
+      }
+    }
+  },
+  "extraction_status": {
+    "simulated_perfect_extraction": 48
+  },
+  "extraction_requests": 0,
+  "extraction_total_tokens": 0,
+  "extraction_tokens_if_gated_on_calls": 0
+}

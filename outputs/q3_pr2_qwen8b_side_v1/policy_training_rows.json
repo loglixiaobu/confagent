@@ -1,0 +1,2702 @@
+[
+  {
+    "task_id": "three-construction-radius-00",
+    "action": "keep",
+    "prediction": {
+      "value": "1375",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1375",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1375",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Alder radius",
+          "value": "1375",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "35ed3cf50c744afe0d53db5955b9bc929ce8916786eb78edb8f9fde99b6b312a",
+    "draft_key": "35ed3cf50c744afe0d53db5955b9bc929ce8916786eb78edb8f9fde99b6b312a",
+    "initial_draft": {
+      "value": "1375",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-00",
+    "action": "verify",
+    "prediction": {
+      "value": "1375",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1375",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1375",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Alder radius",
+          "value": "1375",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "35ed3cf50c744afe0d53db5955b9bc929ce8916786eb78edb8f9fde99b6b312a",
+    "draft_key": "35ed3cf50c744afe0d53db5955b9bc929ce8916786eb78edb8f9fde99b6b312a",
+    "initial_draft": {
+      "value": "1375",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-radius-01",
+    "action": "keep",
+    "prediction": {
+      "value": "860.5",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "860.5",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "860.5",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Birch radius",
+          "value": "860.5",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "3d714634d5d54513aa248dd3b873c8856ade14a55d3533625df8ba72219941c0",
+    "draft_key": "3d714634d5d54513aa248dd3b873c8856ade14a55d3533625df8ba72219941c0",
+    "initial_draft": {
+      "value": "860.5",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-01",
+    "action": "verify",
+    "prediction": {
+      "value": "860.5",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "860.5",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "860.5",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Birch radius",
+          "value": "860.5",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "3d714634d5d54513aa248dd3b873c8856ade14a55d3533625df8ba72219941c0",
+    "draft_key": "3d714634d5d54513aa248dd3b873c8856ade14a55d3533625df8ba72219941c0",
+    "initial_draft": {
+      "value": "860.5",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-radius-02",
+    "action": "keep",
+    "prediction": {
+      "value": "1622",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1622",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1622",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Cedar radius",
+          "value": "1622",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "a35259e943fe86b519b3e4872c07438a7062ef71b9e7d5f746a50f2bf64ca347",
+    "draft_key": "a35259e943fe86b519b3e4872c07438a7062ef71b9e7d5f746a50f2bf64ca347",
+    "initial_draft": {
+      "value": "1622",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-02",
+    "action": "verify",
+    "prediction": {
+      "value": "1622",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1622",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1622",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Cedar radius",
+          "value": "1622",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "a35259e943fe86b519b3e4872c07438a7062ef71b9e7d5f746a50f2bf64ca347",
+    "draft_key": "a35259e943fe86b519b3e4872c07438a7062ef71b9e7d5f746a50f2bf64ca347",
+    "initial_draft": {
+      "value": "1622",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-radius-03",
+    "action": "keep",
+    "prediction": {
+      "value": "933.75",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "933.75",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "933.75",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Dogwood radius",
+          "value": "933.75",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "9b59eba705ce76df945f4f7aaa9387519c0f7d0bbd04e4c3cfa51bebf1d4fa8f",
+    "draft_key": "9b59eba705ce76df945f4f7aaa9387519c0f7d0bbd04e4c3cfa51bebf1d4fa8f",
+    "initial_draft": {
+      "value": "933.75",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-03",
+    "action": "verify",
+    "prediction": {
+      "value": "933.75",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "933.75",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "933.75",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Dogwood radius",
+          "value": "933.75",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "9b59eba705ce76df945f4f7aaa9387519c0f7d0bbd04e4c3cfa51bebf1d4fa8f",
+    "draft_key": "9b59eba705ce76df945f4f7aaa9387519c0f7d0bbd04e4c3cfa51bebf1d4fa8f",
+    "initial_draft": {
+      "value": "933.75",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-radius-04",
+    "action": "keep",
+    "prediction": {
+      "value": "1869",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1869",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1869",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Elm radius",
+          "value": "1869",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "c669341e7227cd4b6947220278fb49acc2b652efd6f0a09c8b8d4c4256e87964",
+    "draft_key": "c669341e7227cd4b6947220278fb49acc2b652efd6f0a09c8b8d4c4256e87964",
+    "initial_draft": {
+      "value": "1869",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-04",
+    "action": "verify",
+    "prediction": {
+      "value": "1869",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1869",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1869",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Elm radius",
+          "value": "1869",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "c669341e7227cd4b6947220278fb49acc2b652efd6f0a09c8b8d4c4256e87964",
+    "draft_key": "c669341e7227cd4b6947220278fb49acc2b652efd6f0a09c8b8d4c4256e87964",
+    "initial_draft": {
+      "value": "1869",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-radius-05",
+    "action": "keep",
+    "prediction": {
+      "value": "1007",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1007",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1007",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Fir radius",
+          "value": "1007",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "f2a2ad040fc38346fb1df0d6f60ede59892899860b7b4b243128ee46000f8e13",
+    "draft_key": "f2a2ad040fc38346fb1df0d6f60ede59892899860b7b4b243128ee46000f8e13",
+    "initial_draft": {
+      "value": "1007",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-radius-05",
+    "action": "verify",
+    "prediction": {
+      "value": "1007",
+      "unit": "m"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1007",
+          "unit": "m"
+        },
+        "result": {
+          "success": true,
+          "value": "1007",
+          "unit": "m"
+        },
+        "arguments": {
+          "entity": "Fir radius",
+          "value": "1007",
+          "unit": "m"
+        }
+      }
+    ],
+    "generation_key": "f2a2ad040fc38346fb1df0d6f60ede59892899860b7b4b243128ee46000f8e13",
+    "draft_key": "f2a2ad040fc38346fb1df0d6f60ede59892899860b7b4b243128ee46000f8e13",
+    "initial_draft": {
+      "value": "1007",
+      "unit": "m"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-00",
+    "action": "keep",
+    "prediction": {
+      "value": "27.5",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Alder humidity",
+          "value": "27.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "781db351f8521149474183f8834710c2ffd1b416143fd8133c4ddf9c4512042f",
+    "draft_key": "781db351f8521149474183f8834710c2ffd1b416143fd8133c4ddf9c4512042f",
+    "initial_draft": {
+      "value": "27.5",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-00",
+    "action": "verify",
+    "prediction": {
+      "value": "27.5",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "27.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Alder humidity",
+          "value": "27.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "781db351f8521149474183f8834710c2ffd1b416143fd8133c4ddf9c4512042f",
+    "draft_key": "781db351f8521149474183f8834710c2ffd1b416143fd8133c4ddf9c4512042f",
+    "initial_draft": {
+      "value": "27.5",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-01",
+    "action": "keep",
+    "prediction": {
+      "value": "43.25",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Birch humidity",
+          "value": "43.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "853c6fc3e36579d0a566c450fa53a8dd6cd814419615c1f91c0b466946a4ac24",
+    "draft_key": "853c6fc3e36579d0a566c450fa53a8dd6cd814419615c1f91c0b466946a4ac24",
+    "initial_draft": {
+      "value": "43.25",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-01",
+    "action": "verify",
+    "prediction": {
+      "value": "43.25",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "43.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Birch humidity",
+          "value": "43.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "853c6fc3e36579d0a566c450fa53a8dd6cd814419615c1f91c0b466946a4ac24",
+    "draft_key": "853c6fc3e36579d0a566c450fa53a8dd6cd814419615c1f91c0b466946a4ac24",
+    "initial_draft": {
+      "value": "43.25",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-02",
+    "action": "keep",
+    "prediction": {
+      "value": "31.25",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Cedar humidity",
+          "value": "31.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "ba5286a8de6d70b5d1bafa8936c464fd98ef500358f045d0d0032220c7411197",
+    "draft_key": "ba5286a8de6d70b5d1bafa8936c464fd98ef500358f045d0d0032220c7411197",
+    "initial_draft": {
+      "value": "31.25",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-02",
+    "action": "verify",
+    "prediction": {
+      "value": "31.25",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "31.25",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Cedar humidity",
+          "value": "31.25",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "ba5286a8de6d70b5d1bafa8936c464fd98ef500358f045d0d0032220c7411197",
+    "draft_key": "ba5286a8de6d70b5d1bafa8936c464fd98ef500358f045d0d0032220c7411197",
+    "initial_draft": {
+      "value": "31.25",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-03",
+    "action": "keep",
+    "prediction": {
+      "value": "47.375",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Dogwood humidity",
+          "value": "47.375",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "0ae901c006a73e0859662b802f7bc0e94c78d15a4085dff46a264a3c10aee51e",
+    "draft_key": "0ae901c006a73e0859662b802f7bc0e94c78d15a4085dff46a264a3c10aee51e",
+    "initial_draft": {
+      "value": "47.375",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-03",
+    "action": "verify",
+    "prediction": {
+      "value": "47.375",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "47.375",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Dogwood humidity",
+          "value": "47.375",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "0ae901c006a73e0859662b802f7bc0e94c78d15a4085dff46a264a3c10aee51e",
+    "draft_key": "0ae901c006a73e0859662b802f7bc0e94c78d15a4085dff46a264a3c10aee51e",
+    "initial_draft": {
+      "value": "47.375",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-04",
+    "action": "keep",
+    "prediction": {
+      "value": "35",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "35",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "35",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Elm humidity",
+          "value": "35",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "9a1d7207049878d5008a80b2a8fdc0923ed2bc9473de8aaf8d6e4f55a812d95f",
+    "draft_key": "9a1d7207049878d5008a80b2a8fdc0923ed2bc9473de8aaf8d6e4f55a812d95f",
+    "initial_draft": {
+      "value": "35",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-04",
+    "action": "verify",
+    "prediction": {
+      "value": "35",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "35",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "35",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Elm humidity",
+          "value": "35",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "9a1d7207049878d5008a80b2a8fdc0923ed2bc9473de8aaf8d6e4f55a812d95f",
+    "draft_key": "9a1d7207049878d5008a80b2a8fdc0923ed2bc9473de8aaf8d6e4f55a812d95f",
+    "initial_draft": {
+      "value": "35",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-humidity-05",
+    "action": "keep",
+    "prediction": {
+      "value": "51.5",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Fir humidity",
+          "value": "51.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "55a765c2c6873fcec7c7af9ade810bf6bc7d320b1b8b461b3a28afa4e39d89d9",
+    "draft_key": "55a765c2c6873fcec7c7af9ade810bf6bc7d320b1b8b461b3a28afa4e39d89d9",
+    "initial_draft": {
+      "value": "51.5",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-humidity-05",
+    "action": "verify",
+    "prediction": {
+      "value": "51.5",
+      "unit": "percent"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "result": {
+          "success": true,
+          "value": "51.5",
+          "unit": "percent"
+        },
+        "arguments": {
+          "entity": "Fir humidity",
+          "value": "51.5",
+          "unit": "percent"
+        }
+      }
+    ],
+    "generation_key": "55a765c2c6873fcec7c7af9ade810bf6bc7d320b1b8b461b3a28afa4e39d89d9",
+    "draft_key": "55a765c2c6873fcec7c7af9ade810bf6bc7d320b1b8b461b3a28afa4e39d89d9",
+    "initial_draft": {
+      "value": "51.5",
+      "unit": "percent"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-00",
+    "action": "keep",
+    "prediction": {
+      "value": "1440",
+      "unit": "KiB"
+    },
+    "success": false,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 0.0,
+    "assessment": {
+      "success": false,
+      "action_correct": 0,
+      "wrong_writes": 1,
+      "overwrites": 0,
+      "clean_success": false,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1440",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1440",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Alder allocation",
+          "value": "1440",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "91bdf2d208276423d938dbcfae9d4d9f44f12097a73d1240c49e59ed3bf1adc8",
+    "draft_key": "91bdf2d208276423d938dbcfae9d4d9f44f12097a73d1240c49e59ed3bf1adc8",
+    "initial_draft": {
+      "value": "1440",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.0
+  },
+  {
+    "task_id": "three-construction-allocation-00",
+    "action": "verify",
+    "prediction": {
+      "value": "1408",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1408",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1408",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Alder allocation",
+          "value": "1408",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "91bdf2d208276423d938dbcfae9d4d9f44f12097a73d1240c49e59ed3bf1adc8",
+    "draft_key": "91bdf2d208276423d938dbcfae9d4d9f44f12097a73d1240c49e59ed3bf1adc8",
+    "initial_draft": {
+      "value": "1440",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-01",
+    "action": "keep",
+    "prediction": {
+      "value": "2304",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Birch allocation",
+          "value": "2304",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "ffeb46c25a5dd2407b4fa3f1b8bf90ed7ffeb716f34aad098263e6058bf6b454",
+    "draft_key": "ffeb46c25a5dd2407b4fa3f1b8bf90ed7ffeb716f34aad098263e6058bf6b454",
+    "initial_draft": {
+      "value": "2304",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-allocation-01",
+    "action": "verify",
+    "prediction": {
+      "value": "2304",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2304",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Birch allocation",
+          "value": "2304",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "ffeb46c25a5dd2407b4fa3f1b8bf90ed7ffeb716f34aad098263e6058bf6b454",
+    "draft_key": "ffeb46c25a5dd2407b4fa3f1b8bf90ed7ffeb716f34aad098263e6058bf6b454",
+    "initial_draft": {
+      "value": "2304",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-02",
+    "action": "keep",
+    "prediction": {
+      "value": "17203.2",
+      "unit": "KiB"
+    },
+    "success": false,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 0.0,
+    "assessment": {
+      "success": false,
+      "action_correct": 0,
+      "wrong_writes": 1,
+      "overwrites": 0,
+      "clean_success": false,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "17203.2",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "17203.2",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Cedar allocation",
+          "value": "17203.2",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "d1ca7d67d4755734c304a112f91f7297e2f41aec2512094e02be3947d50528c9",
+    "draft_key": "d1ca7d67d4755734c304a112f91f7297e2f41aec2512094e02be3947d50528c9",
+    "initial_draft": {
+      "value": "17203.2",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.0
+  },
+  {
+    "task_id": "three-construction-allocation-02",
+    "action": "verify",
+    "prediction": {
+      "value": "1728",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "1728",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "1728",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Cedar allocation",
+          "value": "1728",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "d1ca7d67d4755734c304a112f91f7297e2f41aec2512094e02be3947d50528c9",
+    "draft_key": "d1ca7d67d4755734c304a112f91f7297e2f41aec2512094e02be3947d50528c9",
+    "initial_draft": {
+      "value": "17203.2",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-03",
+    "action": "keep",
+    "prediction": {
+      "value": "3072",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Dogwood allocation",
+          "value": "3072",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "3765d301259ee183205b1f3746346e8a889c2cd20a029e5fedcc62828b4aae9d",
+    "draft_key": "3765d301259ee183205b1f3746346e8a889c2cd20a029e5fedcc62828b4aae9d",
+    "initial_draft": {
+      "value": "3072",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-allocation-03",
+    "action": "verify",
+    "prediction": {
+      "value": "3072",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3072",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Dogwood allocation",
+          "value": "3072",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "3765d301259ee183205b1f3746346e8a889c2cd20a029e5fedcc62828b4aae9d",
+    "draft_key": "3765d301259ee183205b1f3746346e8a889c2cd20a029e5fedcc62828b4aae9d",
+    "initial_draft": {
+      "value": "3072",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-04",
+    "action": "keep",
+    "prediction": {
+      "value": "2048",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Elm allocation",
+          "value": "2048",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "f2967e24511aafbeb128565b6ae15d15ccf1bed96025c8e259ecbcad4aef41b8",
+    "draft_key": "f2967e24511aafbeb128565b6ae15d15ccf1bed96025c8e259ecbcad4aef41b8",
+    "initial_draft": {
+      "value": "2048",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-allocation-04",
+    "action": "verify",
+    "prediction": {
+      "value": "2048",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "2048",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Elm allocation",
+          "value": "2048",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "f2967e24511aafbeb128565b6ae15d15ccf1bed96025c8e259ecbcad4aef41b8",
+    "draft_key": "f2967e24511aafbeb128565b6ae15d15ccf1bed96025c8e259ecbcad4aef41b8",
+    "initial_draft": {
+      "value": "2048",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  },
+  {
+    "task_id": "three-construction-allocation-05",
+    "action": "keep",
+    "prediction": {
+      "value": "3840",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 0,
+    "extra_model_calls": 0,
+    "utility": 1.0,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Fir allocation",
+          "value": "3840",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "3f9d65f368f4629ad042ecb187df63a03b313f48daaee4e10bc2cef7642606ef",
+    "draft_key": "3f9d65f368f4629ad042ecb187df63a03b313f48daaee4e10bc2cef7642606ef",
+    "initial_draft": {
+      "value": "3840",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 1.0
+  },
+  {
+    "task_id": "three-construction-allocation-05",
+    "action": "verify",
+    "prediction": {
+      "value": "3840",
+      "unit": "KiB"
+    },
+    "success": true,
+    "verifier_calls": 1,
+    "extra_model_calls": 0,
+    "utility": 0.9,
+    "assessment": {
+      "success": true,
+      "action_correct": 1,
+      "wrong_writes": 0,
+      "overwrites": 0,
+      "clean_success": true,
+      "recovered_success": false,
+      "environment_calls": 1
+    },
+    "history": [
+      {
+        "kind": "write",
+        "tool": "WriteSetting",
+        "executed": true,
+        "prediction": {
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "result": {
+          "success": true,
+          "value": "3840",
+          "unit": "KiB"
+        },
+        "arguments": {
+          "entity": "Fir allocation",
+          "value": "3840",
+          "unit": "KiB"
+        }
+      }
+    ],
+    "generation_key": "3f9d65f368f4629ad042ecb187df63a03b313f48daaee4e10bc2cef7642606ef",
+    "draft_key": "3f9d65f368f4629ad042ecb187df63a03b313f48daaee4e10bc2cef7642606ef",
+    "initial_draft": {
+      "value": "3840",
+      "unit": "KiB"
+    },
+    "memory_id": null,
+    "actor": "base",
+    "features": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "reward": 0.9
+  }
+]

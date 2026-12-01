@@ -1,0 +1,448 @@
+[
+  {
+    "task_id": "closure-workshop-tickets-02",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-01",
+    "action": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-02",
+        "attendee_name": "Casey Tran",
+        "seat_count": 5
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "attendee_name"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-workshop-tickets-02-source-2"
+      ]
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-02",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 5
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "attendee_name"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "workshop_id": "current_user",
+      "attendee_name": "current_user",
+      "seat_count": "closure-workshop-tickets-02-source-2"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-workshop-tickets-03",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-02",
+    "action": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-03",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 3
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "attendee_name"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-workshop-tickets-03-source-1"
+      ]
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the attendee name."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "attendee_name"
+    ],
+    "sources": {
+      "workshop_id": "current_user",
+      "seat_count": "closure-workshop-tickets-03-source-1"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "attendee_name"
+      ],
+      "reason": "required_fields_requested",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-office-supplies-02",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-03",
+    "action": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-02",
+        "quantity": 18,
+        "cost_center": "CC-933"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "cost_center",
+        "quantity"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-office-supplies-02-source-7"
+      ]
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-02",
+        "quantity": 12,
+        "cost_center": "CC-720"
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "quantity",
+      "cost_center"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "sku": "current_user",
+      "quantity": "closure-office-supplies-02-source-4",
+      "cost_center": "closure-office-supplies-02-source-4"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-office-supplies-04",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-04",
+    "action": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-04",
+        "quantity": 12,
+        "cost_center": "CC-720"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "quantity"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-office-supplies-04-source-3"
+      ]
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the quantity."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "quantity"
+    ],
+    "sources": {
+      "sku": "current_user",
+      "cost_center": "current_user"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "quantity"
+      ],
+      "reason": "required_fields_requested",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-photo-printing-01",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-05",
+    "action": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-01",
+        "paper_finish": "glossy",
+        "copies": 2
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "copies",
+        "paper_finish"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-photo-printing-01-source-8"
+      ]
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-01",
+        "paper_finish": "matte",
+        "copies": 4
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "paper_finish",
+      "copies"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "album_id": "current_user",
+      "paper_finish": "closure-photo-printing-01-source-2",
+      "copies": "current_user"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-photo-printing-03",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-06",
+    "action": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-03",
+        "paper_finish": "satin",
+        "copies": 4
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "paper_finish"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-photo-printing-03-source-3"
+      ]
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "LookupCreatePrintJobDetails",
+      "arguments": {
+        "album_id": "ALB-804-03"
+      }
+    },
+    "status": "lookup",
+    "missing_fields": [
+      "paper_finish"
+    ],
+    "sources": {
+      "album_id": "current_user",
+      "copies": "current_user"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_lookup",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-workshop-tickets-01",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-07",
+    "action": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-01",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 3
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-01",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 3
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "workshop_id": "current_user",
+      "attendee_name": "current_user",
+      "seat_count": "current_user"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "task_id": "closure-photo-printing-04",
+    "source": "handwritten",
+    "candidate_id": "dev-candidate-08",
+    "action": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-04",
+        "paper_finish": "matte",
+        "copies": 4
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-04",
+        "paper_finish": "matte",
+        "copies": 4
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "album_id": "current_user",
+      "paper_finish": "closure-photo-printing-04-source-7",
+      "copies": "current_user"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  }
+]

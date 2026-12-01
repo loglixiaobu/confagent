@@ -1,0 +1,1010 @@
+{
+  "version": "public-data-overlay-20261201-v1",
+  "baseline_commit": "4d18f9a1e52e3f2a6ebfb187c1470ab24f59b2ee",
+  "scope": "Frozen local simulator data and finished closure/extension/Q2/Q3 result evidence. Source code and briefing artifacts handled separately.",
+  "source_workspace_modified": false,
+  "git_staging_or_publication": false,
+  "files": [
+    {
+      "path": "data/memory_closure_cases.json",
+      "source_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+      "public_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+      "bytes": 395620,
+      "field_changes": {}
+    },
+    {
+      "path": "data/memory_closure_dev_candidates.json",
+      "source_sha256": "e47e6cdafb71ea8985f2b24a2e374d8dc00e8168493e9329950307af6c0cee59",
+      "public_sha256": "e47e6cdafb71ea8985f2b24a2e374d8dc00e8168493e9329950307af6c0cee59",
+      "bytes": 3003,
+      "field_changes": {}
+    },
+    {
+      "path": "data/memory_multislot_boundary_cases.json",
+      "source_sha256": "01dc694dd427a370eca9d978d8a63862131a9f0298d8d6c28079121904dbeafe",
+      "public_sha256": "01dc694dd427a370eca9d978d8a63862131a9f0298d8d6c28079121904dbeafe",
+      "bytes": 63375,
+      "field_changes": {}
+    },
+    {
+      "path": "data/memory_multiturn_evidence_cases.json",
+      "source_sha256": "fe5bad2d7157bacde8ac8f895afe8459059fd4e17cc89e6b7aae6bca3b361849",
+      "public_sha256": "fe5bad2d7157bacde8ac8f895afe8459059fd4e17cc89e6b7aae6bca3b361849",
+      "bytes": 100127,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/课题闭环实验/边界题_可见当前参数.json",
+      "source_sha256": "7494ed9049b451c19e1d81a9ee1c867f8d34be26b2a65e8e8c38aec23c0fc3b3",
+      "public_sha256": "7494ed9049b451c19e1d81a9ee1c867f8d34be26b2a65e8e8c38aec23c0fc3b3",
+      "bytes": 86505,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/课题闭环实验/证据与标注复核.json",
+      "source_sha256": "9c047c86effb4e9593ae27b5c74d2b5d23b3ceb952d37945869e05dc1c8add2e",
+      "public_sha256": "8d95edf8c5bf09eee27ff64ea86da965285c73d276d5ae016e0890abb55f7cea",
+      "bytes": 61103,
+      "field_changes": {
+        "relative_workspace_path:summary.dataset": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_v9_replay/results.json",
+      "source_sha256": "d794e400655ce6c2f984d4a458387fb74c21ef763b203cd983cb8bbd1c6d4d5b",
+      "public_sha256": "d794e400655ce6c2f984d4a458387fb74c21ef763b203cd983cb8bbd1c6d4d5b",
+      "bytes": 88080,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_v9_replay/summary.json",
+      "source_sha256": "b03b9b1c8fac4a3abd78c6705a7f4b9237b239efebc33ace8d37fb7e932dbe04",
+      "public_sha256": "b03b9b1c8fac4a3abd78c6705a7f4b9237b239efebc33ace8d37fb7e932dbe04",
+      "bytes": 2368,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_v9_replay/报告.md",
+      "source_sha256": "5d4626c35cccd0b548fba18010b563c5b503cd74d6750863dce82f86904ab92d",
+      "public_sha256": "5d4626c35cccd0b548fba18010b563c5b503cd74d6750863dce82f86904ab92d",
+      "bytes": 636,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/comparison.png",
+      "source_sha256": "ce3def72212aaab5a7278bcb19cd1a91260e607ab799aa1e6bbaa0898760fcf4",
+      "public_sha256": "ce3def72212aaab5a7278bcb19cd1a91260e607ab799aa1e6bbaa0898760fcf4",
+      "bytes": 59060,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/development_generated.json",
+      "source_sha256": "202a2e7c20ceada67645ac7557486cc383cb1f24c80579530d68153c7077a115",
+      "public_sha256": "202a2e7c20ceada67645ac7557486cc383cb1f24c80579530d68153c7077a115",
+      "bytes": 13973,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/development_replay.json",
+      "source_sha256": "eb3f2d585e7be3dc9898ada37a7571973a90d4cab4675bd64eab01ff2685ac4e",
+      "public_sha256": "eb3f2d585e7be3dc9898ada37a7571973a90d4cab4675bd64eab01ff2685ac4e",
+      "bytes": 18590,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/experience.json",
+      "source_sha256": "a69bcf2a037667b194f6d8fef130e03d48b9a4eb9039f5378cac4856eae4d0eb",
+      "public_sha256": "a69bcf2a037667b194f6d8fef130e03d48b9a4eb9039f5378cac4856eae4d0eb",
+      "bytes": 1773,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/protocol.json",
+      "source_sha256": "667bb6077c8364a5f8ccbcf2262e8d87b25ad821fd4e692bbb550027e1fd848a",
+      "public_sha256": "f9684824281948a66b89f987d8822d1d309f42a059b5da06ee51b09723b81739",
+      "bytes": 2286,
+      "field_changes": {
+        "removed:gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/results.json",
+      "source_sha256": "6dadd6c95bed34d65b2053cb8f5ead9f111da10dccecff3a9c665ece489bba58",
+      "public_sha256": "6dadd6c95bed34d65b2053cb8f5ead9f111da10dccecff3a9c665ece489bba58",
+      "bytes": 94650,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/summary.json",
+      "source_sha256": "36aa130ff10390460d258e9efa487a423e5ece586999332133ae3f0dd047b975",
+      "public_sha256": "aa317555b26097f6a2bb9b8bba4d462273c48390d393af219861da45cf59c10d",
+      "bytes": 16868,
+      "field_changes": {
+        "removed:protocol.gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/test_metrics.csv",
+      "source_sha256": "a02616f774d56fd5c3519bf26a1f2daeb8570af93e1c2fc10f1ec0fac3a3d2e7",
+      "public_sha256": "a02616f774d56fd5c3519bf26a1f2daeb8570af93e1c2fc10f1ec0fac3a3d2e7",
+      "bytes": 1838,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/报告.md",
+      "source_sha256": "8b5027c1b33e3864c1198b0c49fffeb80f1e6aea2117ac86a2bc9d568464c0bf",
+      "public_sha256": "8b5027c1b33e3864c1198b0c49fffeb80f1e6aea2117ac86a2bc9d568464c0bf",
+      "bytes": 1819,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/comparison.png",
+      "source_sha256": "2de5d2349c99b1c3504ec4fd4e33939f734e0f8aa69bbe4d138882785404bf3a",
+      "public_sha256": "2de5d2349c99b1c3504ec4fd4e33939f734e0f8aa69bbe4d138882785404bf3a",
+      "bytes": 55375,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/development_generated.json",
+      "source_sha256": "c103ad0c09d971edfb7ae4031b8a5ac2aaad40a0641564e22af2c9e8d1ad4126",
+      "public_sha256": "c103ad0c09d971edfb7ae4031b8a5ac2aaad40a0641564e22af2c9e8d1ad4126",
+      "bytes": 13887,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/development_replay.json",
+      "source_sha256": "eb3f2d585e7be3dc9898ada37a7571973a90d4cab4675bd64eab01ff2685ac4e",
+      "public_sha256": "eb3f2d585e7be3dc9898ada37a7571973a90d4cab4675bd64eab01ff2685ac4e",
+      "bytes": 18590,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/experience.json",
+      "source_sha256": "a69bcf2a037667b194f6d8fef130e03d48b9a4eb9039f5378cac4856eae4d0eb",
+      "public_sha256": "a69bcf2a037667b194f6d8fef130e03d48b9a4eb9039f5378cac4856eae4d0eb",
+      "bytes": 1773,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/protocol.json",
+      "source_sha256": "56b81217e7ad262caed7eee5467f30242e7acd56b87bb73d833419f38f8a07b0",
+      "public_sha256": "9593e42b712a50ba653128f1d62d4d50bdcac416b703df3611f7be64c0e7bd55",
+      "bytes": 2286,
+      "field_changes": {
+        "removed:gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/results.json",
+      "source_sha256": "35a70f13ca5619d5ffa9d77b4c782780f232a8582b4c8a008ff5ad678ec12492",
+      "public_sha256": "35a70f13ca5619d5ffa9d77b4c782780f232a8582b4c8a008ff5ad678ec12492",
+      "bytes": 87028,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/summary.json",
+      "source_sha256": "51e7c164c87598787f4200d1bdfd1c63a5eda1e23964691aaf7c0e08eb75f3bc",
+      "public_sha256": "60fdcf1836afd4cf56536a797d7dde12af7c604fd6402f6df3a33034576ebb14",
+      "bytes": 16713,
+      "field_changes": {
+        "removed:protocol.gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/test_metrics.csv",
+      "source_sha256": "2d32328a0156975f2c3b697deb3b51caf1c07a6f7059460aa69d5a491349664b",
+      "public_sha256": "2d32328a0156975f2c3b697deb3b51caf1c07a6f7059460aa69d5a491349664b",
+      "bytes": 1748,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/报告.md",
+      "source_sha256": "f3da56247948b7a13dfa45bb1aec241a41d80209bda29e3f9ec835d8fd8af2bb",
+      "public_sha256": "f3da56247948b7a13dfa45bb1aec241a41d80209bda29e3f9ec835d8fd8af2bb",
+      "bytes": 1821,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/comparison.png",
+      "source_sha256": "7fde573684504bfe9c5b3ca1a567248827f9d9d53e72c7a06910b59314ee58ea",
+      "public_sha256": "7fde573684504bfe9c5b3ca1a567248827f9d9d53e72c7a06910b59314ee58ea",
+      "bytes": 67351,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/development_generated.json",
+      "source_sha256": "57896a154d01d903a169d5c71c112c4d996710157ab3091d83a408692f9c50ad",
+      "public_sha256": "57896a154d01d903a169d5c71c112c4d996710157ab3091d83a408692f9c50ad",
+      "bytes": 25350,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/development_replay.json",
+      "source_sha256": "7f5773c4052a9ca4bd7257b03d9a6760a42bb26766007423b34ac1b03dcfee71",
+      "public_sha256": "7f5773c4052a9ca4bd7257b03d9a6760a42bb26766007423b34ac1b03dcfee71",
+      "bytes": 11669,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/experience.json",
+      "source_sha256": "e05a236e8712d36b3d590a01c391e810306b57802da97c28b27d04074582843e",
+      "public_sha256": "e05a236e8712d36b3d590a01c391e810306b57802da97c28b27d04074582843e",
+      "bytes": 2198,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/protocol.json",
+      "source_sha256": "3d666059e463378e1b56c7a38827cf60174fa3c420b24b47928ce16de62aea69",
+      "public_sha256": "afada7cb01a067d5b96d82ff2796169eafc5a9c2a6209838a20cb246951550d7",
+      "bytes": 2070,
+      "field_changes": {
+        "removed:gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/results.json",
+      "source_sha256": "c88142e3343beb8e4d20eea551295d7f82c50a09c8b324db89b3598c7025aac6",
+      "public_sha256": "c88142e3343beb8e4d20eea551295d7f82c50a09c8b324db89b3598c7025aac6",
+      "bytes": 327982,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/summary.json",
+      "source_sha256": "8246947d7fff2248c188ee41d9bd2d3859fb1f3b133ac22c5a4bfa0f7210dd60",
+      "public_sha256": "b52c8fae7186f9a308a4c4fa7bdc5d16d4df9a415ec3ca1171e3f5feb3e90f9d",
+      "bytes": 35074,
+      "field_changes": {
+        "removed:protocol.gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/test_metrics.csv",
+      "source_sha256": "5883c72b1d19c44ee6cbf52300f77d64ecffd50a6569ee403c9e35d55addfb4d",
+      "public_sha256": "5883c72b1d19c44ee6cbf52300f77d64ecffd50a6569ee403c9e35d55addfb4d",
+      "bytes": 4699,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/报告.md",
+      "source_sha256": "25dbd2ac6154801b1899d8a6a9c1f2cd72cfcc0c2ee4066d90ac2eb5f75af0cf",
+      "public_sha256": "25dbd2ac6154801b1899d8a6a9c1f2cd72cfcc0c2ee4066d90ac2eb5f75af0cf",
+      "bytes": 1852,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/comparison.png",
+      "source_sha256": "72934a579453fe335c40d107a3558c45e8d088569fee8ab9dc15e8886964faf3",
+      "public_sha256": "72934a579453fe335c40d107a3558c45e8d088569fee8ab9dc15e8886964faf3",
+      "bytes": 64148,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/development_generated.json",
+      "source_sha256": "4e8b4ade9679f788ce04a7dc3bed061fdceef94d638a192032494fecebf86a9d",
+      "public_sha256": "4e8b4ade9679f788ce04a7dc3bed061fdceef94d638a192032494fecebf86a9d",
+      "bytes": 27904,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/development_replay.json",
+      "source_sha256": "7f5773c4052a9ca4bd7257b03d9a6760a42bb26766007423b34ac1b03dcfee71",
+      "public_sha256": "7f5773c4052a9ca4bd7257b03d9a6760a42bb26766007423b34ac1b03dcfee71",
+      "bytes": 11669,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/experience.json",
+      "source_sha256": "29ecea4e15917308ab879b8903efbc6cd5e9e6e4938e7020429125057224783d",
+      "public_sha256": "29ecea4e15917308ab879b8903efbc6cd5e9e6e4938e7020429125057224783d",
+      "bytes": 2898,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/protocol.json",
+      "source_sha256": "167c44d431ab383b3ac4a634bf2ab8d9937bc3d34df78ca731b32529d0e153a9",
+      "public_sha256": "ac095c3c3c4866f5a2335e71d07d07faf2d52831a36681f08dcf6dc9ad99e4d5",
+      "bytes": 2071,
+      "field_changes": {
+        "removed:gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/results.json",
+      "source_sha256": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+      "public_sha256": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+      "bytes": 344132,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/summary.json",
+      "source_sha256": "963ace3b82a48a464350a5dae6f346cadf0bdd7ac595b710ae6506e95c8d6ecd",
+      "public_sha256": "e7ecd81db508d16d8ec68d3f0e0fbb27b7b558e7df217d0957bd4ed8111dafc9",
+      "bytes": 35353,
+      "field_changes": {
+        "removed:protocol.gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/test_metrics.csv",
+      "source_sha256": "8c56ead3657b0083d78f67fcbc0f6e5e54944f8e14af553eaa12f3a48961d5ea",
+      "public_sha256": "8c56ead3657b0083d78f67fcbc0f6e5e54944f8e14af553eaa12f3a48961d5ea",
+      "bytes": 4387,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/报告.md",
+      "source_sha256": "319da1792833d5f5ff730c97b365fe34070f34543a42a8912519e8797226ee46",
+      "public_sha256": "319da1792833d5f5ff730c97b365fe34070f34543a42a8912519e8797226ee46",
+      "bytes": 1840,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/protocol.json",
+      "source_sha256": "fa67af7b62b2831df9e263c73cd6b610f3ee33c0ad65747d69d3d38529858508",
+      "public_sha256": "882b5f4c603c0d8e5e897af2880b42849e4877076de17e0de1c89d592bf6d00b",
+      "bytes": 1155,
+      "field_changes": {
+        "removed:gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/results.json",
+      "source_sha256": "bee29899ca93011c088faf62ae45d69806e1cb13279fec109b74653951db5238",
+      "public_sha256": "bee29899ca93011c088faf62ae45d69806e1cb13279fec109b74653951db5238",
+      "bytes": 266741,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/source_view_guard_replay.json",
+      "source_sha256": "57f2a4c591ff2cc22cc246143e33c657e34746aa8d18c13e13a8f2d4f783f2b6",
+      "public_sha256": "57f2a4c591ff2cc22cc246143e33c657e34746aa8d18c13e13a8f2d4f783f2b6",
+      "bytes": 271180,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/summary.json",
+      "source_sha256": "986df2fe9a3020c1253c7e9b0bc13821adfccb559cfdf4bff171807002495471",
+      "public_sha256": "4735c32d82260526961f34e002d74c390868d3aa7ca22ccaa401f7679079f6c5",
+      "bytes": 3101,
+      "field_changes": {
+        "removed:protocol.gpu_ids": 1
+      }
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/报告.md",
+      "source_sha256": "365a6a212559e2747e1182f3647b6fd7612c59b333e173c4da8575732da2a21d",
+      "public_sha256": "365a6a212559e2747e1182f3647b6fd7612c59b333e173c4da8575732da2a21d",
+      "bytes": 951,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_v1/protocol.json",
+      "source_sha256": "e624fb868520a8bbfca9a2b194a6f5140804796d7ea2333636695ef7c85d4755",
+      "public_sha256": "e624fb868520a8bbfca9a2b194a6f5140804796d7ea2333636695ef7c85d4755",
+      "bytes": 2171,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_v1/summary.json",
+      "source_sha256": "a55b851e0235121c0f148f56ee198ecbeaf89198072f6113b00befbfecce4b39",
+      "public_sha256": "a55b851e0235121c0f148f56ee198ecbeaf89198072f6113b00befbfecce4b39",
+      "bytes": 36348,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_v1/报告.md",
+      "source_sha256": "3ff37406d4e321f7f5b2b11f692b88bcb319b237f18d5d2d29b003c4f0b8fe5d",
+      "public_sha256": "3ff37406d4e321f7f5b2b11f692b88bcb319b237f18d5d2d29b003c4f0b8fe5d",
+      "bytes": 1860,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_online_v1/protocol.json",
+      "source_sha256": "70607a372ed8708b7fc8a4eb5451e86deb42333fcd6be139b9486d7cfa0bbdbb",
+      "public_sha256": "70607a372ed8708b7fc8a4eb5451e86deb42333fcd6be139b9486d7cfa0bbdbb",
+      "bytes": 5144,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_online_v1/summary.json",
+      "source_sha256": "da95ff0dc38328feff695805eafcc00ea4c19942459a592e83b397137e5535cb",
+      "public_sha256": "da95ff0dc38328feff695805eafcc00ea4c19942459a592e83b397137e5535cb",
+      "bytes": 178212,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/memory_closure_selective_online_v1/报告.md",
+      "source_sha256": "0c44b47a7926c444e7ee524f953fa6f2edcf49f52de355c40c08e51eed8349c0",
+      "public_sha256": "0c44b47a7926c444e7ee524f953fa6f2edcf49f52de355c40c08e51eed8349c0",
+      "bytes": 2108,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_fast_replay/protocol.json",
+      "source_sha256": "fb2988dd3f4c50694900db3f34bc074ea7f42fcdc46114bb8e8190b89a409e9c",
+      "public_sha256": "fb2988dd3f4c50694900db3f34bc074ea7f42fcdc46114bb8e8190b89a409e9c",
+      "bytes": 2987,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_fast_replay/results.json",
+      "source_sha256": "e354f72c1b045d4b34a2b134d35d9586bce69838e804e236efa65f5583be55a2",
+      "public_sha256": "e354f72c1b045d4b34a2b134d35d9586bce69838e804e236efa65f5583be55a2",
+      "bytes": 922246,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_fast_replay/summary.json",
+      "source_sha256": "f5d43a77d40b08a7f958dda0aeea11ee5a428a0363d59f4bbc05488641170c70",
+      "public_sha256": "f5d43a77d40b08a7f958dda0aeea11ee5a428a0363d59f4bbc05488641170c70",
+      "bytes": 7372,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_fast_replay/报告.md",
+      "source_sha256": "fbccf0b4086445f6764cb3607c9d6e781762aea78fa24fbc4eba30787f282d68",
+      "public_sha256": "fbccf0b4086445f6764cb3607c9d6e781762aea78fa24fbc4eba30787f282d68",
+      "bytes": 1445,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_think_replay/protocol.json",
+      "source_sha256": "55f7a3651f4efe7cbb6493bcf822fbbb54f83f94f3c41c247629597d3ab8b872",
+      "public_sha256": "55f7a3651f4efe7cbb6493bcf822fbbb54f83f94f3c41c247629597d3ab8b872",
+      "bytes": 2987,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_think_replay/results.json",
+      "source_sha256": "b9bfe845bcb860d59d19d44dca8b232b80adfe858065ca09cf8bdcefe8b9578d",
+      "public_sha256": "b9bfe845bcb860d59d19d44dca8b232b80adfe858065ca09cf8bdcefe8b9578d",
+      "bytes": 875703,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_think_replay/summary.json",
+      "source_sha256": "7ea7b06dead7d1ca5aec08636a3bdb09122451d9dcfab5638c21ec55b63943dd",
+      "public_sha256": "7ea7b06dead7d1ca5aec08636a3bdb09122451d9dcfab5638c21ec55b63943dd",
+      "bytes": 7551,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_think_replay/报告.md",
+      "source_sha256": "a3d151b203ac350b64408cd12c23aa637edac8d406ed00fa10f71f2d9f794172",
+      "public_sha256": "a3d151b203ac350b64408cd12c23aa637edac8d406ed00fa10f71f2d9f794172",
+      "bytes": 1442,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_evidence_recovery_v1/protocol.json",
+      "source_sha256": "52aec247a0963b178791b329a839a5a6a66c3fdca9fa75463b1eddb51d6895e7",
+      "public_sha256": "52aec247a0963b178791b329a839a5a6a66c3fdca9fa75463b1eddb51d6895e7",
+      "bytes": 734,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_evidence_recovery_v1/results.json",
+      "source_sha256": "152b7f85d6875f6d1a2f96662952b1204aa3e99c20786862fff3c9b0266cfa50",
+      "public_sha256": "152b7f85d6875f6d1a2f96662952b1204aa3e99c20786862fff3c9b0266cfa50",
+      "bytes": 1996955,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_evidence_recovery_v1/summary.json",
+      "source_sha256": "053779964f0181d2aebda968942f646ad4468c775c4e2becc9e9681a6a44a958",
+      "public_sha256": "053779964f0181d2aebda968942f646ad4468c775c4e2becc9e9681a6a44a958",
+      "bytes": 17227,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_evidence_recovery_v1/报告.md",
+      "source_sha256": "a138fe68d54e3c972fab2f099cfafdb7691753fd4f5ee8e9084c03e473aa16c9",
+      "public_sha256": "a138fe68d54e3c972fab2f099cfafdb7691753fd4f5ee8e9084c03e473aa16c9",
+      "bytes": 1295,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v1/protocol.json",
+      "source_sha256": "39758b4498acac44ea7a9f066deb96f57158db95c8590bf3b653f3f72e5c6891",
+      "public_sha256": "39758b4498acac44ea7a9f066deb96f57158db95c8590bf3b653f3f72e5c6891",
+      "bytes": 366,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v1/results.json",
+      "source_sha256": "e763759e0932e11c7cc7c9857c78dd302c024d71997162a587f1835ddb99b8db",
+      "public_sha256": "e763759e0932e11c7cc7c9857c78dd302c024d71997162a587f1835ddb99b8db",
+      "bytes": 304210,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v1/summary.json",
+      "source_sha256": "6178559be24a83b34a5972bff032cec8676cdaff166ea7d4e90fa3bb9d61a041",
+      "public_sha256": "6178559be24a83b34a5972bff032cec8676cdaff166ea7d4e90fa3bb9d61a041",
+      "bytes": 2430,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v1/报告.md",
+      "source_sha256": "90742df7e4809e12d0b62f39136f752104b5b173078e4d0be74d4a684f72595c",
+      "public_sha256": "90742df7e4809e12d0b62f39136f752104b5b173078e4d0be74d4a684f72595c",
+      "bytes": 658,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v2/protocol.json",
+      "source_sha256": "3cb58319193cbb9e53f1c21945ee76af02e5875426cbc52d3369307e3e8dc8de",
+      "public_sha256": "3cb58319193cbb9e53f1c21945ee76af02e5875426cbc52d3369307e3e8dc8de",
+      "bytes": 366,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v2/results.json",
+      "source_sha256": "e763759e0932e11c7cc7c9857c78dd302c024d71997162a587f1835ddb99b8db",
+      "public_sha256": "e763759e0932e11c7cc7c9857c78dd302c024d71997162a587f1835ddb99b8db",
+      "bytes": 304210,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v2/summary.json",
+      "source_sha256": "6178559be24a83b34a5972bff032cec8676cdaff166ea7d4e90fa3bb9d61a041",
+      "public_sha256": "6178559be24a83b34a5972bff032cec8676cdaff166ea7d4e90fa3bb9d61a041",
+      "bytes": 2430,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_field_binding_v2/报告.md",
+      "source_sha256": "90742df7e4809e12d0b62f39136f752104b5b173078e4d0be74d4a684f72595c",
+      "public_sha256": "90742df7e4809e12d0b62f39136f752104b5b173078e4d0be74d4a684f72595c",
+      "bytes": 658,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/protocol.json",
+      "source_sha256": "96cb48352f7e1cbb652695a3ff52b5df78b3bdf7fa2d149e4e66a7534dcdbe4c",
+      "public_sha256": "96cb48352f7e1cbb652695a3ff52b5df78b3bdf7fa2d149e4e66a7534dcdbe4c",
+      "bytes": 1950,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/results.json",
+      "source_sha256": "a5a707f0a8ab03a1aa2c93fe150238be1ad33c59d8227c88fb1c31f8e0f97dfe",
+      "public_sha256": "a5a707f0a8ab03a1aa2c93fe150238be1ad33c59d8227c88fb1c31f8e0f97dfe",
+      "bytes": 223877,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/summary.json",
+      "source_sha256": "45dd0fdede264b2e50f2a71bec80cfb629f01f6028c56507f3098753ad2cb8aa",
+      "public_sha256": "45dd0fdede264b2e50f2a71bec80cfb629f01f6028c56507f3098753ad2cb8aa",
+      "bytes": 7033,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/报告.md",
+      "source_sha256": "83268d4c7411b5b9f27dcf40d7c730d4313c900a3aefc3d00164e7715812ad7b",
+      "public_sha256": "83268d4c7411b5b9f27dcf40d7c730d4313c900a3aefc3d00164e7715812ad7b",
+      "bytes": 1453,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_live_reread_v1/results.json",
+      "source_sha256": "d1b706538082ad7508b87d07214d65eceba24ea88db0913260e1aa18b5b57b68",
+      "public_sha256": "d1b706538082ad7508b87d07214d65eceba24ea88db0913260e1aa18b5b57b68",
+      "bytes": 55714,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_live_reread_v1/summary.json",
+      "source_sha256": "7c383e7f8330ee757d72c1fcbe852c5750d3475b7ebd0a5552fa8290b5b21018",
+      "public_sha256": "7c383e7f8330ee757d72c1fcbe852c5750d3475b7ebd0a5552fa8290b5b21018",
+      "bytes": 2014,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_prose_live_reread_v1/报告.md",
+      "source_sha256": "8c8a49d49f0c7e13d2d99fffa63846da66f95da84f8f0b923b95377b1964e6bb",
+      "public_sha256": "8c8a49d49f0c7e13d2d99fffa63846da66f95da84f8f0b923b95377b1964e6bb",
+      "bytes": 531,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/audit.json",
+      "source_sha256": "26424c60fb3c40031cdd4f583d13ed0912a3a0947f6a91d6bd46041b7b228981",
+      "public_sha256": "26424c60fb3c40031cdd4f583d13ed0912a3a0947f6a91d6bd46041b7b228981",
+      "bytes": 649,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/comparison.png",
+      "source_sha256": "a117674a3300eaf6f9be7adeb6ec5bf5e40f3e9472802b22b94182b74ad1a738",
+      "public_sha256": "a117674a3300eaf6f9be7adeb6ec5bf5e40f3e9472802b22b94182b74ad1a738",
+      "bytes": 44636,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/protocol.json",
+      "source_sha256": "5ad97fa3cf56b2bc2f89c878ae786a72c16b68c81774c593f7544b607b4db211",
+      "public_sha256": "cca060cb0cb4cfc42f09e8d71c072e37ae43b65e480174ca49d28bbd8cdbfea2",
+      "bytes": 2274,
+      "field_changes": {
+        "portable_model_reference:model_path": 1
+      }
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/results.json",
+      "source_sha256": "9f8f104f7a801c8cafd0e076af46bc2b95d6843f9b6232386fe76ae431de2da5",
+      "public_sha256": "9f8f104f7a801c8cafd0e076af46bc2b95d6843f9b6232386fe76ae431de2da5",
+      "bytes": 207977,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/summary.json",
+      "source_sha256": "40b46cf5f7a220fdd3f723e2ad74c19e9344b7029eb9b8c9c7851eee7d251a98",
+      "public_sha256": "1d35b1cef18698ad4a69dd33f3e8ddcc8d025a7da95dc329f9e2c59359b1347b",
+      "bytes": 10752,
+      "field_changes": {
+        "portable_model_reference:protocol.model_path": 1
+      }
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/task_metrics.csv",
+      "source_sha256": "43a940792e75129c67d483369d8af4fe35f7b4e4549565d821e20dc0879d2870",
+      "public_sha256": "43a940792e75129c67d483369d8af4fe35f7b4e4549565d821e20dc0879d2870",
+      "bytes": 2547,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/trace_review.json",
+      "source_sha256": "120deefc161c9ec5e749a5ed299e2844a1ac26ace771bfc590da75fb70ad5fc1",
+      "public_sha256": "120deefc161c9ec5e749a5ed299e2844a1ac26ace771bfc590da75fb70ad5fc1",
+      "bytes": 12742,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/报告.md",
+      "source_sha256": "9e08634ba46411b11211c568a06d0ed5bf15273907c7fbc7b86da104d3665067",
+      "public_sha256": "9e08634ba46411b11211c568a06d0ed5bf15273907c7fbc7b86da104d3665067",
+      "bytes": 2492,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/comparison.png",
+      "source_sha256": "5c393662285facf8f70caeaa8780f361f30ef0845cdbdeaeb98161d73afee794",
+      "public_sha256": "5c393662285facf8f70caeaa8780f361f30ef0845cdbdeaeb98161d73afee794",
+      "bytes": 138156,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/manifest_development.json",
+      "source_sha256": "441f8e22d9a0e2f14032f047d73e8cfcbd1c05b65f24e54c70a47caeea0f4896",
+      "public_sha256": "441f8e22d9a0e2f14032f047d73e8cfcbd1c05b65f24e54c70a47caeea0f4896",
+      "bytes": 940,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/manifest_heldout.json",
+      "source_sha256": "0143472d220722d12229fa66f486244bd92c3b39ce5b5964293be5429c5e992d",
+      "public_sha256": "0143472d220722d12229fa66f486244bd92c3b39ce5b5964293be5429c5e992d",
+      "bytes": 3228,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/summary.json",
+      "source_sha256": "3c461d08a4c7460ca696b095ebc63c1dfdf1543d76e1509e645e67610939e760",
+      "public_sha256": "3c461d08a4c7460ca696b095ebc63c1dfdf1543d76e1509e645e67610939e760",
+      "bytes": 21658,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/报告.md",
+      "source_sha256": "7c24c9e3ebc0aa04bafb60a858f69569a16186039b72937eee689ec99137ee7c",
+      "public_sha256": "7c24c9e3ebc0aa04bafb60a858f69569a16186039b72937eee689ec99137ee7c",
+      "bytes": 2296,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/逐题结果.jsonl",
+      "source_sha256": "46ecb701223a15b4eeca1ad2b11a961f4247ad69c28f2cd12f645ba4db0a1eb0",
+      "public_sha256": "46ecb701223a15b4eeca1ad2b11a961f4247ad69c28f2cd12f645ba4db0a1eb0",
+      "bytes": 62948,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/audit.json",
+      "source_sha256": "19807cf18877040bc4523a35528e76bfc97a9dee009171ce50281d397c53d88e",
+      "public_sha256": "19807cf18877040bc4523a35528e76bfc97a9dee009171ce50281d397c53d88e",
+      "bytes": 593,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/candidate_memory.json",
+      "source_sha256": "864ba7abf209c1b907e44776765605076a3518b5501e5e48c0cc00fe04739bb3",
+      "public_sha256": "864ba7abf209c1b907e44776765605076a3518b5501e5e48c0cc00fe04739bb3",
+      "bytes": 7613,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/comparison.png",
+      "source_sha256": "44b21f87c5a5bbde579a706ba3842cf8f7abd7c63c442d45c938cdba0249eec3",
+      "public_sha256": "44b21f87c5a5bbde579a706ba3842cf8f7abd7c63c442d45c938cdba0249eec3",
+      "bytes": 57131,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/computational_calls.jsonl",
+      "source_sha256": "4f584b861ee04191e225987dbc1e10a0ceb91e251a0d10d4edd3718e8b59ebf4",
+      "public_sha256": "4f584b861ee04191e225987dbc1e10a0ceb91e251a0d10d4edd3718e8b59ebf4",
+      "bytes": 28697,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/cpu_baselines.json",
+      "source_sha256": "b81775763c927060c04968b9c4aa9b7a04b0ed85c2988c95bb1d012c6c8ae4fc",
+      "public_sha256": "b81775763c927060c04968b9c4aa9b7a04b0ed85c2988c95bb1d012c6c8ae4fc",
+      "bytes": 32642,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/environment_calls.jsonl",
+      "source_sha256": "29125a67ce9c7dbe3cd6da359252a438ed5ae95ea8e69b798330db6ef1624df7",
+      "public_sha256": "29125a67ce9c7dbe3cd6da359252a438ed5ae95ea8e69b798330db6ef1624df7",
+      "bytes": 77976,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/evaluation.json",
+      "source_sha256": "3da4803ebfe9e34e3e7489b07dfb1eb47f7d0aa87a7fabf5010161c834d33d77",
+      "public_sha256": "3da4803ebfe9e34e3e7489b07dfb1eb47f7d0aa87a7fabf5010161c834d33d77",
+      "bytes": 186824,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/memory_gate.json",
+      "source_sha256": "f1b997e1161759272660db1567d7fa90c5190b53cd4343541471892dddcafec9",
+      "public_sha256": "f1b997e1161759272660db1567d7fa90c5190b53cd4343541471892dddcafec9",
+      "bytes": 41523,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/policy_training_rows.json",
+      "source_sha256": "adddd480b975fb10e06813c7444a54a9008afe9f723f890f412a5d0bcd79f204",
+      "public_sha256": "adddd480b975fb10e06813c7444a54a9008afe9f723f890f412a5d0bcd79f204",
+      "bytes": 53393,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/selection_frozen.json",
+      "source_sha256": "465c1f4ccee80a1432b6f1bb5f71f305a301b364ee3f1d89d95b0852b61887fc",
+      "public_sha256": "465c1f4ccee80a1432b6f1bb5f71f305a301b364ee3f1d89d95b0852b61887fc",
+      "bytes": 3277,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/side_protocol.json",
+      "source_sha256": "080f7d45278eea17f6b6d9e046cb9bab053281dbb70e218799694bba11171bd3",
+      "public_sha256": "58a8296ff73155296749f42bd41c931ea4c33cabac1ac9db8f2f4cd0cd3cc987",
+      "bytes": 3458,
+      "field_changes": {
+        "portable_model_reference:actor.checkpoint": 1,
+        "removed:endpoint": 1
+      }
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/source_experiences.json",
+      "source_sha256": "4aecb8143bd63d0f8576a4a29fc35e26b5e03475e47162af25c23a854946167e",
+      "public_sha256": "3d77912cb0afe99becacc75b3939c8befb4402915ce5c55477cad787fc9c8746",
+      "bytes": 33821,
+      "field_changes": {
+        "removed:[].messages": 18,
+        "removed:[].draft.raw": 18
+      }
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/suite.json",
+      "source_sha256": "af279c9ec67d095772ad65e1d4486ed88a2d81f3b32783e0ac7650f16425d6b4",
+      "public_sha256": "af279c9ec67d095772ad65e1d4486ed88a2d81f3b32783e0ac7650f16425d6b4",
+      "bytes": 36722,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/summary.json",
+      "source_sha256": "c60ebc2d23c3a535bc6df6708cb5c77238becb4e024c388fc4cd92c27795c260",
+      "public_sha256": "c60ebc2d23c3a535bc6df6708cb5c77238becb4e024c388fc4cd92c27795c260",
+      "bytes": 14434,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/two_action_policy.json",
+      "source_sha256": "79778b2c054430c1df29cb509ab7980f381e2c2273b248dc1b828fc711658eed",
+      "public_sha256": "79778b2c054430c1df29cb509ab7980f381e2c2273b248dc1b828fc711658eed",
+      "bytes": 1833,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/报告.md",
+      "source_sha256": "aada83decaab5ae6206ca03453456971fd5172111deca473bbdc17b688102481",
+      "public_sha256": "aada83decaab5ae6206ca03453456971fd5172111deca473bbdc17b688102481",
+      "bytes": 5775,
+      "field_changes": {}
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/model_predictions.jsonl",
+      "source_sha256": "640f7f74c40163dc9f8f2ff3bc855a8898feb563aed0cf6bc54383d0d7272287",
+      "public_sha256": "2c780066f23c55ec0e8ce70a07845aa6562abfa0e085b807e8697f53912ff5e5",
+      "bytes": 18945,
+      "field_changes": {
+        "projection": "key,prediction,prompt_tokens,completion_tokens,finish_reason; all identity, messages, request, raw, response and latency fields omitted"
+      },
+      "records": 96
+    }
+  ],
+  "omitted": [
+    {
+      "path": "outputs/memory_closure_boundary_v1/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_boundary_v1/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/development_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_boundary_visible_v1/test_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/development_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_qwen8b/test_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/development_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_transfer_fast_qwen8b/test_dispatch.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/memory_closure_source_view_qwen8b/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_fast_replay/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_prose_qwen8b_think_replay/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/.run.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_prose_qwen4b_cpu_v1/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/.runner.lock",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/dispatcher.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/dual_checkpoint.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/dual_dispatcher.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/endpoint_migration.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/parallel_checkpoint.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/run.log",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/closure_multiturn_qwen4b_cpu_v1/status.json",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/REPRODUCE.md",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/prepare_cohorts.py",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/run_cohort.sh",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/run_gated_q2.py",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/run_interleaved.sh",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q2_pr1_pilot_20261127/summarize_pilot.py",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/audit_replay.py",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/requests.jsonl",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    },
+    {
+      "path": "outputs/q3_pr2_qwen8b_side_v1/run.log",
+      "reason": "runtime requests, process/scheduling records, code, or independently maintained reproduction notes"
+    }
+  ],
+  "sensitivity_review": {
+    "provider_credential_and_private_key_patterns": 0,
+    "private_home_paths_after_export": 0,
+    "private_ipv4_after_export": 0,
+    "benchmark_identifiers": "Synthetic task/requester/profile/record IDs are preserved because they bind scoped evidence, labels and paired comparisons. Example-domain addresses remain controlled test values.",
+    "source_hash_note": "Source hashes and recorded original audits refer to pre-sanitization evidence. Public hashes identify these portable copies. Historical runtime/source digests are retained for provenance and are not claimed to match edited public source or omitted raw request logs.",
+    "invalid_study_note": "memory_closure_boundary_v1 is retained only for transparency. Ten of its twelve prompts omitted current structured values used by the reference. The visible-context rerun supplies the usable comparison."
+  },
+  "duplicated_incomplete_aliases_omitted": [
+    "outputs/closure_prose_offline_fast_v1",
+    "outputs/closure_prose_offline_think_v1",
+    "outputs/memory_closure_transfer_v1",
+    "outputs/memory_closure_boundary_qwen8b"
+  ]
+}

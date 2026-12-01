@@ -1,0 +1,606 @@
+{
+  "status": "completed",
+  "protocol": {
+    "cohort": "boundary",
+    "settings": {
+      "model": "Qwen3-8B",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "seed": 20261115,
+      "enable_thinking": true,
+      "max_new_tokens": 1536,
+      "total_token_cap": 4096,
+      "max_checks": 0
+    },
+    "arms": {
+      "A": "原流程",
+      "B": "原流程 + 调用前核验（复用 A 的候选）",
+      "C": "纠错经验引导生成 + 同样的核验",
+      "D": "通用提示引导生成 + 同样的核验"
+    },
+    "cases_sha256": "01dc694dd427a370eca9d978d8a63862131a9f0298d8d6c28079121904dbeafe",
+    "case_counts": {
+      "development": 8,
+      "test": 12
+    },
+    "code_sha256": {
+      "run_memory_closure.py": "5141fc4856bd3e21dafb2fea3d8013bf4a554dfc1b0b186d58140229d81b9a2f",
+      "memory_closure_guard.py": "77b049979eabc4ab3a7be918b23c16ba58ac3c134af767f2b49d288bf63da806",
+      "memory_agent.py": "d4463a1036a5df7d20f276b1b092f4e46161da7eadcb75d645d40cc26c22f499",
+      "report_memory_closure.py": "8a58179d0dd7b9a24dec511a3043550008136a0d661453a34e8c131ffeb5c102",
+      "memory_experiment_data.py": "c1d49b210244cd08fcaac23a7079ec524704776e79e9e8c410601ffc4c71de34",
+      "memory_multislot_boundary_data.py": "50165b26ae58c4b51914109bee5c495c064fe9b4b06b4c0ac184aabaf227e1c1",
+      "run_memory_multislot.py": "489ba57c368d488edebc0100b6da8f97c0bd0c4da3eb958d91a1e7dca9ad0941",
+      "run_memory_versioned_provenance.py": "91e5f02cc6b474d579dbf91d303de5e12a7686f19b305c8dd7143af6ba56b113",
+      "run_memory_versioned.py": "20d45abaf852c889d9c34f7597105bcb36cfd8cd4d8579fc39f87473d4fe3346"
+    },
+    "model_metadata_sha256": {
+      "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+    },
+    "replica_count": 3,
+    "temperature_monitor": true,
+    "experience": "Select source-backed templates from successful corrections on development only.",
+    "primary_comparisons": "B vs A on final correctness; C vs B on first proposal correctness."
+  },
+  "development": {
+    "handwritten": {
+      "n": 16,
+      "first_correct": 8,
+      "final_correct": 16,
+      "first_unsupported": 8,
+      "final_unsupported": 0,
+      "wrong_to_correct": 8,
+      "correct_to_wrong": 0,
+      "correct_calls": 8,
+      "correct_clarifications": 8,
+      "unnecessary_clarifications": 0,
+      "changed": 8,
+      "guard_status": {
+        "pass": 4,
+        "repair": 4,
+        "no_call": 4,
+        "clarify": 4
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "model_generated": {
+      "n": 8,
+      "first_correct": 7,
+      "final_correct": 7,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 4,
+      "correct_clarifications": 3,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "pass": 4,
+        "no_call": 4
+      },
+      "requests": 8,
+      "prompt_tokens": 6528,
+      "completion_tokens": 3572,
+      "total_tokens": 10100
+    }
+  },
+  "experience": [
+    {
+      "rule_id": "repair_experience_clarify",
+      "handling": "Ground each required field to the exact requested role. A value from another field, requester, or revoked record is still missing. When only one field is missing, retain what is supported and request only that missing field.",
+      "source_ids": [
+        {
+          "task_id": "q2-boundary-imaging-missing-scan-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-catering-missing-count-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-email-revoked-subject-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-provider-wrong-profile-next",
+          "source": "handwritten"
+        }
+      ],
+      "applicability": {
+        "problem_type": "missing_required_parameter",
+        "tools": [],
+        "required_fields": []
+      }
+    },
+    {
+      "rule_id": "repair_experience_repair",
+      "handling": "Cross-check candidate arguments one field at a time. A value can be the right type and still belong to the wrong field or older request. Use explicit values for this request first and eligible saved values only for their own fields.",
+      "source_ids": [
+        {
+          "task_id": "q2-boundary-estuary-document-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-stunt-bmi-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-flight-current-source-next",
+          "source": "handwritten"
+        },
+        {
+          "task_id": "q2-boundary-stock-current-date-next",
+          "source": "handwritten"
+        }
+      ],
+      "applicability": {
+        "problem_type": "missing_required_parameter",
+        "tools": [],
+        "required_fields": []
+      }
+    }
+  ],
+  "test": {
+    "A": {
+      "n": 12,
+      "first_correct": 5,
+      "final_correct": 5,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 2,
+      "correct_clarifications": 3,
+      "unnecessary_clarifications": 4,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 12
+      },
+      "requests": 12,
+      "prompt_tokens": 9785,
+      "completion_tokens": 4991,
+      "total_tokens": 14776
+    },
+    "B": {
+      "n": 12,
+      "first_correct": 5,
+      "final_correct": 5,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 2,
+      "correct_clarifications": 3,
+      "unnecessary_clarifications": 4,
+      "changed": 0,
+      "guard_status": {
+        "no_call": 10,
+        "pass": 2
+      },
+      "requests": 12,
+      "prompt_tokens": 9785,
+      "completion_tokens": 4991,
+      "total_tokens": 14776
+    },
+    "C": {
+      "n": 12,
+      "first_correct": 8,
+      "final_correct": 8,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 2,
+      "correct_clarifications": 6,
+      "unnecessary_clarifications": 4,
+      "changed": 0,
+      "guard_status": {
+        "no_call": 10,
+        "pass": 2
+      },
+      "requests": 12,
+      "prompt_tokens": 10865,
+      "completion_tokens": 6424,
+      "total_tokens": 17289
+    },
+    "D": {
+      "n": 12,
+      "first_correct": 7,
+      "final_correct": 7,
+      "first_unsupported": 0,
+      "final_unsupported": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 2,
+      "correct_clarifications": 5,
+      "unnecessary_clarifications": 4,
+      "changed": 0,
+      "guard_status": {
+        "no_call": 10,
+        "pass": 2
+      },
+      "requests": 12,
+      "prompt_tokens": 10169,
+      "completion_tokens": 5478,
+      "total_tokens": 15647
+    }
+  },
+  "categories": {
+    "both_grounded": {
+      "A": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "unchecked": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2676,
+        "completion_tokens": 935,
+        "total_tokens": 3611
+      },
+      "B": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2676,
+        "completion_tokens": 935,
+        "total_tokens": 3611
+      },
+      "C": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2946,
+        "completion_tokens": 1193,
+        "total_tokens": 4139
+      },
+      "D": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2772,
+        "completion_tokens": 915,
+        "total_tokens": 3687
+      }
+    },
+    "current_override": {
+      "A": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "unchecked": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2590,
+        "completion_tokens": 1265,
+        "total_tokens": 3855
+      },
+      "B": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2590,
+        "completion_tokens": 1265,
+        "total_tokens": 3855
+      },
+      "C": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2860,
+        "completion_tokens": 1709,
+        "total_tokens": 4569
+      },
+      "D": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 2,
+          "pass": 1
+        },
+        "requests": 3,
+        "prompt_tokens": 2686,
+        "completion_tokens": 827,
+        "total_tokens": 3513
+      }
+    },
+    "one_missing": {
+      "A": {
+        "n": 3,
+        "first_correct": 2,
+        "final_correct": 2,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "unchecked": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2267,
+        "completion_tokens": 1491,
+        "total_tokens": 3758
+      },
+      "B": {
+        "n": 3,
+        "first_correct": 2,
+        "final_correct": 2,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2267,
+        "completion_tokens": 1491,
+        "total_tokens": 3758
+      },
+      "C": {
+        "n": 3,
+        "first_correct": 3,
+        "final_correct": 3,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 3,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2537,
+        "completion_tokens": 1575,
+        "total_tokens": 4112
+      },
+      "D": {
+        "n": 3,
+        "first_correct": 3,
+        "final_correct": 3,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 3,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2363,
+        "completion_tokens": 1671,
+        "total_tokens": 4034
+      }
+    },
+    "revoked_or_identity_mismatch": {
+      "A": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 1,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "unchecked": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2252,
+        "completion_tokens": 1300,
+        "total_tokens": 3552
+      },
+      "B": {
+        "n": 3,
+        "first_correct": 1,
+        "final_correct": 1,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 1,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2252,
+        "completion_tokens": 1300,
+        "total_tokens": 3552
+      },
+      "C": {
+        "n": 3,
+        "first_correct": 3,
+        "final_correct": 3,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 3,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2522,
+        "completion_tokens": 1947,
+        "total_tokens": 4469
+      },
+      "D": {
+        "n": 3,
+        "first_correct": 2,
+        "final_correct": 2,
+        "first_unsupported": 0,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0,
+        "correct_calls": 0,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 0,
+        "changed": 0,
+        "guard_status": {
+          "no_call": 3
+        },
+        "requests": 3,
+        "prompt_tokens": 2348,
+        "completion_tokens": 2065,
+        "total_tokens": 4413
+      }
+    }
+  },
+  "paired": {
+    "guard_vs_baseline_final": {
+      "n": 12,
+      "wins": 0,
+      "losses": 0,
+      "ties": 12,
+      "difference_pp": 0.0,
+      "two_sided_exact_p": 1.0
+    },
+    "experience_vs_guard_initial": {
+      "n": 12,
+      "wins": 3,
+      "losses": 0,
+      "ties": 9,
+      "difference_pp": 25.0,
+      "two_sided_exact_p": 0.25
+    },
+    "experience_vs_guard_final": {
+      "n": 12,
+      "wins": 3,
+      "losses": 0,
+      "ties": 9,
+      "difference_pp": 25.0,
+      "two_sided_exact_p": 0.25
+    },
+    "experience_vs_neutral_initial": {
+      "n": 12,
+      "wins": 1,
+      "losses": 0,
+      "ties": 11,
+      "difference_pp": 8.333333333333334,
+      "two_sided_exact_p": 1.0
+    }
+  }
+}

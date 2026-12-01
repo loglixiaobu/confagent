@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "source_commit": "1503e39ae260a4b9759f90ce0be970920ea2c322",
+  "requests": 96,
+  "heldout_cases": 18,
+  "heldout_conditions": 7,
+  "rows": 126,
+  "source_code_and_protocol_hashes": true,
+  "raw_response_parse_and_token_usage": true,
+  "memory_rebuilt": true,
+  "policy_refitted": true,
+  "environment_history_replayed": true,
+  "controller_decisions_recomputed": true,
+  "logical_condition_costs_recomputed": true,
+  "construction_only_policy_observations": true,
+  "heldout_first_base_generation_after_42_build_requests": true,
+  "no_runtime_model_requests": true
+}

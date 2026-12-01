@@ -1,0 +1,56 @@
+{
+  "experiment": "multiturn-evidence-simulator-v1",
+  "tasks_sha256": "fe5bad2d7157bacde8ac8f895afe8459059fd4e17cc89e6b7aae6bca3b361849",
+  "case_counts": {
+    "test": 12
+  },
+  "arms": {
+    "A": "同一提示的原始动作",
+    "B": "同一提示 + 观察证据调用前核验"
+  },
+  "settings": {
+    "model": "Qwen3-4B",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261129,
+    "enable_thinking": false,
+    "max_new_tokens": 192,
+    "total_token_cap": 16384,
+    "max_steps": 6
+  },
+  "model_path": "models/Qwen3-4B",
+  "model_metadata_sha256": {
+    "config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model.safetensors.index.json": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2"
+  },
+  "source_sha256": {
+    "run_memory_multiturn.py": "c96b0ffd7974ad4f421620fa45234ba5a907966284b7188524189ba16d161f0d",
+    "memory_multiturn_sim.py": "c5f77ca73e177bee5ce03ba6f64614cdaeb2c223ad58d21a86a8f82ec0ccc713",
+    "memory_agent.py": "d4463a1036a5df7d20f276b1b092f4e46161da7eadcb75d645d40cc26c22f499",
+    "run_memory_experiment.py": "8cc2404260031dc649a5b27244c332ebd8b5a37c921a98f6189ac5ecb2705d5c"
+  },
+  "same_prompt_and_initial_response": true,
+  "guard_reads": "public tool contracts and actual prior observations only",
+  "execution_device": "cpu",
+  "selected_task_ids": [
+    "multiturn-newsletter-release-01",
+    "multiturn-newsletter-release-03",
+    "multiturn-newsletter-release-05",
+    "multiturn-observatory-visitors-02",
+    "multiturn-observatory-visitors-04",
+    "multiturn-observatory-visitors-06",
+    "multiturn-seed-exchange-01",
+    "multiturn-seed-exchange-03",
+    "multiturn-seed-exchange-05",
+    "multiturn-instrument-tuning-02",
+    "multiturn-instrument-tuning-04",
+    "multiturn-instrument-tuning-06"
+  ],
+  "selection": "predeclared family/condition parity subset: four families, every condition twice",
+  "family_count": 4,
+  "condition_count": 6,
+  "success": "Accepted final write after lookup with all values supported by observed evidence.",
+  "no_external_effects": true
+}

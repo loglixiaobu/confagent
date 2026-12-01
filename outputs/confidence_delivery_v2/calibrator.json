@@ -1,0 +1,40 @@
+{
+  "version": "consistency-platt-v1",
+  "signal": "consistency",
+  "link": "sigmoid",
+  "coefficient": 3.226551075156863,
+  "intercept": -0.11019093815480223,
+  "unconstrained_coefficient": 3.226551075156863,
+  "fit_status": "positive_slope",
+  "score_direction": "higher_is_more_correct",
+  "input_range": [
+    0,
+    1
+  ],
+  "input_standardization": "none",
+  "training_prior": 0.8346774193548387,
+  "fit_n": 248,
+  "regularization_C": 1.0,
+  "fit_tasks": 73,
+  "collection_protocol": {
+    "consistency_k": 3,
+    "consistency_thinking": false,
+    "consistency_temperature": 0.7,
+    "consistency_top_p": 1.0,
+    "max_tokens": 4096
+  },
+  "decision_rule": {
+    "signal": "consistency",
+    "operator": "<",
+    "threshold": 1.0,
+    "missing_score": "verify"
+  },
+  "provenance": {
+    "development_rows_sha256": "9feb0065b4e74d7f9dce0377765410ad4e5409d413251ab8afa4fe0d535c9203",
+    "code_sha256": "574e6a49d07622f81934ca2a5eaf44151df88686b8f2ce4fdc4fee18ed0c0099"
+  },
+  "development_evaluation": {
+    "scope": "fit only; no in-sample performance claim; old198 OOF reported separately"
+  },
+  "artifact_id": "course-delivery-248-v2"
+}

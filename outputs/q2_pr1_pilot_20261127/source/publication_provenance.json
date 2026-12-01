@@ -1,0 +1,57 @@
+{
+  "source_repository": "https://github.com/loglixiaobu/confagent",
+  "source_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+  "runtime_snapshot": "Q2 verification snapshot from the experiment; source files match the retained experimental copy",
+  "files": [
+    {
+      "path": "code/action_semantics.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "62395837ec2dcec0ff25b021b3e0ca38898ec4bb524c0ad165209f49d7cfd380"
+    },
+    {
+      "path": "code/analyze_verification.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "a36d0df4540c3e2e4b93bbfb6351d4579a5400db91bb9fdb3bf9084ea73f9570"
+    },
+    {
+      "path": "code/apibank_env.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "c628468467e1fbd1233d6efc03f80458e7ad69a662d18203b15f02b7ef94fc7e"
+    },
+    {
+      "path": "code/confidence_runtime.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "a6dafb6c77dab265c4ced15a0578d6d60bbeb97787b01bb2587fd7a5dfeb6b75"
+    },
+    {
+      "path": "code/react_agent.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "6d3ac0b1327ff24cf648bc61b3016f738b6f0a7ee1fac2f38c0fc650557aa197"
+    },
+    {
+      "path": "code/run_batch.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "00567a5e8636f8b6c8202bf9a61e0007f035e493efb29a44342b937473615e70"
+    },
+    {
+      "path": "code/trajectory.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "3caf2c19f55517ad02070f626974c2177051761f6dbefb4254e4af6ce0ffb141"
+    },
+    {
+      "path": "code/verification.py",
+      "upstream_commit": "4951409459275b15a7fa387636d715fe6d0d8108",
+      "sha256": "8ace7f1dd0f991544ae762b2e4480885d6a2a6ab1d2f196786b2062d28c7733b"
+    },
+    {
+      "path": "code/minimal_validation_data.py",
+      "origin": "ConfAgent retained API-Bank adapter",
+      "sha256": "e7938bfcc89c349420769cf13f690688c5eaa08d5540207d1d49104a6a5ffe5d"
+    },
+    {
+      "path": "outputs/confidence_minimal_v1/calibrator.json",
+      "origin": "Frozen Q1 consistency calibrator",
+      "sha256": "12591f0d7f1b7c65b713590bd61d1b12488d502f96511d4fa61aa211237987fe"
+    }
+  ]
+}

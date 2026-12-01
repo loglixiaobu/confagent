@@ -1,0 +1,58 @@
+{
+  "case_ids": [
+    "closure-library-holds-01",
+    "closure-bicycle-rental-01",
+    "closure-rehearsal-rooms-01",
+    "closure-museum-visits-02",
+    "closure-event-equipment-02",
+    "closure-catering-orders-02",
+    "closure-archive-exports-03",
+    "closure-garden-allotments-03",
+    "closure-visitor-transit-03",
+    "closure-community-classes-04",
+    "closure-project-milestones-04",
+    "closure-package-delivery-04"
+  ],
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "code_sha256": {
+    "run_closure_prose_evidence.py": "9ea090fdcaa6e839534d19cf875f2edea4d72aded9766f3b5e7e3846e2f19da1",
+    "closure_prose_evidence.py": "4f30963b991f1734a3441c1c0e243f27e25c71bd84afd2e5dc504fa9775f608d",
+    "closure_exploration_runtime.py": "fcd3f2980718efd395852725ebed0edf085b2114b825029b71899a9afcf06844"
+  },
+  "stress": [
+    [
+      "drop_25",
+      0.25,
+      false
+    ],
+    [
+      "drop_50",
+      0.5,
+      false
+    ],
+    [
+      "alter_25",
+      0.25,
+      true
+    ]
+  ],
+  "extract_prompt": "Extract explicitly written tool field values separately for each section. Keep values and JSON types exactly as written and use only the supplied field names. Do not decide which sections are authoritative. Return exactly one JSON object of shape {\"entries\":[{\"id\":\"section ID\",\"fields\":{\"tool_field\":\"value\"}}]}. Revocation sections may be omitted. Use JSON arrays where appropriate.",
+  "arms": {
+    "A": "原候选",
+    "N": "抽取 + 按时间合并",
+    "V": "抽取 + 来源和字面量校验",
+    "S": "原始结构化输入"
+  },
+  "replay_inputs_sha256": null,
+  "settings": {
+    "model": "Qwen3-4B",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261115,
+    "enable_thinking": false,
+    "max_new_tokens": 192,
+    "total_token_cap": 6144,
+    "max_checks": 0
+  },
+  "model_config_sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a"
+}

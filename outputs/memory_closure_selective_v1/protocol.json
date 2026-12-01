@@ -1,0 +1,85 @@
+{
+  "version": "closure-selective-checking-v1",
+  "cohort_counts": {
+    "development": 16,
+    "test": 48
+  },
+  "development_families": [
+    "office-supplies",
+    "parcel-pickup",
+    "photo-printing",
+    "workshop-tickets"
+  ],
+  "feature_names": [
+    "structural_issue",
+    "literal_missing",
+    "current_conflict",
+    "ambiguous_field",
+    "historical_field",
+    "completion_fraction"
+  ],
+  "risk_weights": [
+    2.0,
+    1.0,
+    1.0,
+    0.25,
+    0.0,
+    0.0
+  ],
+  "fitted_gate": {
+    "means": [
+      0.0,
+      0.0,
+      0.013888888888888888,
+      0.5138888888888887,
+      0.34722222222222227,
+      0.23320855034722232
+    ],
+    "scales": [
+      1.0,
+      1.0,
+      0.0666087711571211,
+      0.21471701157972653,
+      0.24493322345206106,
+      0.3175440284084155
+    ],
+    "intercept": 0.5416666666666666,
+    "weights": [
+      0.0,
+      0.0,
+      0.04439779924384966,
+      -0.10199344704812895,
+      0.2488674834702233,
+      0.026175387972216933
+    ],
+    "training_cases": 24,
+    "training_net_gain_counts": {
+      "0": 11,
+      "1": 13
+    }
+  },
+  "ridge_penalty": 1.0,
+  "budget_quarters": [
+    1,
+    2,
+    3
+  ],
+  "primary_budget_quarters": 2,
+  "tie_seed": 20261129,
+  "family_bootstrap_replicates": 10000,
+  "code_sha256": "ea19a81aba25d3b9f40861ca8b39288f5a9ce0acd3ce4481a492b06442b1ccb3",
+  "source_sha256": {
+    "thinking": {
+      "protocol.json": "3d666059e463378e1b56c7a38827cf60174fa3c420b24b47928ce16de62aea69",
+      "requests.jsonl": "7d0179b0945833889d9211e25a9516326ded609d562f3a14710686b06738f5b7",
+      "development_generated.json": "57896a154d01d903a169d5c71c112c4d996710157ab3091d83a408692f9c50ad",
+      "results.json": "c88142e3343beb8e4d20eea551295d7f82c50a09c8b324db89b3598c7025aac6"
+    },
+    "fast": {
+      "protocol.json": "167c44d431ab383b3ac4a634bf2ab8d9937bc3d34df78ca731b32529d0e153a9",
+      "requests.jsonl": "bd66a0130e1a562a04567e0e5e3319648b76c256a024a316f8acbb7e78b333fd",
+      "development_generated.json": "4e8b4ade9679f788ce04a7dc3bed061fdceef94d638a192032494fecebf86a9d",
+      "results.json": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7"
+    }
+  }
+}

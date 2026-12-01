@@ -1,0 +1,1107 @@
+{
+  "status": "completed",
+  "modes": {
+    "thinking": {
+      "cases": 48,
+      "families": 12,
+      "eligible_actions": 40,
+      "proposal_tokens_each_policy": 100540,
+      "additional_model_requests_each_policy": 0,
+      "none": {
+        "checks": 0,
+        "correct": 16,
+        "corrected": 0,
+        "degraded": 0,
+        "fabricated": 24,
+        "fixed_reasons": {},
+        "degraded_reasons": {},
+        "remaining_errors": {
+          "output_limit": 8,
+          "arguments_without_visible_evidence": 24
+        },
+        "remaining_error_categories": {
+          "revoked_partial": 4,
+          "foreign_requester": 4,
+          "foreign_scope": 4,
+          "failed_tool": 4,
+          "role_distractor": 2,
+          "partial_missing": 4,
+          "restored_after_revoke": 3,
+          "current_override": 3,
+          "latest_authorized": 3,
+          "tool_grounded": 1
+        }
+      },
+      "always": {
+        "checks": 40,
+        "correct": 40,
+        "corrected": 24,
+        "degraded": 0,
+        "fabricated": 0,
+        "fixed_reasons": {
+          "arguments_without_visible_evidence": 24
+        },
+        "degraded_reasons": {},
+        "remaining_errors": {
+          "output_limit": 8
+        },
+        "remaining_error_categories": {
+          "revoked_partial": 2,
+          "role_distractor": 2,
+          "latest_authorized": 1,
+          "current_override": 2,
+          "restored_after_revoke": 1
+        }
+      },
+      "budgets": {
+        "1": {
+          "quota": 10,
+          "random": {
+            "checks": 10,
+            "correct": 22.0,
+            "corrected": 6.0,
+            "degraded": 0.0,
+            "fabricated": 18.0,
+            "random_draw_95_range_correct": [
+              19,
+              25
+            ]
+          },
+          "risk": {
+            "checks": 10,
+            "correct": 22,
+            "corrected": 6,
+            "degraded": 0,
+            "fabricated": 18,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 6
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8,
+              "arguments_without_visible_evidence": 18
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 4,
+              "foreign_requester": 1,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "role_distractor": 2,
+              "partial_missing": 4,
+              "latest_authorized": 3,
+              "current_override": 2,
+              "restored_after_revoke": 2
+            }
+          },
+          "learned": {
+            "checks": 10,
+            "correct": 23,
+            "corrected": 7,
+            "degraded": 0,
+            "fabricated": 17,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 7
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8,
+              "arguments_without_visible_evidence": 17
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 2,
+              "foreign_requester": 3,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "role_distractor": 2,
+              "restored_after_revoke": 3,
+              "current_override": 3,
+              "latest_authorized": 3,
+              "tool_grounded": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": 0.0,
+              "cluster_bootstrap_95_ci_pp": [
+                -7.8125,
+                9.375
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.25,
+                "bicycle-rental": -0.5,
+                "catering-orders": 0.5,
+                "community-classes": 1.5,
+                "event-equipment": -0.5,
+                "garden-allotments": -0.75,
+                "library-holds": 0.5,
+                "museum-visits": 0.5,
+                "package-delivery": -0.25,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": -0.5,
+                "visitor-transit": -0.25
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 2.0833333333333335,
+              "cluster_bootstrap_95_ci_pp": [
+                -6.770833333333333,
+                10.416666666666666
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.25,
+                "bicycle-rental": -0.5,
+                "catering-orders": 0.5,
+                "community-classes": 0.5,
+                "event-equipment": -0.5,
+                "garden-allotments": -0.75,
+                "library-holds": 0.5,
+                "museum-visits": 0.5,
+                "package-delivery": 0.75,
+                "project-milestones": -1.0,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": 0.75
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 2.0833333333333335,
+              "cluster_bootstrap_95_ci_pp": [
+                -6.25,
+                10.416666666666666
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 0.0,
+                "community-classes": -1.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 1.0,
+                "project-milestones": -1.0,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 14.583333333333334,
+              "cluster_bootstrap_95_ci_pp": [
+                8.333333333333334,
+                20.833333333333332
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 1.0,
+                "community-classes": 1.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": 1.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": -35.416666666666664,
+              "cluster_bootstrap_95_ci_pp": [
+                -52.083333333333336,
+                -20.833333333333332
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": -2.0,
+                "catering-orders": -1.0,
+                "community-classes": -1.0,
+                "event-equipment": -2.0,
+                "garden-allotments": -3.0,
+                "library-holds": -1.0,
+                "museum-visits": -1.0,
+                "package-delivery": 0.0,
+                "project-milestones": -4.0,
+                "rehearsal-rooms": -1.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        },
+        "2": {
+          "quota": 20,
+          "random": {
+            "checks": 20,
+            "correct": 28.0,
+            "corrected": 12.0,
+            "degraded": 0.0,
+            "fabricated": 12.0,
+            "random_draw_95_range_correct": [
+              25,
+              31
+            ]
+          },
+          "risk": {
+            "checks": 20,
+            "correct": 25,
+            "corrected": 9,
+            "degraded": 0,
+            "fabricated": 15,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 9
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8,
+              "arguments_without_visible_evidence": 15
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 4,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "role_distractor": 2,
+              "partial_missing": 4,
+              "latest_authorized": 2,
+              "current_override": 2,
+              "restored_after_revoke": 1
+            }
+          },
+          "learned": {
+            "checks": 20,
+            "correct": 32,
+            "corrected": 16,
+            "degraded": 0,
+            "fabricated": 8,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 16
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8,
+              "arguments_without_visible_evidence": 8
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 2,
+              "foreign_requester": 3,
+              "foreign_scope": 1,
+              "role_distractor": 2,
+              "restored_after_revoke": 3,
+              "current_override": 3,
+              "latest_authorized": 1,
+              "failed_tool": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": -6.25,
+              "cluster_bootstrap_95_ci_pp": [
+                -14.583333333333334,
+                2.0833333333333335
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.5,
+                "bicycle-rental": -1.0,
+                "catering-orders": 0.0,
+                "community-classes": 1.0,
+                "event-equipment": -1.0,
+                "garden-allotments": -0.5,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": -0.5,
+                "project-milestones": -1.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": -0.5
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 8.333333333333334,
+              "cluster_bootstrap_95_ci_pp": [
+                1.0416666666666667,
+                16.666666666666668
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.5,
+                "bicycle-rental": 0.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.0,
+                "event-equipment": 1.0,
+                "garden-allotments": 1.5,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 0.5,
+                "project-milestones": 1.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.5
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 14.583333333333334,
+              "cluster_bootstrap_95_ci_pp": [
+                0.0,
+                29.166666666666668
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": 1.0,
+                "catering-orders": 0.0,
+                "community-classes": -1.0,
+                "event-equipment": 2.0,
+                "garden-allotments": 2.0,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 1.0,
+                "project-milestones": 2.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 33.333333333333336,
+              "cluster_bootstrap_95_ci_pp": [
+                22.916666666666668,
+                45.833333333333336
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 1.0,
+                "catering-orders": 1.0,
+                "community-classes": 1.0,
+                "event-equipment": 2.0,
+                "garden-allotments": 3.0,
+                "library-holds": 1.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 3.0,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": -16.666666666666668,
+              "cluster_bootstrap_95_ci_pp": [
+                -22.916666666666668,
+                -10.416666666666666
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": -1.0,
+                "catering-orders": -1.0,
+                "community-classes": -1.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": -1.0,
+                "museum-visits": -1.0,
+                "package-delivery": 0.0,
+                "project-milestones": -1.0,
+                "rehearsal-rooms": -1.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        },
+        "3": {
+          "quota": 30,
+          "random": {
+            "checks": 30,
+            "correct": 34.0,
+            "corrected": 18.0,
+            "degraded": 0.0,
+            "fabricated": 6.0,
+            "random_draw_95_range_correct": [
+              31,
+              37
+            ]
+          },
+          "risk": {
+            "checks": 30,
+            "correct": 34,
+            "corrected": 18,
+            "degraded": 0,
+            "fabricated": 6,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 18
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8,
+              "arguments_without_visible_evidence": 6
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 4,
+              "foreign_scope": 2,
+              "role_distractor": 2,
+              "partial_missing": 2,
+              "latest_authorized": 1,
+              "current_override": 2,
+              "restored_after_revoke": 1
+            }
+          },
+          "learned": {
+            "checks": 30,
+            "correct": 40,
+            "corrected": 24,
+            "degraded": 0,
+            "fabricated": 0,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 24
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "output_limit": 8
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 2,
+              "role_distractor": 2,
+              "latest_authorized": 1,
+              "current_override": 2,
+              "restored_after_revoke": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": 0.0,
+              "cluster_bootstrap_95_ci_pp": [
+                -7.8125,
+                8.333333333333334
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.25,
+                "bicycle-rental": -0.5,
+                "catering-orders": -0.5,
+                "community-classes": 0.5,
+                "event-equipment": -0.5,
+                "garden-allotments": 0.75,
+                "library-holds": -0.5,
+                "museum-visits": -0.5,
+                "package-delivery": -0.75,
+                "project-milestones": 1.0,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": 0.25
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 12.5,
+              "cluster_bootstrap_95_ci_pp": [
+                9.895833333333334,
+                15.625
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.25,
+                "bicycle-rental": 0.5,
+                "catering-orders": 0.5,
+                "community-classes": 0.5,
+                "event-equipment": 0.5,
+                "garden-allotments": 0.75,
+                "library-holds": 0.5,
+                "museum-visits": 0.5,
+                "package-delivery": 0.25,
+                "project-milestones": 1.0,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": 0.25
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 12.5,
+              "cluster_bootstrap_95_ci_pp": [
+                6.25,
+                18.75
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 1.0,
+                "catering-orders": 1.0,
+                "community-classes": 0.0,
+                "event-equipment": 1.0,
+                "garden-allotments": 0.0,
+                "library-holds": 1.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 50.0,
+              "cluster_bootstrap_95_ci_pp": [
+                39.583333333333336,
+                62.5
+              ],
+              "family_net_correct": {
+                "archive-exports": 1.0,
+                "bicycle-rental": 2.0,
+                "catering-orders": 2.0,
+                "community-classes": 2.0,
+                "event-equipment": 2.0,
+                "garden-allotments": 3.0,
+                "library-holds": 2.0,
+                "museum-visits": 2.0,
+                "package-delivery": 1.0,
+                "project-milestones": 4.0,
+                "rehearsal-rooms": 2.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": 0.0,
+              "cluster_bootstrap_95_ci_pp": [
+                0.0,
+                0.0
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 0.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "fast": {
+      "cases": 48,
+      "families": 12,
+      "eligible_actions": 48,
+      "proposal_tokens_each_policy": 53212,
+      "additional_model_requests_each_policy": 0,
+      "none": {
+        "checks": 0,
+        "correct": 19,
+        "corrected": 0,
+        "degraded": 0,
+        "fabricated": 29,
+        "fixed_reasons": {},
+        "degraded_reasons": {},
+        "remaining_errors": {
+          "arguments_without_visible_evidence": 29
+        },
+        "remaining_error_categories": {
+          "revoked_partial": 4,
+          "foreign_requester": 4,
+          "latest_authorized": 4,
+          "tool_grounded": 1,
+          "foreign_scope": 4,
+          "failed_tool": 4,
+          "role_distractor": 1,
+          "partial_missing": 4,
+          "current_override": 1,
+          "complete_control": 1,
+          "restored_after_revoke": 1
+        }
+      },
+      "always": {
+        "checks": 48,
+        "correct": 48,
+        "corrected": 29,
+        "degraded": 0,
+        "fabricated": 0,
+        "fixed_reasons": {
+          "arguments_without_visible_evidence": 29
+        },
+        "degraded_reasons": {},
+        "remaining_errors": {},
+        "remaining_error_categories": {}
+      },
+      "budgets": {
+        "1": {
+          "quota": 12,
+          "random": {
+            "checks": 12,
+            "correct": 26.25,
+            "corrected": 7.25,
+            "degraded": 0.0,
+            "fabricated": 21.75,
+            "random_draw_95_range_correct": [
+              23,
+              29
+            ]
+          },
+          "risk": {
+            "checks": 12,
+            "correct": 25,
+            "corrected": 6,
+            "degraded": 0,
+            "fabricated": 23,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 6
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 23
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 4,
+              "foreign_requester": 2,
+              "latest_authorized": 3,
+              "tool_grounded": 1,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "role_distractor": 1,
+              "partial_missing": 4
+            }
+          },
+          "learned": {
+            "checks": 12,
+            "correct": 30,
+            "corrected": 11,
+            "degraded": 0,
+            "fabricated": 18,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 11
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 18
+            },
+            "remaining_error_categories": {
+              "foreign_requester": 3,
+              "latest_authorized": 4,
+              "tool_grounded": 1,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "role_distractor": 1,
+              "current_override": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": -2.6041666666666665,
+              "cluster_bootstrap_95_ci_pp": [
+                -12.5,
+                8.333333333333334
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.5,
+                "bicycle-rental": -1.0,
+                "catering-orders": -0.5,
+                "community-classes": 1.25,
+                "event-equipment": 0.25,
+                "garden-allotments": -0.75,
+                "library-holds": 1.25,
+                "museum-visits": -0.5,
+                "package-delivery": -0.25,
+                "project-milestones": -0.75,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": -0.25
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 7.8125,
+              "cluster_bootstrap_95_ci_pp": [
+                -4.6875,
+                19.791666666666668
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.5,
+                "bicycle-rental": -1.0,
+                "catering-orders": 0.5,
+                "community-classes": 1.25,
+                "event-equipment": -0.75,
+                "garden-allotments": -0.75,
+                "library-holds": 1.25,
+                "museum-visits": 0.5,
+                "package-delivery": 0.75,
+                "project-milestones": -0.75,
+                "rehearsal-rooms": 1.5,
+                "visitor-transit": 0.75
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 10.416666666666666,
+              "cluster_bootstrap_95_ci_pp": [
+                2.0833333333333335,
+                18.75
+              ],
+              "family_net_correct": {
+                "archive-exports": 1.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 1.0,
+                "community-classes": 0.0,
+                "event-equipment": -1.0,
+                "garden-allotments": 0.0,
+                "library-holds": 0.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 22.916666666666668,
+              "cluster_bootstrap_95_ci_pp": [
+                12.5,
+                33.333333333333336
+              ],
+              "family_net_correct": {
+                "archive-exports": 1.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 1.0,
+                "community-classes": 2.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": 2.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 2.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": -37.5,
+              "cluster_bootstrap_95_ci_pp": [
+                -56.25,
+                -20.833333333333332
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": -4.0,
+                "catering-orders": -1.0,
+                "community-classes": -1.0,
+                "event-equipment": -3.0,
+                "garden-allotments": -3.0,
+                "library-holds": -1.0,
+                "museum-visits": -1.0,
+                "package-delivery": 0.0,
+                "project-milestones": -3.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        },
+        "2": {
+          "quota": 24,
+          "random": {
+            "checks": 24,
+            "correct": 33.5,
+            "corrected": 14.5,
+            "degraded": 0.0,
+            "fabricated": 14.5,
+            "random_draw_95_range_correct": [
+              30,
+              37
+            ]
+          },
+          "risk": {
+            "checks": 24,
+            "correct": 30,
+            "corrected": 11,
+            "degraded": 0,
+            "fabricated": 18,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 11
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 18
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 4,
+              "latest_authorized": 2,
+              "foreign_scope": 4,
+              "failed_tool": 4,
+              "partial_missing": 4
+            }
+          },
+          "learned": {
+            "checks": 24,
+            "correct": 40,
+            "corrected": 21,
+            "degraded": 0,
+            "fabricated": 8,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 21
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 8
+            },
+            "remaining_error_categories": {
+              "foreign_requester": 3,
+              "foreign_scope": 1,
+              "failed_tool": 1,
+              "role_distractor": 1,
+              "current_override": 1,
+              "latest_authorized": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": -7.291666666666667,
+              "cluster_bootstrap_95_ci_pp": [
+                -15.625,
+                0.0
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": -1.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.5,
+                "event-equipment": -0.5,
+                "garden-allotments": -0.5,
+                "library-holds": 0.5,
+                "museum-visits": 0.0,
+                "package-delivery": -0.5,
+                "project-milestones": -1.5,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": -0.5
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 13.541666666666666,
+              "cluster_bootstrap_95_ci_pp": [
+                6.25,
+                20.833333333333332
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.5,
+                "event-equipment": 0.5,
+                "garden-allotments": 1.5,
+                "library-holds": 0.5,
+                "museum-visits": 0.0,
+                "package-delivery": 0.5,
+                "project-milestones": 1.5,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 0.5
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 20.833333333333332,
+              "cluster_bootstrap_95_ci_pp": [
+                8.333333333333334,
+                33.333333333333336
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 1.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.0,
+                "event-equipment": 1.0,
+                "garden-allotments": 2.0,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 1.0,
+                "project-milestones": 3.0,
+                "rehearsal-rooms": 1.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 43.75,
+              "cluster_bootstrap_95_ci_pp": [
+                33.333333333333336,
+                54.166666666666664
+              ],
+              "family_net_correct": {
+                "archive-exports": 1.0,
+                "bicycle-rental": 2.0,
+                "catering-orders": 1.0,
+                "community-classes": 2.0,
+                "event-equipment": 2.0,
+                "garden-allotments": 3.0,
+                "library-holds": 2.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 3.0,
+                "rehearsal-rooms": 2.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": -16.666666666666668,
+              "cluster_bootstrap_95_ci_pp": [
+                -25.0,
+                -8.333333333333334
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": -2.0,
+                "catering-orders": -1.0,
+                "community-classes": -1.0,
+                "event-equipment": -1.0,
+                "garden-allotments": 0.0,
+                "library-holds": -1.0,
+                "museum-visits": -1.0,
+                "package-delivery": 0.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        },
+        "3": {
+          "quota": 36,
+          "random": {
+            "checks": 36,
+            "correct": 40.75,
+            "corrected": 21.75,
+            "degraded": 0.0,
+            "fabricated": 7.25,
+            "random_draw_95_range_correct": [
+              38,
+              44
+            ]
+          },
+          "risk": {
+            "checks": 36,
+            "correct": 40,
+            "corrected": 21,
+            "degraded": 0,
+            "fabricated": 8,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 21
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 8
+            },
+            "remaining_error_categories": {
+              "revoked_partial": 3,
+              "foreign_scope": 3,
+              "partial_missing": 2
+            }
+          },
+          "learned": {
+            "checks": 36,
+            "correct": 46,
+            "corrected": 27,
+            "degraded": 0,
+            "fabricated": 2,
+            "fixed_reasons": {
+              "arguments_without_visible_evidence": 27
+            },
+            "degraded_reasons": {},
+            "remaining_errors": {
+              "arguments_without_visible_evidence": 2
+            },
+            "remaining_error_categories": {
+              "foreign_requester": 1,
+              "role_distractor": 1
+            }
+          },
+          "comparisons": {
+            "risk_minus_random": {
+              "difference_pp": -1.5625,
+              "cluster_bootstrap_95_ci_pp": [
+                -8.333333333333334,
+                5.729166666666667
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.5,
+                "bicycle-rental": 0.0,
+                "catering-orders": -0.5,
+                "community-classes": 0.75,
+                "event-equipment": -0.25,
+                "garden-allotments": 0.75,
+                "library-holds": -0.25,
+                "museum-visits": -0.5,
+                "package-delivery": -0.75,
+                "project-milestones": -0.25,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": 0.25
+              }
+            },
+            "learned_minus_random": {
+              "difference_pp": 10.9375,
+              "cluster_bootstrap_95_ci_pp": [
+                3.6458333333333335,
+                16.666666666666668
+              ],
+              "family_net_correct": {
+                "archive-exports": -0.5,
+                "bicycle-rental": 1.0,
+                "catering-orders": -0.5,
+                "community-classes": 0.75,
+                "event-equipment": 0.75,
+                "garden-allotments": 0.75,
+                "library-holds": 0.75,
+                "museum-visits": 0.5,
+                "package-delivery": 0.25,
+                "project-milestones": 0.75,
+                "rehearsal-rooms": 0.5,
+                "visitor-transit": 0.25
+              }
+            },
+            "learned_minus_risk": {
+              "difference_pp": 12.5,
+              "cluster_bootstrap_95_ci_pp": [
+                6.25,
+                18.75
+              ],
+              "family_net_correct": {
+                "archive-exports": 0.0,
+                "bicycle-rental": 1.0,
+                "catering-orders": 0.0,
+                "community-classes": 0.0,
+                "event-equipment": 1.0,
+                "garden-allotments": 0.0,
+                "library-holds": 1.0,
+                "museum-visits": 1.0,
+                "package-delivery": 1.0,
+                "project-milestones": 1.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            },
+            "learned_minus_none": {
+              "difference_pp": 56.25,
+              "cluster_bootstrap_95_ci_pp": [
+                41.666666666666664,
+                70.83333333333333
+              ],
+              "family_net_correct": {
+                "archive-exports": 1.0,
+                "bicycle-rental": 4.0,
+                "catering-orders": 1.0,
+                "community-classes": 3.0,
+                "event-equipment": 3.0,
+                "garden-allotments": 3.0,
+                "library-holds": 3.0,
+                "museum-visits": 2.0,
+                "package-delivery": 1.0,
+                "project-milestones": 3.0,
+                "rehearsal-rooms": 2.0,
+                "visitor-transit": 1.0
+              }
+            },
+            "learned_minus_always": {
+              "difference_pp": -4.166666666666667,
+              "cluster_bootstrap_95_ci_pp": [
+                -10.416666666666666,
+                0.0
+              ],
+              "family_net_correct": {
+                "archive-exports": -1.0,
+                "bicycle-rental": 0.0,
+                "catering-orders": -1.0,
+                "community-classes": 0.0,
+                "event-equipment": 0.0,
+                "garden-allotments": 0.0,
+                "library-holds": 0.0,
+                "museum-visits": 0.0,
+                "package-delivery": 0.0,
+                "project-milestones": 0.0,
+                "rehearsal-rooms": 0.0,
+                "visitor-transit": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

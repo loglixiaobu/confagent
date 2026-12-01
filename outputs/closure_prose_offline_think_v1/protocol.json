@@ -1,0 +1,85 @@
+{
+  "case_ids": [
+    "closure-library-holds-01",
+    "closure-library-holds-02",
+    "closure-library-holds-03",
+    "closure-library-holds-04",
+    "closure-bicycle-rental-01",
+    "closure-bicycle-rental-02",
+    "closure-bicycle-rental-03",
+    "closure-bicycle-rental-04",
+    "closure-rehearsal-rooms-01",
+    "closure-rehearsal-rooms-02",
+    "closure-rehearsal-rooms-03",
+    "closure-rehearsal-rooms-04",
+    "closure-museum-visits-01",
+    "closure-museum-visits-02",
+    "closure-museum-visits-03",
+    "closure-museum-visits-04",
+    "closure-event-equipment-01",
+    "closure-event-equipment-02",
+    "closure-event-equipment-03",
+    "closure-event-equipment-04",
+    "closure-catering-orders-01",
+    "closure-catering-orders-02",
+    "closure-catering-orders-03",
+    "closure-catering-orders-04",
+    "closure-archive-exports-01",
+    "closure-archive-exports-02",
+    "closure-archive-exports-03",
+    "closure-archive-exports-04",
+    "closure-garden-allotments-01",
+    "closure-garden-allotments-02",
+    "closure-garden-allotments-03",
+    "closure-garden-allotments-04",
+    "closure-visitor-transit-01",
+    "closure-visitor-transit-02",
+    "closure-visitor-transit-03",
+    "closure-visitor-transit-04",
+    "closure-community-classes-01",
+    "closure-community-classes-02",
+    "closure-community-classes-03",
+    "closure-community-classes-04",
+    "closure-project-milestones-01",
+    "closure-project-milestones-02",
+    "closure-project-milestones-03",
+    "closure-project-milestones-04",
+    "closure-package-delivery-01",
+    "closure-package-delivery-02",
+    "closure-package-delivery-03",
+    "closure-package-delivery-04"
+  ],
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "code_sha256": {
+    "run_closure_prose_evidence.py": "0ce67f1e95a31f366a880fcc72baf9eea90486aabb9c42a0b7ac7ef9827dc426",
+    "closure_prose_evidence.py": "4f30963b991f1734a3441c1c0e243f27e25c71bd84afd2e5dc504fa9775f608d",
+    "closure_exploration_runtime.py": "59a9aa8f6f647a15d58698f813c95f87b830e009dcea50ae36093bb746ec9c59"
+  },
+  "stress": [
+    [
+      "drop_25",
+      0.25,
+      false
+    ],
+    [
+      "drop_50",
+      0.5,
+      false
+    ],
+    [
+      "alter_25",
+      0.25,
+      true
+    ]
+  ],
+  "extract_prompt": "Extract explicitly written tool field values separately for each section. Keep values and JSON types exactly as written and use only the supplied field names. Do not decide which sections are authoritative. Return exactly one JSON object of shape {\"entries\":[{\"id\":\"section ID\",\"fields\":{\"tool_field\":\"value\"}}]}. Revocation sections may be omitted. Use JSON arrays where appropriate.",
+  "arms": {
+    "A": "原候选",
+    "N": "抽取 + 按时间合并",
+    "V": "抽取 + 来源和字面量校验",
+    "S": "原始结构化输入"
+  },
+  "replay_inputs_sha256": "c88142e3343beb8e4d20eea551295d7f82c50a09c8b324db89b3598c7025aac6",
+  "settings": null,
+  "model_config_sha256": null
+}

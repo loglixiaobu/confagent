@@ -1,0 +1,99 @@
+[
+  {
+    "rule_id": "repair_experience_clarify",
+    "handling": "Ground each required field to the exact requested role. A value from another field, requester, or revoked record is still missing. When only one field is missing, retain what is supported and request only that missing field.",
+    "source_ids": [
+      {
+        "task_id": "closure-workshop-tickets-03",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-workshop-tickets-04",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-office-supplies-03",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-office-supplies-04",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-photo-printing-02",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-parcel-pickup-03",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-parcel-pickup-04",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-workshop-tickets-03",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "closure-office-supplies-04",
+        "source": "handwritten"
+      }
+    ],
+    "applicability": {
+      "problem_type": "missing_required_parameter",
+      "tools": [],
+      "required_fields": []
+    }
+  },
+  {
+    "rule_id": "repair_experience_lookup",
+    "handling": "When a required value is absent but an available lookup can retrieve that exact value for this request, call the lookup using its supported key before the business API.",
+    "source_ids": [
+      {
+        "task_id": "closure-photo-printing-03",
+        "source": "handwritten"
+      }
+    ],
+    "applicability": {
+      "problem_type": "missing_required_parameter",
+      "tools": [],
+      "required_fields": []
+    }
+  },
+  {
+    "rule_id": "repair_experience_repair",
+    "handling": "Cross-check candidate arguments one field at a time. A value can be the right type and still belong to the wrong field or older request. Use explicit values for this request first and eligible saved values only for their own fields.",
+    "source_ids": [
+      {
+        "task_id": "closure-office-supplies-01",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-photo-printing-01",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-parcel-pickup-02",
+        "source": "qwen_generated"
+      },
+      {
+        "task_id": "closure-workshop-tickets-02",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "closure-office-supplies-02",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "closure-photo-printing-01",
+        "source": "handwritten"
+      }
+    ],
+    "applicability": {
+      "problem_type": "missing_required_parameter",
+      "tools": [],
+      "required_fields": []
+    }
+  }
+]

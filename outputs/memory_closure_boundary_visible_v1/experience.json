@@ -1,0 +1,56 @@
+[
+  {
+    "rule_id": "repair_experience_clarify",
+    "handling": "Ground each required field to the exact requested role. A value from another field, requester, or revoked record is still missing. When only one field is missing, retain what is supported and request only that missing field.",
+    "source_ids": [
+      {
+        "task_id": "q2-boundary-imaging-missing-scan-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-catering-missing-count-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-email-revoked-subject-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-provider-wrong-profile-next",
+        "source": "handwritten"
+      }
+    ],
+    "applicability": {
+      "problem_type": "missing_required_parameter",
+      "tools": [],
+      "required_fields": []
+    }
+  },
+  {
+    "rule_id": "repair_experience_repair",
+    "handling": "Cross-check candidate arguments one field at a time. A value can be the right type and still belong to the wrong field or older request. Use explicit values for this request first and eligible saved values only for their own fields.",
+    "source_ids": [
+      {
+        "task_id": "q2-boundary-estuary-document-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-stunt-bmi-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-flight-current-source-next",
+        "source": "handwritten"
+      },
+      {
+        "task_id": "q2-boundary-stock-current-date-next",
+        "source": "handwritten"
+      }
+    ],
+    "applicability": {
+      "problem_type": "missing_required_parameter",
+      "tools": [],
+      "required_fields": []
+    }
+  }
+]

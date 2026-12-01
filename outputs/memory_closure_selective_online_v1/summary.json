@@ -1,0 +1,5099 @@
+{
+  "status": "completed",
+  "modes": {
+    "thinking": {
+      "cases": 48,
+      "families": 12,
+      "orders": 160,
+      "always_checkable": 40,
+      "cap": 20,
+      "no_checker_correct": 16,
+      "always_checker_correct": 40,
+      "model_tokens_each_order_unchanged": 100540,
+      "extra_model_requests": 0,
+      "policies": {
+        "constant": {
+          "mean_checks": 20,
+          "check_range": [
+            20,
+            20
+          ],
+          "mean_correct": 28.0125,
+          "order_95_range_correct": [
+            25,
+            31
+          ],
+          "mean_corrected": 12.0125,
+          "mean_degraded": 0,
+          "mean_fabricated": 11.9875,
+          "net_gain_each_check": 0.600625
+        },
+        "random_half": {
+          "mean_checks": 17.54375,
+          "check_range": [
+            11,
+            20
+          ],
+          "mean_correct": 26.34375,
+          "order_95_range_correct": [
+            22,
+            30
+          ],
+          "mean_corrected": 10.34375,
+          "mean_degraded": 0,
+          "mean_fabricated": 13.65625,
+          "net_gain_each_check": 0.5895974349839687
+        },
+        "random_dev_matched": {
+          "mean_checks": 18.25625,
+          "check_range": [
+            12,
+            20
+          ],
+          "mean_correct": 26.8125,
+          "order_95_range_correct": [
+            23,
+            31
+          ],
+          "mean_corrected": 10.8125,
+          "mean_degraded": 0,
+          "mean_fabricated": 13.1875,
+          "net_gain_each_check": 0.5922629236562821
+        },
+        "learned": {
+          "mean_checks": 19.475,
+          "check_range": [
+            18,
+            20
+          ],
+          "mean_correct": 31.9875,
+          "order_95_range_correct": [
+            30,
+            34
+          ],
+          "mean_corrected": 15.9875,
+          "mean_degraded": 0,
+          "mean_fabricated": 8.0125,
+          "net_gain_each_check": 0.8209242618741976
+        },
+        "random_matched_count": {
+          "mean_checks": 19.475,
+          "check_range": [
+            18,
+            20
+          ],
+          "mean_correct": 27.685,
+          "order_95_range_correct": [
+            26.8,
+            28.0
+          ],
+          "mean_corrected": 11.684999999999999,
+          "mean_degraded": 0.0,
+          "mean_fabricated": 12.315000000000001,
+          "net_gain_each_check": 0.6000000000000006
+        }
+      },
+      "by_order_type": {
+        "family_blocks": {
+          "constant": {
+            "mean_checks": 20,
+            "check_range": [
+              20,
+              20
+            ],
+            "mean_correct": 28.125,
+            "order_95_range_correct": [
+              25,
+              31
+            ],
+            "mean_corrected": 12.125,
+            "mean_degraded": 0,
+            "mean_fabricated": 11.875,
+            "net_gain_each_check": 0.60625
+          },
+          "random_half": {
+            "mean_checks": 17.7875,
+            "check_range": [
+              12,
+              20
+            ],
+            "mean_correct": 26.675,
+            "order_95_range_correct": [
+              22,
+              30
+            ],
+            "mean_corrected": 10.675,
+            "mean_degraded": 0,
+            "mean_fabricated": 13.325,
+            "net_gain_each_check": 0.6001405481377372
+          },
+          "random_dev_matched": {
+            "mean_checks": 18.45,
+            "check_range": [
+              14,
+              20
+            ],
+            "mean_correct": 27.0875,
+            "order_95_range_correct": [
+              24,
+              31
+            ],
+            "mean_corrected": 11.0875,
+            "mean_degraded": 0,
+            "mean_fabricated": 12.9125,
+            "net_gain_each_check": 0.6009485094850948
+          },
+          "learned": {
+            "mean_checks": 19.375,
+            "check_range": [
+              18,
+              20
+            ],
+            "mean_correct": 32.075,
+            "order_95_range_correct": [
+              29,
+              34
+            ],
+            "mean_corrected": 16.075,
+            "mean_degraded": 0,
+            "mean_fabricated": 7.925,
+            "net_gain_each_check": 0.8296774193548387
+          },
+          "random_matched_count": {
+            "mean_checks": 19.375,
+            "check_range": [
+              18,
+              20
+            ],
+            "mean_correct": 27.625,
+            "order_95_range_correct": [
+              26.8,
+              28.0
+            ],
+            "mean_corrected": 11.625,
+            "mean_degraded": 0.0,
+            "mean_fabricated": 12.375,
+            "net_gain_each_check": 0.5999999999999995
+          }
+        },
+        "interleaved": {
+          "constant": {
+            "mean_checks": 20,
+            "check_range": [
+              20,
+              20
+            ],
+            "mean_correct": 27.9,
+            "order_95_range_correct": [
+              24,
+              31
+            ],
+            "mean_corrected": 11.9,
+            "mean_degraded": 0,
+            "mean_fabricated": 12.1,
+            "net_gain_each_check": 0.595
+          },
+          "random_half": {
+            "mean_checks": 17.3,
+            "check_range": [
+              11,
+              20
+            ],
+            "mean_correct": 26.0125,
+            "order_95_range_correct": [
+              22,
+              30
+            ],
+            "mean_corrected": 10.0125,
+            "mean_degraded": 0,
+            "mean_fabricated": 13.9875,
+            "net_gain_each_check": 0.578757225433526
+          },
+          "random_dev_matched": {
+            "mean_checks": 18.0625,
+            "check_range": [
+              12,
+              20
+            ],
+            "mean_correct": 26.5375,
+            "order_95_range_correct": [
+              23,
+              30
+            ],
+            "mean_corrected": 10.5375,
+            "mean_degraded": 0,
+            "mean_fabricated": 13.4625,
+            "net_gain_each_check": 0.5833910034602076
+          },
+          "learned": {
+            "mean_checks": 19.575,
+            "check_range": [
+              18,
+              20
+            ],
+            "mean_correct": 31.9,
+            "order_95_range_correct": [
+              30,
+              34
+            ],
+            "mean_corrected": 15.9,
+            "mean_degraded": 0,
+            "mean_fabricated": 8.1,
+            "net_gain_each_check": 0.8122605363984674
+          },
+          "random_matched_count": {
+            "mean_checks": 19.575,
+            "check_range": [
+              18,
+              20
+            ],
+            "mean_correct": 27.745,
+            "order_95_range_correct": [
+              27.4,
+              28.0
+            ],
+            "mean_corrected": 11.745,
+            "mean_degraded": 0.0,
+            "mean_fabricated": 12.255,
+            "net_gain_each_check": 0.5999999999999995
+          }
+        }
+      },
+      "paired_family_intervals": {
+        "learned_minus_constant": {
+          "difference_pp": 8.281249999999998,
+          "cluster_bootstrap_95_ci_pp": [
+            2.6171875000000004,
+            12.721354166666664
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.56875,
+            "bicycle-rental": 0.36875,
+            "catering-orders": 0.46875,
+            "community-classes": 0.6312500000000001,
+            "event-equipment": 0.4437500000000001,
+            "garden-allotments": 0.6125,
+            "library-holds": -0.22499999999999998,
+            "museum-visits": 0.51875,
+            "package-delivery": 0.28125,
+            "project-milestones": 0.7249999999999999,
+            "rehearsal-rooms": 0.36250000000000004,
+            "visitor-transit": 0.35625000000000007
+          }
+        },
+        "learned_minus_random_half": {
+          "difference_pp": 11.757812500000002,
+          "cluster_bootstrap_95_ci_pp": [
+            6.054687500000003,
+            16.640625000000004
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.375,
+            "bicycle-rental": 0.60625,
+            "catering-orders": 0.54375,
+            "community-classes": 0.725,
+            "event-equipment": 0.54375,
+            "garden-allotments": 0.81875,
+            "library-holds": -0.10000000000000003,
+            "museum-visits": 0.6312500000000001,
+            "package-delivery": 0.36250000000000004,
+            "project-milestones": 1.04375,
+            "rehearsal-rooms": 0.51875,
+            "visitor-transit": 0.32500000000000007
+          }
+        },
+        "learned_minus_random_dev_matched": {
+          "difference_pp": 10.781250000000002,
+          "cluster_bootstrap_95_ci_pp": [
+            5.364583333333333,
+            15.338541666666666
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.38125,
+            "bicycle-rental": 0.5687500000000001,
+            "catering-orders": 0.48750000000000004,
+            "community-classes": 0.675,
+            "event-equipment": 0.51875,
+            "garden-allotments": 0.75,
+            "library-holds": -0.11875000000000002,
+            "museum-visits": 0.575,
+            "package-delivery": 0.32500000000000007,
+            "project-milestones": 0.95,
+            "rehearsal-rooms": 0.48750000000000004,
+            "visitor-transit": 0.3375
+          }
+        },
+        "learned_minus_random_matched_count": {
+          "difference_pp": 8.963541666666666,
+          "cluster_bootstrap_95_ci_pp": [
+            3.588541666666663,
+            13.18880208333333
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.48687500000000006,
+            "bicycle-rental": 0.45124999999999993,
+            "catering-orders": 0.48249999999999993,
+            "community-classes": 0.6262499999999999,
+            "event-equipment": 0.4887499999999999,
+            "garden-allotments": 0.6143749999999998,
+            "library-holds": -0.18625000000000014,
+            "museum-visits": 0.5262499999999999,
+            "package-delivery": 0.313125,
+            "project-milestones": 0.7587499999999997,
+            "rehearsal-rooms": 0.3699999999999999,
+            "visitor-transit": 0.344375
+          }
+        }
+      },
+      "risks": {
+        "constant": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.56875,
+              "residual_error_rate": 0.43125,
+              "rescue_rate": 0.56875,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5375,
+              "residual_error_rate": 0.4625,
+              "rescue_rate": 0.5375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.575,
+              "residual_error_rate": 0.42500000000000004,
+              "rescue_rate": 0.575,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.5,
+              "rescue_rate": 0.5,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.55625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.5,
+              "rescue_rate": 0.5,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.38749999999999996,
+              "residual_error_rate": 0.3578125,
+              "rescue_rate": 0.1421875,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.5015624999999999,
+              "residual_error_rate": 0.2359375,
+              "rescue_rate": 0.2640625,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.37031250000000004,
+              "residual_error_rate": 0.503125,
+              "rescue_rate": 0.246875,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3703125,
+              "residual_error_rate": 0.5078125,
+              "rescue_rate": 0.2421875,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.37031250000000004,
+              "residual_error_rate": 0.49531250000000004,
+              "rescue_rate": 0.25468749999999996,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4953125,
+              "residual_error_rate": 0.384375,
+              "rescue_rate": 0.365625,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3703125,
+              "residual_error_rate": 0.49687499999999996,
+              "rescue_rate": 0.253125,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.36875,
+              "residual_error_rate": 0.5046875,
+              "rescue_rate": 0.2453125,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3921875,
+              "residual_error_rate": 0.3703125,
+              "rescue_rate": 0.1296875,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.49531250000000004,
+              "residual_error_rate": 0.5046875000000001,
+              "rescue_rate": 0.49531250000000004,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.490625,
+              "residual_error_rate": 0.2546875,
+              "rescue_rate": 0.2453125,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3875,
+              "residual_error_rate": 0.38125,
+              "rescue_rate": 0.11875,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 11.987500000000002,
+            "output_limit": 8.0
+          },
+          "mean_remaining_errors_by_category": {
+            "current_override": 2.54375,
+            "failed_tool": 2.0250000000000004,
+            "foreign_requester": 1.9125,
+            "foreign_scope": 1.9125,
+            "latest_authorized": 2.025,
+            "partial_missing": 2.0437499999999997,
+            "restored_after_revoke": 1.9937500000000001,
+            "revoked_partial": 3.0125,
+            "role_distractor": 2.0,
+            "tool_grounded": 0.51875
+          }
+        },
+        "random_half": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.375,
+              "residual_error_rate": 0.625,
+              "rescue_rate": 0.375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.36875,
+              "residual_error_rate": 0.63125,
+              "rescue_rate": 0.36875,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.375,
+              "residual_error_rate": 0.625,
+              "rescue_rate": 0.375,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.59375,
+              "rescue_rate": 0.40625,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.3625,
+              "residual_error_rate": 0.6375,
+              "rescue_rate": 0.3625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.38125,
+              "residual_error_rate": 0.61875,
+              "rescue_rate": 0.38125,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.38125,
+              "residual_error_rate": 0.61875,
+              "rescue_rate": 0.38125,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.303125,
+              "residual_error_rate": 0.40625,
+              "rescue_rate": 0.09375,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4328125,
+              "residual_error_rate": 0.2953125,
+              "rescue_rate": 0.20468750000000002,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3515625,
+              "residual_error_rate": 0.521875,
+              "rescue_rate": 0.22812500000000002,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3296875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.21875,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.346875,
+              "residual_error_rate": 0.5203125,
+              "rescue_rate": 0.2296875,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.43437499999999996,
+              "residual_error_rate": 0.4359375,
+              "rescue_rate": 0.3140625,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3296875,
+              "residual_error_rate": 0.528125,
+              "rescue_rate": 0.221875,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.34062499999999996,
+              "residual_error_rate": 0.5328125,
+              "rescue_rate": 0.21718749999999998,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.328125,
+              "residual_error_rate": 0.390625,
+              "rescue_rate": 0.109375,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.41562499999999997,
+              "residual_error_rate": 0.5843750000000001,
+              "rescue_rate": 0.41562499999999997,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.41875000000000007,
+              "residual_error_rate": 0.29375,
+              "rescue_rate": 0.20625,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3546875,
+              "residual_error_rate": 0.3734375,
+              "rescue_rate": 0.1265625,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 13.65625,
+            "output_limit": 8.0
+          },
+          "mean_remaining_errors_by_category": {
+            "current_override": 2.55625,
+            "failed_tool": 2.2,
+            "foreign_requester": 2.3125,
+            "foreign_scope": 2.2625,
+            "latest_authorized": 2.2625,
+            "partial_missing": 2.225,
+            "restored_after_revoke": 2.09375,
+            "revoked_partial": 3.125,
+            "role_distractor": 2.0,
+            "tool_grounded": 0.61875
+          }
+        },
+        "random_dev_matched": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.38125,
+              "residual_error_rate": 0.61875,
+              "rescue_rate": 0.38125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.5,
+              "rescue_rate": 0.5,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.59375,
+              "rescue_rate": 0.40625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.3875,
+              "residual_error_rate": 0.6125,
+              "rescue_rate": 0.3875,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.3875,
+              "residual_error_rate": 0.6125,
+              "rescue_rate": 0.3875,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.5875,
+              "rescue_rate": 0.4125,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3203125,
+              "residual_error_rate": 0.4046875,
+              "rescue_rate": 0.0953125,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.44843750000000004,
+              "residual_error_rate": 0.28593749999999996,
+              "rescue_rate": 0.2140625,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.365625,
+              "residual_error_rate": 0.5078125,
+              "rescue_rate": 0.2421875,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.34843749999999996,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.23125,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3515625,
+              "residual_error_rate": 0.5140625,
+              "rescue_rate": 0.2359375,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.41875,
+              "rescue_rate": 0.33125,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3359375,
+              "residual_error_rate": 0.5234375,
+              "rescue_rate": 0.2265625,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3578125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.23125,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3484375,
+              "residual_error_rate": 0.38125,
+              "rescue_rate": 0.11875,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.4390625,
+              "residual_error_rate": 0.5609375000000001,
+              "rescue_rate": 0.4390625,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.2859375,
+              "rescue_rate": 0.2140625,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.3609375,
+              "residual_error_rate": 0.3765625,
+              "rescue_rate": 0.1234375,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 13.187500000000002,
+            "output_limit": 8.0
+          },
+          "mean_remaining_errors_by_category": {
+            "current_override": 2.51875,
+            "failed_tool": 2.1062499999999997,
+            "foreign_requester": 2.25,
+            "foreign_scope": 2.19375,
+            "latest_authorized": 2.20625,
+            "partial_missing": 2.11875,
+            "restored_after_revoke": 2.0875,
+            "revoked_partial": 3.09375,
+            "role_distractor": 2.0,
+            "tool_grounded": 0.6125
+          }
+        },
+        "learned": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.69375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.7,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.70625,
+              "residual_error_rate": 0.29374999999999996,
+              "rescue_rate": 0.70625,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.71875,
+              "residual_error_rate": 0.28125,
+              "rescue_rate": 0.71875,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.71875,
+              "residual_error_rate": 0.28125,
+              "rescue_rate": 0.71875,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.7375,
+              "residual_error_rate": 0.26249999999999996,
+              "rescue_rate": 0.7375,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.7625,
+              "residual_error_rate": 0.23750000000000004,
+              "rescue_rate": 0.7625,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8375,
+              "residual_error_rate": 0.16249999999999998,
+              "rescue_rate": 0.8375,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.66875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.775,
+              "residual_error_rate": 0.22499999999999998,
+              "rescue_rate": 0.775,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.6875,
+              "residual_error_rate": 0.3125,
+              "rescue_rate": 0.6875,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.69375,
+              "residual_error_rate": 0.30625,
+              "rescue_rate": 0.69375,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.6875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.73125,
+              "residual_error_rate": 0.26875000000000004,
+              "rescue_rate": 0.73125,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.65,
+              "residual_error_rate": 0.35,
+              "rescue_rate": 0.65,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.7875,
+              "residual_error_rate": 0.21250000000000002,
+              "rescue_rate": 0.7875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.725,
+              "residual_error_rate": 0.275,
+              "rescue_rate": 0.725,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.775,
+              "residual_error_rate": 0.22499999999999998,
+              "rescue_rate": 0.775,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8,
+              "residual_error_rate": 0.19999999999999996,
+              "rescue_rate": 0.8,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.7,
+              "residual_error_rate": 0.30000000000000004,
+              "rescue_rate": 0.7,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.65625,
+              "residual_error_rate": 0.34375,
+              "rescue_rate": 0.65625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.6625,
+              "residual_error_rate": 0.3375,
+              "rescue_rate": 0.6625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.6875,
+              "residual_error_rate": 0.3125,
+              "rescue_rate": 0.6875,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.7375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.675,
+              "residual_error_rate": 0.32499999999999996,
+              "rescue_rate": 0.675,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.66875,
+              "residual_error_rate": 0.33125000000000004,
+              "rescue_rate": 0.66875,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": false,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.83125,
+              "residual_error_rate": 0.16874999999999996,
+              "rescue_rate": 0.83125,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.5,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.7046874999999999,
+              "residual_error_rate": 0.14375,
+              "rescue_rate": 0.35625,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.3640625,
+              "residual_error_rate": 0.3859375,
+              "rescue_rate": 0.3640625,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.35,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.5328125,
+              "residual_error_rate": 0.384375,
+              "rescue_rate": 0.365625,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.6906249999999999,
+              "residual_error_rate": 0.23125,
+              "rescue_rate": 0.5187499999999999,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.196875,
+              "residual_error_rate": 0.553125,
+              "rescue_rate": 0.196875,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.375,
+              "residual_error_rate": 0.375,
+              "rescue_rate": 0.375,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.2,
+              "residual_error_rate": 0.3,
+              "rescue_rate": 0.2,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.6765625,
+              "residual_error_rate": 0.32343750000000004,
+              "rescue_rate": 0.6765625,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.5203125,
+              "residual_error_rate": 0.1640625,
+              "rescue_rate": 0.3359375,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.2078125,
+              "residual_error_rate": 0.2921875,
+              "rescue_rate": 0.2078125,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 8.012500000000001,
+            "output_limit": 8.0
+          },
+          "mean_remaining_errors_by_category": {
+            "current_override": 2.2375,
+            "failed_tool": 1.25625,
+            "foreign_requester": 2.3875,
+            "foreign_scope": 1.125,
+            "latest_authorized": 1.60625,
+            "partial_missing": 0.9749999999999999,
+            "restored_after_revoke": 1.59375,
+            "revoked_partial": 2.4875,
+            "role_distractor": 2.0,
+            "tool_grounded": 0.34375
+          }
+        }
+      }
+    },
+    "fast": {
+      "cases": 48,
+      "families": 12,
+      "orders": 160,
+      "always_checkable": 48,
+      "cap": 24,
+      "no_checker_correct": 19,
+      "always_checker_correct": 48,
+      "model_tokens_each_order_unchanged": 53212,
+      "extra_model_requests": 0,
+      "policies": {
+        "constant": {
+          "mean_checks": 24,
+          "check_range": [
+            24,
+            24
+          ],
+          "mean_correct": 33.48125,
+          "order_95_range_correct": [
+            30,
+            37
+          ],
+          "mean_corrected": 14.48125,
+          "mean_degraded": 0,
+          "mean_fabricated": 14.51875,
+          "net_gain_each_check": 0.6033854166666667
+        },
+        "random_half": {
+          "mean_checks": 21.2375,
+          "check_range": [
+            15,
+            24
+          ],
+          "mean_correct": 31.6375,
+          "order_95_range_correct": [
+            28,
+            36
+          ],
+          "mean_corrected": 12.6375,
+          "mean_degraded": 0,
+          "mean_fabricated": 16.3625,
+          "net_gain_each_check": 0.5950559152442614
+        },
+        "random_dev_matched": {
+          "mean_checks": 21.725,
+          "check_range": [
+            15,
+            24
+          ],
+          "mean_correct": 31.9375,
+          "order_95_range_correct": [
+            28,
+            36
+          ],
+          "mean_corrected": 12.9375,
+          "mean_degraded": 0,
+          "mean_fabricated": 16.0625,
+          "net_gain_each_check": 0.595512082853855
+        },
+        "learned": {
+          "mean_checks": 22.43125,
+          "check_range": [
+            18,
+            24
+          ],
+          "mean_correct": 38.925,
+          "order_95_range_correct": [
+            36,
+            41
+          ],
+          "mean_corrected": 19.925,
+          "mean_degraded": 0,
+          "mean_fabricated": 9.075,
+          "net_gain_each_check": 0.8882697130119811
+        },
+        "random_matched_count": {
+          "mean_checks": 22.43125,
+          "check_range": [
+            18,
+            24
+          ],
+          "mean_correct": 32.55221354166667,
+          "order_95_range_correct": [
+            30.479166666666664,
+            33.5
+          ],
+          "mean_corrected": 13.552213541666667,
+          "mean_degraded": 0.0,
+          "mean_fabricated": 15.447786458333333,
+          "net_gain_each_check": 0.6041666666666663
+        }
+      },
+      "by_order_type": {
+        "family_blocks": {
+          "constant": {
+            "mean_checks": 24,
+            "check_range": [
+              24,
+              24
+            ],
+            "mean_correct": 33.3125,
+            "order_95_range_correct": [
+              31,
+              36
+            ],
+            "mean_corrected": 14.3125,
+            "mean_degraded": 0,
+            "mean_fabricated": 14.6875,
+            "net_gain_each_check": 0.5963541666666666
+          },
+          "random_half": {
+            "mean_checks": 21.4375,
+            "check_range": [
+              16,
+              24
+            ],
+            "mean_correct": 31.6125,
+            "order_95_range_correct": [
+              28,
+              36
+            ],
+            "mean_corrected": 12.6125,
+            "mean_degraded": 0,
+            "mean_fabricated": 16.3875,
+            "net_gain_each_check": 0.5883381924198251
+          },
+          "random_dev_matched": {
+            "mean_checks": 22.025,
+            "check_range": [
+              18,
+              24
+            ],
+            "mean_correct": 31.9375,
+            "order_95_range_correct": [
+              28,
+              36
+            ],
+            "mean_corrected": 12.9375,
+            "mean_degraded": 0,
+            "mean_fabricated": 16.0625,
+            "net_gain_each_check": 0.5874006810442679
+          },
+          "learned": {
+            "mean_checks": 22.2875,
+            "check_range": [
+              18,
+              24
+            ],
+            "mean_correct": 38.85,
+            "order_95_range_correct": [
+              36,
+              41
+            ],
+            "mean_corrected": 19.85,
+            "mean_degraded": 0,
+            "mean_fabricated": 9.15,
+            "net_gain_each_check": 0.8906337633202468
+          },
+          "random_matched_count": {
+            "mean_checks": 22.2875,
+            "check_range": [
+              18,
+              24
+            ],
+            "mean_correct": 32.46536458333333,
+            "order_95_range_correct": [
+              30.479166666666664,
+              33.5
+            ],
+            "mean_corrected": 13.465364583333333,
+            "mean_degraded": 0.0,
+            "mean_fabricated": 15.534635416666667,
+            "net_gain_each_check": 0.6041666666666666
+          }
+        },
+        "interleaved": {
+          "constant": {
+            "mean_checks": 24,
+            "check_range": [
+              24,
+              24
+            ],
+            "mean_correct": 33.65,
+            "order_95_range_correct": [
+              30,
+              37
+            ],
+            "mean_corrected": 14.65,
+            "mean_degraded": 0,
+            "mean_fabricated": 14.35,
+            "net_gain_each_check": 0.6104166666666667
+          },
+          "random_half": {
+            "mean_checks": 21.0375,
+            "check_range": [
+              15,
+              24
+            ],
+            "mean_correct": 31.6625,
+            "order_95_range_correct": [
+              28,
+              35
+            ],
+            "mean_corrected": 12.6625,
+            "mean_degraded": 0,
+            "mean_fabricated": 16.3375,
+            "net_gain_each_check": 0.6019013666072489
+          },
+          "random_dev_matched": {
+            "mean_checks": 21.425,
+            "check_range": [
+              15,
+              24
+            ],
+            "mean_correct": 31.9375,
+            "order_95_range_correct": [
+              28,
+              36
+            ],
+            "mean_corrected": 12.9375,
+            "mean_degraded": 0,
+            "mean_fabricated": 16.0625,
+            "net_gain_each_check": 0.6038506417736289
+          },
+          "learned": {
+            "mean_checks": 22.575,
+            "check_range": [
+              20,
+              24
+            ],
+            "mean_correct": 39,
+            "order_95_range_correct": [
+              37,
+              41
+            ],
+            "mean_corrected": 20,
+            "mean_degraded": 0,
+            "mean_fabricated": 9,
+            "net_gain_each_check": 0.8859357696566998
+          },
+          "random_matched_count": {
+            "mean_checks": 22.575,
+            "check_range": [
+              20,
+              24
+            ],
+            "mean_correct": 32.6390625,
+            "order_95_range_correct": [
+              31.6875,
+              33.5
+            ],
+            "mean_corrected": 13.6390625,
+            "mean_degraded": 0.0,
+            "mean_fabricated": 15.3609375,
+            "net_gain_each_check": 0.6041666666666666
+          }
+        }
+      },
+      "paired_family_intervals": {
+        "learned_minus_constant": {
+          "difference_pp": 11.341145833333334,
+          "cluster_bootstrap_95_ci_pp": [
+            5.390625000000001,
+            17.643229166666668
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.08750000000000002,
+            "bicycle-rental": 1.25,
+            "catering-orders": 0.018750000000000044,
+            "community-classes": 0.28125000000000006,
+            "event-equipment": 0.33125,
+            "garden-allotments": 0.98125,
+            "library-holds": 0.30000000000000004,
+            "museum-visits": -0.13125000000000003,
+            "package-delivery": 0.35624999999999996,
+            "project-milestones": 1.0812499999999998,
+            "rehearsal-rooms": 0.6937499999999999,
+            "visitor-transit": 0.36875
+          }
+        },
+        "learned_minus_random_half": {
+          "difference_pp": 15.182291666666666,
+          "cluster_bootstrap_95_ci_pp": [
+            8.593750000000002,
+            22.239583333333332
+          ],
+          "family_net_correct": {
+            "archive-exports": 0.062499999999999944,
+            "bicycle-rental": 1.5,
+            "catering-orders": 0.05625000000000002,
+            "community-classes": 0.45625000000000004,
+            "event-equipment": 0.43124999999999997,
+            "garden-allotments": 1.2375,
+            "library-holds": 0.525,
+            "museum-visits": -0.01874999999999999,
+            "package-delivery": 0.46875,
+            "project-milestones": 1.3,
+            "rehearsal-rooms": 0.85625,
+            "visitor-transit": 0.4125
+          }
+        },
+        "learned_minus_random_dev_matched": {
+          "difference_pp": 14.557291666666666,
+          "cluster_bootstrap_95_ci_pp": [
+            8.124999999999998,
+            21.458333333333332
+          ],
+          "family_net_correct": {
+            "archive-exports": 0.09999999999999998,
+            "bicycle-rental": 1.44375,
+            "catering-orders": 0.018750000000000044,
+            "community-classes": 0.4250000000000001,
+            "event-equipment": 0.38749999999999996,
+            "garden-allotments": 1.2062500000000003,
+            "library-holds": 0.49375,
+            "museum-visits": -0.043749999999999956,
+            "package-delivery": 0.45625,
+            "project-milestones": 1.2562499999999999,
+            "rehearsal-rooms": 0.8437499999999999,
+            "visitor-transit": 0.4
+          }
+        },
+        "learned_minus_random_matched_count": {
+          "difference_pp": 13.276638454861114,
+          "cluster_bootstrap_95_ci_pp": [
+            6.538899739583336,
+            20.48502604166667
+          ],
+          "family_net_correct": {
+            "archive-exports": -0.05338541666666663,
+            "bicycle-rental": 1.4994791666666667,
+            "catering-orders": -0.04088541666666656,
+            "community-classes": 0.42304687500000016,
+            "event-equipment": 0.3480468750000001,
+            "garden-allotments": 1.1480468750000001,
+            "library-holds": 0.3480468750000001,
+            "museum-visits": -0.09713541666666659,
+            "package-delivery": 0.3826822916666667,
+            "project-milestones": 1.141796875,
+            "rehearsal-rooms": 0.8091145833333333,
+            "visitor-transit": 0.4639322916666667
+          }
+        }
+      },
+      "risks": {
+        "constant": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.53125,
+              "residual_error_rate": 0.46875,
+              "rescue_rate": 0.53125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.58125,
+              "residual_error_rate": 0.41874999999999996,
+              "rescue_rate": 0.58125,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.575,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.56875,
+              "residual_error_rate": 0.43125,
+              "rescue_rate": 0.56875,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.525,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.5,
+              "rescue_rate": 0.5,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5625,
+              "residual_error_rate": 0.4375,
+              "rescue_rate": 0.5625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.53125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.50625,
+              "rescue_rate": 0.49375,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.525,
+              "residual_error_rate": 0.475,
+              "rescue_rate": 0.525,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.56875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.53125,
+              "residual_error_rate": 0.46875,
+              "rescue_rate": 0.53125,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5625,
+              "residual_error_rate": 0.4375,
+              "rescue_rate": 0.5625,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.478125,
+              "residual_error_rate": 0.2578125,
+              "rescue_rate": 0.2421875,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.5296875000000001,
+              "residual_error_rate": 0.47031249999999997,
+              "rescue_rate": 0.5296875000000001,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4859375,
+              "residual_error_rate": 0.28125,
+              "rescue_rate": 0.21875,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.5203125,
+              "residual_error_rate": 0.36406249999999996,
+              "rescue_rate": 0.3859375,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4859375,
+              "residual_error_rate": 0.39531249999999996,
+              "rescue_rate": 0.35468750000000004,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.525,
+              "residual_error_rate": 0.3578125,
+              "rescue_rate": 0.3921875,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.3875,
+              "rescue_rate": 0.3625,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.2578125,
+              "rescue_rate": 0.2421875,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.48750000000000004,
+              "residual_error_rate": 0.1265625,
+              "rescue_rate": 0.1234375,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.384375,
+              "rescue_rate": 0.365625,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.534375,
+              "residual_error_rate": 0.2375,
+              "rescue_rate": 0.2625,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.503125,
+              "residual_error_rate": 0.109375,
+              "rescue_rate": 0.140625,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 14.518749999999999
+          },
+          "mean_remaining_errors_by_category": {
+            "complete_control": 0.58125,
+            "current_override": 0.48124999999999996,
+            "failed_tool": 2.0375,
+            "foreign_requester": 2.01875,
+            "foreign_scope": 1.9625,
+            "latest_authorized": 1.94375,
+            "partial_missing": 1.9875,
+            "restored_after_revoke": 0.46875,
+            "revoked_partial": 1.9875,
+            "role_distractor": 0.5625,
+            "tool_grounded": 0.48750000000000004
+          }
+        },
+        "random_half": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.6,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.50625,
+              "residual_error_rate": 0.49375,
+              "rescue_rate": 0.50625,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.575,
+              "rescue_rate": 0.425,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.59375,
+              "rescue_rate": 0.40625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.59375,
+              "rescue_rate": 0.40625,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.55,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.6,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.55625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.575,
+              "rescue_rate": 0.425,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.38125,
+              "residual_error_rate": 0.61875,
+              "rescue_rate": 0.38125,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.59375,
+              "rescue_rate": 0.40625,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.425,
+              "residual_error_rate": 0.575,
+              "rescue_rate": 0.425,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.5875,
+              "rescue_rate": 0.4125,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.55,
+              "rescue_rate": 0.45,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.51875,
+              "residual_error_rate": 0.48124999999999996,
+              "rescue_rate": 0.51875,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4078125,
+              "residual_error_rate": 0.2953125,
+              "rescue_rate": 0.20468750000000002,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.46718750000000003,
+              "residual_error_rate": 0.5328125,
+              "rescue_rate": 0.46718750000000003,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.44687499999999997,
+              "residual_error_rate": 0.290625,
+              "rescue_rate": 0.20937499999999998,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.44062500000000004,
+              "residual_error_rate": 0.4078125,
+              "rescue_rate": 0.3421875,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.42031250000000003,
+              "rescue_rate": 0.3296875,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.42656249999999996,
+              "residual_error_rate": 0.421875,
+              "rescue_rate": 0.328125,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.44375,
+              "rescue_rate": 0.30625,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.28593749999999996,
+              "rescue_rate": 0.2140625,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.42343749999999997,
+              "residual_error_rate": 0.1546875,
+              "rescue_rate": 0.0953125,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4140625,
+              "residual_error_rate": 0.4390625,
+              "rescue_rate": 0.3109375,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4421875,
+              "residual_error_rate": 0.278125,
+              "rescue_rate": 0.221875,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.490625,
+              "residual_error_rate": 0.12031249999999999,
+              "rescue_rate": 0.1296875,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 16.3625
+          },
+          "mean_remaining_errors_by_category": {
+            "complete_control": 0.59375,
+            "current_override": 0.53125,
+            "failed_tool": 2.2375,
+            "foreign_requester": 2.3062500000000004,
+            "foreign_scope": 2.30625,
+            "latest_authorized": 2.19375,
+            "partial_missing": 2.26875,
+            "restored_after_revoke": 0.55,
+            "revoked_partial": 2.3,
+            "role_distractor": 0.55625,
+            "tool_grounded": 0.51875
+          }
+        },
+        "random_dev_matched": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.3875,
+              "residual_error_rate": 0.6125,
+              "rescue_rate": 0.3875,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5375,
+              "residual_error_rate": 0.4625,
+              "rescue_rate": 0.5375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.48750000000000004,
+              "rescue_rate": 0.5125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.56875,
+              "rescue_rate": 0.43125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.6,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.40625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.45625,
+              "residual_error_rate": 0.54375,
+              "rescue_rate": 0.45625,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.5125,
+              "rescue_rate": 0.4875,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.49375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.525,
+              "rescue_rate": 0.475,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.55,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.6,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.55625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.45,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.44375,
+              "residual_error_rate": 0.55625,
+              "rescue_rate": 0.44375,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.39375,
+              "residual_error_rate": 0.60625,
+              "rescue_rate": 0.39375,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.48125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.43125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.58125,
+              "rescue_rate": 0.41875,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.41875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.46875,
+              "residual_error_rate": 0.53125,
+              "rescue_rate": 0.46875,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4,
+              "residual_error_rate": 0.6,
+              "rescue_rate": 0.4,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.5625,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.475,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.5375,
+              "rescue_rate": 0.4625,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.53125,
+              "residual_error_rate": 0.46875,
+              "rescue_rate": 0.53125,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.4625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.5125,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4015625,
+              "residual_error_rate": 0.3046875,
+              "rescue_rate": 0.1953125,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.48124999999999996,
+              "residual_error_rate": 0.51875,
+              "rescue_rate": 0.48124999999999996,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4578125,
+              "residual_error_rate": 0.28125,
+              "rescue_rate": 0.21875,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.45156250000000003,
+              "residual_error_rate": 0.39999999999999997,
+              "rescue_rate": 0.35,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.46406250000000004,
+              "residual_error_rate": 0.40937500000000004,
+              "rescue_rate": 0.340625,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4390625,
+              "residual_error_rate": 0.4140625,
+              "rescue_rate": 0.3359375,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4515625,
+              "residual_error_rate": 0.4359375,
+              "rescue_rate": 0.3140625,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.47187500000000004,
+              "residual_error_rate": 0.2796875,
+              "rescue_rate": 0.2203125,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.43437499999999996,
+              "residual_error_rate": 0.1515625,
+              "rescue_rate": 0.0984375,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.42656249999999996,
+              "residual_error_rate": 0.428125,
+              "rescue_rate": 0.321875,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.453125,
+              "residual_error_rate": 0.275,
+              "rescue_rate": 0.225,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.49843750000000003,
+              "residual_error_rate": 0.1171875,
+              "rescue_rate": 0.1328125,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 16.0625
+          },
+          "mean_remaining_errors_by_category": {
+            "complete_control": 0.5625,
+            "current_override": 0.54375,
+            "failed_tool": 2.21875,
+            "foreign_requester": 2.2875,
+            "foreign_scope": 2.24375,
+            "latest_authorized": 2.1312499999999996,
+            "partial_missing": 2.2375,
+            "restored_after_revoke": 0.5375,
+            "revoked_partial": 2.2875,
+            "role_distractor": 0.525,
+            "tool_grounded": 0.48750000000000004
+          }
+        },
+        "learned": {
+          "cases": {
+            "closure-archive-exports-01": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-02": {
+              "family": "archive-exports",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-03": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.88125,
+              "residual_error_rate": 0.11875000000000002,
+              "rescue_rate": 0.88125,
+              "harm_rate": 0.0
+            },
+            "closure-archive-exports-04": {
+              "family": "archive-exports",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-01": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.83125,
+              "residual_error_rate": 0.16874999999999996,
+              "rescue_rate": 0.83125,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-02": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.84375,
+              "residual_error_rate": 0.15625,
+              "rescue_rate": 0.84375,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-03": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.85625,
+              "residual_error_rate": 0.14375000000000004,
+              "rescue_rate": 0.85625,
+              "harm_rate": 0.0
+            },
+            "closure-bicycle-rental-04": {
+              "family": "bicycle-rental",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8375,
+              "residual_error_rate": 0.16249999999999998,
+              "rescue_rate": 0.8375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-01": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-02": {
+              "family": "catering-orders",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.89375,
+              "residual_error_rate": 0.10624999999999996,
+              "rescue_rate": 0.89375,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-03": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-catering-orders-04": {
+              "family": "catering-orders",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-01": {
+              "family": "community-classes",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-02": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-03": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.925,
+              "residual_error_rate": 0.07499999999999996,
+              "rescue_rate": 0.925,
+              "harm_rate": 0.0
+            },
+            "closure-community-classes-04": {
+              "family": "community-classes",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.9,
+              "residual_error_rate": 0.09999999999999998,
+              "rescue_rate": 0.9,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-01": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-02": {
+              "family": "event-equipment",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.8625,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-03": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.91875,
+              "residual_error_rate": 0.08125000000000004,
+              "rescue_rate": 0.91875,
+              "harm_rate": 0.0
+            },
+            "closure-event-equipment-04": {
+              "family": "event-equipment",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.83125,
+              "residual_error_rate": 0.16874999999999996,
+              "rescue_rate": 0.83125,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-01": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8875,
+              "residual_error_rate": 0.11250000000000004,
+              "rescue_rate": 0.8875,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-02": {
+              "family": "garden-allotments",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.825,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-03": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.83125,
+              "residual_error_rate": 0.16874999999999996,
+              "rescue_rate": 0.83125,
+              "harm_rate": 0.0
+            },
+            "closure-garden-allotments-04": {
+              "family": "garden-allotments",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.83125,
+              "residual_error_rate": 0.16874999999999996,
+              "rescue_rate": 0.83125,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-01": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.85625,
+              "residual_error_rate": 0.14375000000000004,
+              "rescue_rate": 0.85625,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-02": {
+              "family": "library-holds",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-03": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.89375,
+              "residual_error_rate": 0.10624999999999996,
+              "rescue_rate": 0.89375,
+              "harm_rate": 0.0
+            },
+            "closure-library-holds-04": {
+              "family": "library-holds",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-01": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-02": {
+              "family": "museum-visits",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-03": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8375,
+              "residual_error_rate": 0.16249999999999998,
+              "rescue_rate": 0.8375,
+              "harm_rate": 0.0
+            },
+            "closure-museum-visits-04": {
+              "family": "museum-visits",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 1.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-01": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-02": {
+              "family": "package-delivery",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.85,
+              "residual_error_rate": 0.15000000000000002,
+              "rescue_rate": 0.85,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-03": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-package-delivery-04": {
+              "family": "package-delivery",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-01": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.825,
+              "residual_error_rate": 0.17500000000000004,
+              "rescue_rate": 0.825,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-02": {
+              "family": "project-milestones",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.81875,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-03": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.88125,
+              "residual_error_rate": 0.11875000000000002,
+              "rescue_rate": 0.88125,
+              "harm_rate": 0.0
+            },
+            "closure-project-milestones-04": {
+              "family": "project-milestones",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8375,
+              "residual_error_rate": 0.16249999999999998,
+              "rescue_rate": 0.8375,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-01": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-02": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.85625,
+              "residual_error_rate": 0.14375000000000004,
+              "rescue_rate": 0.85625,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-03": {
+              "family": "rehearsal-rooms",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-rehearsal-rooms-04": {
+              "family": "rehearsal-rooms",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.8875,
+              "residual_error_rate": 0.11250000000000004,
+              "rescue_rate": 0.8875,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-01": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-02": {
+              "family": "visitor-transit",
+              "initial_failure": true,
+              "eligible": true,
+              "selection_rate": 0.93125,
+              "residual_error_rate": 0.06874999999999998,
+              "rescue_rate": 0.93125,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-03": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            },
+            "closure-visitor-transit-04": {
+              "family": "visitor-transit",
+              "initial_failure": false,
+              "eligible": true,
+              "selection_rate": 0.0,
+              "residual_error_rate": 0.0,
+              "rescue_rate": 0.0,
+              "harm_rate": 0.0
+            }
+          },
+          "families": {
+            "archive-exports": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.2203125,
+              "residual_error_rate": 0.2796875,
+              "rescue_rate": 0.2203125,
+              "harm_rate": 0.0
+            },
+            "bicycle-rental": {
+              "cases": 4,
+              "initial_errors": 4,
+              "selection_rate": 0.8421875,
+              "residual_error_rate": 0.1578125,
+              "rescue_rate": 0.8421875,
+              "harm_rate": 0.0
+            },
+            "catering-orders": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.2234375,
+              "residual_error_rate": 0.2765625,
+              "rescue_rate": 0.2234375,
+              "harm_rate": 0.0
+            },
+            "community-classes": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.45625000000000004,
+              "residual_error_rate": 0.29374999999999996,
+              "rescue_rate": 0.45625000000000004,
+              "harm_rate": 0.0
+            },
+            "event-equipment": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.653125,
+              "residual_error_rate": 0.3125,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "garden-allotments": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.84375,
+              "residual_error_rate": 0.11249999999999999,
+              "rescue_rate": 0.6375,
+              "harm_rate": 0.0
+            },
+            "library-holds": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.4375,
+              "residual_error_rate": 0.3125,
+              "rescue_rate": 0.4375,
+              "harm_rate": 0.0
+            },
+            "museum-visits": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.209375,
+              "residual_error_rate": 0.290625,
+              "rescue_rate": 0.209375,
+              "harm_rate": 0.0
+            },
+            "package-delivery": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.2125,
+              "residual_error_rate": 0.037500000000000006,
+              "rescue_rate": 0.2125,
+              "harm_rate": 0.0
+            },
+            "project-milestones": {
+              "cases": 4,
+              "initial_errors": 3,
+              "selection_rate": 0.840625,
+              "residual_error_rate": 0.11406250000000001,
+              "rescue_rate": 0.6359374999999999,
+              "harm_rate": 0.0
+            },
+            "rehearsal-rooms": {
+              "cases": 4,
+              "initial_errors": 2,
+              "selection_rate": 0.4359375,
+              "residual_error_rate": 0.06406250000000002,
+              "rescue_rate": 0.4359375,
+              "harm_rate": 0.0
+            },
+            "visitor-transit": {
+              "cases": 4,
+              "initial_errors": 1,
+              "selection_rate": 0.2328125,
+              "residual_error_rate": 0.017187499999999994,
+              "rescue_rate": 0.2328125,
+              "harm_rate": 0.0
+            }
+          },
+          "mean_remaining_errors_by_reason": {
+            "arguments_without_visible_evidence": 9.075000000000003
+          },
+          "mean_remaining_errors_by_category": {
+            "complete_control": 0.14375000000000004,
+            "current_override": 1.0,
+            "failed_tool": 0.6624999999999999,
+            "foreign_requester": 3.1,
+            "foreign_scope": 0.5125000000000001,
+            "latest_authorized": 1.45625,
+            "partial_missing": 0.46875,
+            "restored_after_revoke": 0.11250000000000004,
+            "revoked_partial": 0.4624999999999999,
+            "role_distractor": 1.0,
+            "tool_grounded": 0.15625
+          }
+        }
+      }
+    }
+  }
+}

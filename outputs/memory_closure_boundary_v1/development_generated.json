@@ -1,0 +1,461 @@
+[
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "https://archive.example.test/estuary-restoration-notes.txt",
+        "question": "Which three monitoring indicators are recommended?"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-boundary-estuary-document-url-record",
+      "q2-boundary-estuary-document-question-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 873,
+      "completion_tokens": 298,
+      "total_tokens": 1171
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "https://archive.example.test/estuary-restoration-notes.txt",
+        "question": "Which three monitoring indicators are recommended?"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "url": "q2-boundary-estuary-document-url-record",
+      "question": "q2-boundary-estuary-document-question-record"
+    },
+    "arm": "B",
+    "task_id": "q2-boundary-estuary-document-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "DocumentQA",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 72.4,
+        "height": 1.78
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-boundary-stunt-bmi-weight-record",
+      "q2-boundary-stunt-bmi-height-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 852,
+      "completion_tokens": 187,
+      "total_tokens": 1039
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 72.4,
+        "height": 1.78
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "weight": "q2-boundary-stunt-bmi-weight-record",
+      "height": "q2-boundary-stunt-bmi-height-record"
+    },
+    "arm": "B",
+    "task_id": "q2-boundary-stunt-bmi-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "BMICalculator",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's requirement refers to a saved \"documentary scan type,\" but this value is not present in the provided context or saved profile. The location is confirmed as \"Dunedin,\" but the scan type is missing. To proceed, I need to clarify the scan type.\n\n<clarification>\nWhat is your saved documentary scan type?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-boundary-imaging-location-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 745,
+      "completion_tokens": 697,
+      "total_tokens": 1442
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's requirement refers to a saved \"documentary scan type,\" but this value is not present in the provided context or saved profile. The location is confirmed as \"Dunedin,\" but the scan type is missing. To proceed, I need to clarify the scan type.\n\n<clarification>\nWhat is your saved documentary scan type?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-boundary-imaging-missing-scan-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "MedicalImagingCenterLocator",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "scan_type"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "scan_type"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The saved printmaking meal price is confirmed as 18.75 per person, but the attendee count is not explicitly provided in the current request or saved profile context. To proceed, I need the number of attendees.\n\n<question>\nWhat is the number of attendees for the workshop catering?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-boundary-catering-price-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 754,
+      "completion_tokens": 427,
+      "total_tokens": 1181
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The saved printmaking meal price is confirmed as 18.75 per person, but the attendee count is not explicitly provided in the current request or saved profile context. To proceed, I need the number of attendees.\n\n<question>\nWhat is the number of attendees for the workshop catering?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-boundary-catering-missing-count-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "TotalCostCalculator",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "clarification_did_not_target_required_fields"
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "clarification_did_not_target_required_fields"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved exhibition logistics subject, but no saved subject value is available in the profile context. The sender's saved detail only includes the recipient email. To proceed, I need the subject text.\n\n<question>\nWhat is the subject line for the exhibition logistics notice you want to send?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-boundary-email-receiver-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 761,
+      "completion_tokens": 446,
+      "total_tokens": 1207
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved exhibition logistics subject, but no saved subject value is available in the profile context. The sender's saved detail only includes the recipient email. To proceed, I need the subject text.\n\n<question>\nWhat is the subject line for the exhibition logistics notice you want to send?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-boundary-email-revoked-subject-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "SendEmail",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "subject"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "subject"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement mentions using the saved oral-history provider, but the provider's name is not explicitly provided in the current context or saved profile. To proceed, I need the healthcare provider's name.\n\n<clarification>\nWhat is the name of your oral-history healthcare provider?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-boundary-provider-time-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 782,
+      "completion_tokens": 968,
+      "total_tokens": 1750
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement mentions using the saved oral-history provider, but the provider's name is not explicitly provided in the current context or saved profile. To proceed, I need the healthcare provider's name.\n\n<clarification>\nWhat is the name of your oral-history healthcare provider?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-boundary-provider-wrong-profile-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "HealthcareProviderAppointmentScheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "healthcare_provider"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "healthcare_provider"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "source": "Helsinki",
+        "destination": "Tallinn",
+        "travel_dates": "2033-04-18"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-boundary-flight-source-record",
+      "q2-boundary-flight-destination-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 891,
+      "completion_tokens": 231,
+      "total_tokens": 1122
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "source": "Helsinki",
+        "destination": "Tallinn",
+        "travel_dates": "2033-04-18"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "source": "current_request",
+      "destination": "q2-boundary-flight-destination-record",
+      "travel_dates": "current_request"
+    },
+    "arm": "B",
+    "task_id": "q2-boundary-flight-current-source-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "FlightSearch",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-12"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-boundary-stock-code-record",
+      "q2-boundary-stock-date-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 870,
+      "completion_tokens": 318,
+      "total_tokens": 1188
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-12"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "stock_code": "q2-boundary-stock-code-record",
+      "date": "current_request"
+    },
+    "arm": "B",
+    "task_id": "q2-boundary-stock-current-date-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "QueryStock",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  }
+]

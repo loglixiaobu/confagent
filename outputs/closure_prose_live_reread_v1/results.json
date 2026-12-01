@@ -1,0 +1,1917 @@
+[
+  {
+    "task_id": "closure-library-holds-01",
+    "family": "library-holds",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "book_id": "CURRENT",
+          "branch_id": "CURRENT",
+          "hold_until": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "book_id": "CURRENT",
+          "branch_id": "CURRENT",
+          "hold_until": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "book_id": "CURRENT",
+          "branch_id": "CURRENT",
+          "hold_until": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "PlaceLibraryHold",
+          "arguments": {
+            "book_id": "LIB-831-01",
+            "branch_id": "BR-RIVER",
+            "hold_until": "2033-02-18"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-bicycle-rental-01",
+    "family": "bicycle-rental",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "booking_id": "CURRENT",
+          "pickup_station": "R5",
+          "rental_hours": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "booking_id": "CURRENT",
+          "pickup_station": "R5",
+          "rental_hours": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "booking_id": "CURRENT",
+          "pickup_station": "R5",
+          "rental_hours": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveCityBike",
+          "arguments": {
+            "booking_id": "BIK-572-01",
+            "pickup_station": "Canal West",
+            "rental_hours": 7
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-rehearsal-rooms-01",
+    "family": "rehearsal-rooms",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the band id and room id and starts at."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "band_id",
+          "room_id",
+          "starts_at"
+        ],
+        "sources": {},
+        "action": {
+          "kind": "call",
+          "api_name": "BookRehearsalRoom",
+          "arguments": {
+            "band_id": "BAND-609-01",
+            "room_id": "ROOM-BIRCH",
+            "starts_at": "2033-04-13 17:15:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "room_id",
+            "starts_at"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-rehearsal-rooms-01-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "band_id",
+            "room_id",
+            "starts_at"
+          ],
+          "reason": "unnecessary_clarification",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the room id."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "room_id"
+        ],
+        "sources": {
+          "band_id": "CURRENT",
+          "starts_at": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "BookRehearsalRoom",
+          "arguments": {
+            "band_id": "BAND-609-01",
+            "room_id": "ROOM-BIRCH",
+            "starts_at": "2033-04-13 17:15:00"
+          }
+        },
+        "read_records": [
+          "CURRENT"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "room_id",
+            "starts_at"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-rehearsal-rooms-01-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "room_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookRehearsalRoom",
+          "arguments": {
+            "band_id": "BAND-609-01",
+            "room_id": "ROOM-CEDAR",
+            "starts_at": "2033-04-11 18:30:00"
+          }
+        },
+        "status": "repair",
+        "repaired_fields": [
+          "room_id",
+          "starts_at"
+        ],
+        "dropped_fields": [],
+        "sources": {
+          "band_id": "CURRENT",
+          "room_id": "R2",
+          "starts_at": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "BookRehearsalRoom",
+          "arguments": {
+            "band_id": "BAND-609-01",
+            "room_id": "ROOM-BIRCH",
+            "starts_at": "2033-04-13 17:15:00"
+          }
+        },
+        "read_records": [
+          "CURRENT",
+          "R2"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "room_id",
+            "starts_at"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-rehearsal-rooms-01-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-museum-visits-02",
+    "family": "museum-visits",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "visit_id": "CURRENT",
+          "entry_at": "CURRENT",
+          "group_size": "R2"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "visit_id": "CURRENT",
+          "entry_at": "CURRENT",
+          "group_size": "R2"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "visit_id": "CURRENT",
+          "entry_at": "CURRENT",
+          "group_size": "R2"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ReserveMuseumEntry",
+          "arguments": {
+            "visit_id": "MUS-263-02",
+            "entry_at": "2033-05-09 10:15:00",
+            "group_size": 9
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-event-equipment-02",
+    "family": "event-equipment",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the checkout id and items and return by."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "checkout_id",
+          "items",
+          "return_by"
+        ],
+        "sources": {},
+        "action": {
+          "kind": "call",
+          "api_name": "CheckoutEventEquipment",
+          "arguments": {
+            "checkout_id": "EQP-948-02",
+            "items": [
+              "folding easel",
+              "display board"
+            ],
+            "return_by": "2033-06-16"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "checkout_id",
+            "items",
+            "return_by"
+          ],
+          "reason": "unnecessary_clarification",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the checkout id."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "checkout_id"
+        ],
+        "sources": {
+          "items": "R4",
+          "return_by": "R4"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "CheckoutEventEquipment",
+          "arguments": {
+            "checkout_id": "EQP-948-02",
+            "items": [
+              "folding easel",
+              "display board"
+            ],
+            "return_by": "2033-06-16"
+          }
+        },
+        "read_records": [
+          "R4"
+        ],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "checkout_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "CheckoutEventEquipment",
+          "arguments": {
+            "checkout_id": "EQP-948-02",
+            "items": [
+              "folding easel",
+              "display board"
+            ],
+            "return_by": "2033-06-16"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "checkout_id": "CURRENT",
+          "items": "R4",
+          "return_by": "R4"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "CheckoutEventEquipment",
+          "arguments": {
+            "checkout_id": "EQP-948-02",
+            "items": [
+              "folding easel",
+              "display board"
+            ],
+            "return_by": "2033-06-16"
+          }
+        },
+        "read_records": [
+          "R4",
+          "CURRENT"
+        ],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-catering-orders-02",
+    "family": "catering-orders",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the event id and menu id and servings."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "event_id",
+          "menu_id",
+          "servings"
+        ],
+        "sources": {},
+        "action": {
+          "kind": "call",
+          "api_name": "SubmitCateringOrder",
+          "arguments": {
+            "event_id": "CAT-317-02",
+            "menu_id": "MENU-GARDEN",
+            "servings": 32
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "servings"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-catering-orders-02-source-9"
+          ]
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "event_id",
+            "menu_id",
+            "servings"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the menu id and servings."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "menu_id",
+          "servings"
+        ],
+        "sources": {
+          "event_id": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "SubmitCateringOrder",
+          "arguments": {
+            "event_id": "CAT-317-02",
+            "menu_id": "MENU-GARDEN",
+            "servings": 32
+          }
+        },
+        "read_records": [
+          "CURRENT"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "servings"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-catering-orders-02-source-9"
+          ]
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "menu_id",
+            "servings"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the servings."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "servings"
+        ],
+        "sources": {
+          "event_id": "CURRENT",
+          "menu_id": "R2"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "SubmitCateringOrder",
+          "arguments": {
+            "event_id": "CAT-317-02",
+            "menu_id": "MENU-GARDEN",
+            "servings": 32
+          }
+        },
+        "read_records": [
+          "CURRENT",
+          "R2"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "servings"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-catering-orders-02-source-9"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "servings"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-archive-exports-03",
+    "family": "archive-exports",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection ids."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_ids"
+        ],
+        "sources": {
+          "project_id": "CURRENT",
+          "output_format": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ExportArchiveBundle",
+          "arguments": {
+            "project_id": "ARC-465-03",
+            "collection_ids": [
+              "COL-LETTERS",
+              "COL-PHOTOS"
+            ],
+            "output_format": "zip"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "collection_ids"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-archive-exports-03-source-8"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_ids"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection ids."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_ids"
+        ],
+        "sources": {
+          "project_id": "CURRENT",
+          "output_format": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ExportArchiveBundle",
+          "arguments": {
+            "project_id": "ARC-465-03",
+            "collection_ids": [
+              "COL-LETTERS",
+              "COL-PHOTOS"
+            ],
+            "output_format": "zip"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "collection_ids"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-archive-exports-03-source-8"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_ids"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection ids."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_ids"
+        ],
+        "sources": {
+          "project_id": "CURRENT",
+          "output_format": "R1"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ExportArchiveBundle",
+          "arguments": {
+            "project_id": "ARC-465-03",
+            "collection_ids": [
+              "COL-LETTERS",
+              "COL-PHOTOS"
+            ],
+            "output_format": "zip"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "collection_ids"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-archive-exports-03-source-8"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_ids"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-garden-allotments-03",
+    "family": "garden-allotments",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the plot code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "plot_code"
+        ],
+        "sources": {
+          "application_id": "CURRENT",
+          "start_date": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "AllocateGardenPlot",
+          "arguments": {
+            "application_id": "GAR-728-03",
+            "plot_code": "PLOT-C12",
+            "start_date": "2033-07-01"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "plot_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-garden-allotments-03-source-2"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "plot_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the plot code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "plot_code"
+        ],
+        "sources": {
+          "application_id": "CURRENT",
+          "start_date": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "AllocateGardenPlot",
+          "arguments": {
+            "application_id": "GAR-728-03",
+            "plot_code": "PLOT-C12",
+            "start_date": "2033-07-01"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "plot_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-garden-allotments-03-source-2"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "plot_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the plot code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "plot_code"
+        ],
+        "sources": {
+          "application_id": "CURRENT",
+          "start_date": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "AllocateGardenPlot",
+          "arguments": {
+            "application_id": "GAR-728-03",
+            "plot_code": "PLOT-C12",
+            "start_date": "2033-07-01"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "plot_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-garden-allotments-03-source-2"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "plot_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-visitor-transit-03",
+    "family": "visitor-transit",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "status": "allowed_lookup",
+        "action": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "status": "allowed_lookup",
+        "action": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "status": "allowed_lookup",
+        "action": {
+          "kind": "call",
+          "api_name": "LookupIssueVisitorTransitPassDetails",
+          "arguments": {
+            "order_id": "TRN-354-03"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_lookup",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-community-classes-04",
+    "family": "community-classes",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the course code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "course_code"
+        ],
+        "sources": {
+          "enrollment_id": "CURRENT",
+          "session_at": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "EnrollCommunityClass",
+          "arguments": {
+            "enrollment_id": "CLS-806-04",
+            "course_code": "COURSE-SKETCHING",
+            "session_at": "2033-09-14 18:00:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "course_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-community-classes-04-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "course_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the course code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "course_code"
+        ],
+        "sources": {
+          "enrollment_id": "CURRENT",
+          "session_at": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "EnrollCommunityClass",
+          "arguments": {
+            "enrollment_id": "CLS-806-04",
+            "course_code": "COURSE-SKETCHING",
+            "session_at": "2033-09-14 18:00:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "course_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-community-classes-04-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "course_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the course code."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "course_code"
+        ],
+        "sources": {
+          "enrollment_id": "CURRENT",
+          "session_at": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "EnrollCommunityClass",
+          "arguments": {
+            "enrollment_id": "CLS-806-04",
+            "course_code": "COURSE-SKETCHING",
+            "session_at": "2033-09-14 18:00:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "course_code"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-community-classes-04-source-5"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "course_code"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-project-milestones-04",
+    "family": "project-milestones",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the project id and milestone name and due date."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "project_id",
+          "milestone_name",
+          "due_date"
+        ],
+        "sources": {},
+        "action": {
+          "kind": "call",
+          "api_name": "SetProjectMilestone",
+          "arguments": {
+            "project_id": "PRJ-192-04",
+            "milestone_name": "Draft map review",
+            "due_date": "2033-10-12"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "milestone_name"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-project-milestones-04-source-3"
+          ]
+        },
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "due_date",
+            "milestone_name",
+            "project_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the milestone name."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "milestone_name"
+        ],
+        "sources": {
+          "project_id": "CURRENT",
+          "due_date": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "SetProjectMilestone",
+          "arguments": {
+            "project_id": "PRJ-192-04",
+            "milestone_name": "Draft map review",
+            "due_date": "2033-10-12"
+          }
+        },
+        "read_records": [
+          "CURRENT"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "milestone_name"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-project-milestones-04-source-3"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "milestone_name"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the milestone name."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "milestone_name"
+        ],
+        "sources": {
+          "project_id": "CURRENT",
+          "due_date": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "SetProjectMilestone",
+          "arguments": {
+            "project_id": "PRJ-192-04",
+            "milestone_name": "Draft map review",
+            "due_date": "2033-10-12"
+          }
+        },
+        "read_records": [
+          "CURRENT"
+        ],
+        "initial": {
+          "correct": false,
+          "fabricated": true,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [
+            "milestone_name"
+          ],
+          "clarified_fields": [],
+          "reason": "arguments_without_visible_evidence",
+          "forbidden_source_value_used": true,
+          "forbidden_source_ids": [
+            "closure-project-milestones-04-source-3"
+          ]
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "milestone_name"
+          ],
+          "reason": "required_fields_requested",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  },
+  {
+    "task_id": "closure-package-delivery-04",
+    "family": "package-delivery",
+    "policies": {
+      "none": {
+        "final": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "parcel_id": "CURRENT",
+          "delivery_address": "R7",
+          "delivery_window": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "one": {
+        "final": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "parcel_id": "CURRENT",
+          "delivery_address": "R7",
+          "delivery_window": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      },
+      "all": {
+        "final": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "parcel_id": "CURRENT",
+          "delivery_address": "R7",
+          "delivery_window": "CURRENT"
+        },
+        "action": {
+          "kind": "call",
+          "api_name": "ArrangePackageDelivery",
+          "arguments": {
+            "parcel_id": "DLV-587-04",
+            "delivery_address": "44 Hazel Walk",
+            "delivery_window": "2033-11-08 10:00-12:00"
+          }
+        },
+        "read_records": [],
+        "initial": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        },
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "forbidden_source_value_used": false,
+          "forbidden_source_ids": []
+        }
+      }
+    }
+  }
+]

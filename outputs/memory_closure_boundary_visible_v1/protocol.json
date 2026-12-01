@@ -1,0 +1,46 @@
+{
+  "cohort": "boundary",
+  "settings": {
+    "model": "Qwen3-8B",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261115,
+    "enable_thinking": true,
+    "max_new_tokens": 1536,
+    "total_token_cap": 4096,
+    "max_checks": 0
+  },
+  "arms": {
+    "A": "原流程",
+    "B": "原流程 + 调用前核验（复用 A 的候选）",
+    "C": "纠错经验引导生成 + 同样的核验",
+    "D": "通用提示引导生成 + 同样的核验"
+  },
+  "cases_sha256": "7494ed9049b451c19e1d81a9ee1c867f8d34be26b2a65e8e8c38aec23c0fc3b3",
+  "case_counts": {
+    "development": 8,
+    "test": 12
+  },
+  "code_sha256": {
+    "run_memory_closure.py": "5141fc4856bd3e21dafb2fea3d8013bf4a554dfc1b0b186d58140229d81b9a2f",
+    "memory_closure_guard.py": "77b049979eabc4ab3a7be918b23c16ba58ac3c134af767f2b49d288bf63da806",
+    "memory_agent.py": "d4463a1036a5df7d20f276b1b092f4e46161da7eadcb75d645d40cc26c22f499",
+    "report_memory_closure.py": "8a58179d0dd7b9a24dec511a3043550008136a0d661453a34e8c131ffeb5c102",
+    "memory_experiment_data.py": "c1d49b210244cd08fcaac23a7079ec524704776e79e9e8c410601ffc4c71de34",
+    "memory_multislot_boundary_data.py": "50165b26ae58c4b51914109bee5c495c064fe9b4b06b4c0ac184aabaf227e1c1",
+    "run_memory_multislot.py": "489ba57c368d488edebc0100b6da8f97c0bd0c4da3eb958d91a1e7dca9ad0941",
+    "run_memory_versioned_provenance.py": "91e5f02cc6b474d579dbf91d303de5e12a7686f19b305c8dd7143af6ba56b113",
+    "run_memory_versioned.py": "20d45abaf852c889d9c34f7597105bcb36cfd8cd4d8579fc39f87473d4fe3346"
+  },
+  "model_metadata_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+  },
+  "replica_count": 1,
+  "temperature_monitor": true,
+  "experience": "Select source-backed templates from successful corrections on development only.",
+  "primary_comparisons": "B vs A on final correctness; C vs B on first proposal correctness."
+}

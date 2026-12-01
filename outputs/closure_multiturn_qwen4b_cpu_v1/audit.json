@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "tasks": 12,
+  "episodes": 24,
+  "steps": 82,
+  "successful_requests": 70,
+  "failed_attempts": 0,
+  "shared_initial_responses": 12,
+  "checks": [
+    "frozen data and source hashes",
+    "predeclared task/arm coverage",
+    "raw response to proposal",
+    "actual dispatched action in next prompt",
+    "no future observations",
+    "finite simulator replay",
+    "accepted write completion",
+    "retained unsupported attempts",
+    "per-episode budgets",
+    "deduplicated actual and logical deployment costs"
+  ],
+  "errors": [],
+  "summary_sha256": "40b46cf5f7a220fdd3f723e2ad74c19e9344b7029eb9b8c9c7851eee7d251a98"
+}

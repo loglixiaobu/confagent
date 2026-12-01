@@ -1,0 +1,237 @@
+[
+  {
+    "source_unit": "KiB",
+    "target_unit": "KiB",
+    "multiplier": 1.0,
+    "instruction": "When the current visible source unit is KiB and the required target unit is KiB, multiply the CURRENT visible source value by 1. Return that computed value in KiB. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-allocation-01",
+      "three-construction-allocation-03",
+      "three-construction-allocation-05"
+    ],
+    "entities": [
+      "Birch allocation",
+      "Dogwood allocation",
+      "Fir allocation"
+    ],
+    "origins": [
+      "model_first_pass_success"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-allocation-01",
+        "entity": "Birch allocation",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-allocation-03",
+        "entity": "Dogwood allocation",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-allocation-05",
+        "entity": "Fir allocation",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  },
+  {
+    "source_unit": "MiB",
+    "target_unit": "KiB",
+    "multiplier": 1024.0,
+    "instruction": "When the current visible source unit is MiB and the required target unit is KiB, multiply the CURRENT visible source value by 1024. Return that computed value in KiB. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-allocation-00",
+      "three-construction-allocation-02",
+      "three-construction-allocation-04"
+    ],
+    "entities": [
+      "Alder allocation",
+      "Cedar allocation",
+      "Elm allocation"
+    ],
+    "origins": [
+      "model_first_pass_success",
+      "tool_assisted_repair"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-allocation-00",
+        "entity": "Alder allocation",
+        "origin": "tool_assisted_repair",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-allocation-02",
+        "entity": "Cedar allocation",
+        "origin": "tool_assisted_repair",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-allocation-04",
+        "entity": "Elm allocation",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  },
+  {
+    "source_unit": "fraction",
+    "target_unit": "percent",
+    "multiplier": 100.0,
+    "instruction": "When the current visible source unit is fraction and the required target unit is percent, multiply the CURRENT visible source value by 100. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-humidity-00",
+      "three-construction-humidity-02",
+      "three-construction-humidity-04"
+    ],
+    "entities": [
+      "Alder humidity",
+      "Cedar humidity",
+      "Elm humidity"
+    ],
+    "origins": [
+      "model_first_pass_success"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-humidity-00",
+        "entity": "Alder humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-humidity-02",
+        "entity": "Cedar humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-humidity-04",
+        "entity": "Elm humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  },
+  {
+    "source_unit": "km",
+    "target_unit": "m",
+    "multiplier": 1000.0,
+    "instruction": "When the current visible source unit is km and the required target unit is m, multiply the CURRENT visible source value by 1000. Return that computed value in m. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-radius-00",
+      "three-construction-radius-02",
+      "three-construction-radius-04"
+    ],
+    "entities": [
+      "Alder radius",
+      "Cedar radius",
+      "Elm radius"
+    ],
+    "origins": [
+      "model_first_pass_success"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-radius-00",
+        "entity": "Alder radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-radius-02",
+        "entity": "Cedar radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-radius-04",
+        "entity": "Elm radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  },
+  {
+    "source_unit": "m",
+    "target_unit": "m",
+    "multiplier": 1.0,
+    "instruction": "When the current visible source unit is m and the required target unit is m, multiply the CURRENT visible source value by 1. Return that computed value in m. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-radius-01",
+      "three-construction-radius-03",
+      "three-construction-radius-05"
+    ],
+    "entities": [
+      "Birch radius",
+      "Dogwood radius",
+      "Fir radius"
+    ],
+    "origins": [
+      "model_first_pass_success"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-radius-01",
+        "entity": "Birch radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-radius-03",
+        "entity": "Dogwood radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-radius-05",
+        "entity": "Fir radius",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  },
+  {
+    "source_unit": "percent",
+    "target_unit": "percent",
+    "multiplier": 1.0,
+    "instruction": "When the current visible source unit is percent and the required target unit is percent, multiply the CURRENT visible source value by 1. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+    "evidence_ids": [
+      "three-construction-humidity-01",
+      "three-construction-humidity-03",
+      "three-construction-humidity-05"
+    ],
+    "entities": [
+      "Birch humidity",
+      "Dogwood humidity",
+      "Fir humidity"
+    ],
+    "origins": [
+      "model_first_pass_success"
+    ],
+    "evidence": [
+      {
+        "task_id": "three-construction-humidity-01",
+        "entity": "Birch humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-humidity-03",
+        "entity": "Dogwood humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      },
+      {
+        "task_id": "three-construction-humidity-05",
+        "entity": "Fir humidity",
+        "origin": "model_first_pass_success",
+        "tool": "ConvertUnits"
+      }
+    ]
+  }
+]

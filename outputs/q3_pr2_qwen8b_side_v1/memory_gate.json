@@ -1,0 +1,1556 @@
+{
+  "actor": "base",
+  "bundles": {
+    "m": {
+      "F": 0,
+      "H": 0,
+      "n": 4,
+      "known_pairs": 4,
+      "unknown_pairs": 0,
+      "required_pairs": 4,
+      "pass": false,
+      "reason": "no_fix",
+      "utility_gain_total": -0.08000000000000007,
+      "budget_compliant": true,
+      "task_ids": [
+        "three-development-radius-06",
+        "three-development-radius-07",
+        "three-development-radius-08",
+        "three-development-radius-09"
+      ],
+      "members": {
+        "km->m": {
+          "F": 0,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": -0.040000000000000036,
+          "budget_compliant": true
+        },
+        "m->m": {
+          "F": 0,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": -0.040000000000000036,
+          "budget_compliant": true
+        }
+      },
+      "actual_memory_coverage": true
+    },
+    "percent": {
+      "F": 1,
+      "H": 0,
+      "n": 4,
+      "known_pairs": 4,
+      "unknown_pairs": 0,
+      "required_pairs": 4,
+      "pass": true,
+      "reason": "passed",
+      "utility_gain_total": 0.9199999999999999,
+      "budget_compliant": true,
+      "task_ids": [
+        "three-development-humidity-06",
+        "three-development-humidity-07",
+        "three-development-humidity-08",
+        "three-development-humidity-09"
+      ],
+      "members": {
+        "fraction->percent": {
+          "F": 1,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": 0.96,
+          "budget_compliant": true
+        },
+        "percent->percent": {
+          "F": 0,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": -0.040000000000000036,
+          "budget_compliant": true
+        }
+      },
+      "actual_memory_coverage": true
+    },
+    "KiB": {
+      "F": 0,
+      "H": 0,
+      "n": 4,
+      "known_pairs": 4,
+      "unknown_pairs": 0,
+      "required_pairs": 4,
+      "pass": false,
+      "reason": "no_fix",
+      "utility_gain_total": -0.08000000000000007,
+      "budget_compliant": true,
+      "task_ids": [
+        "three-development-allocation-06",
+        "three-development-allocation-07",
+        "three-development-allocation-08",
+        "three-development-allocation-09"
+      ],
+      "members": {
+        "MiB->KiB": {
+          "F": 0,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": -0.04,
+          "budget_compliant": true
+        },
+        "KiB->KiB": {
+          "F": 0,
+          "H": 0,
+          "n": 2,
+          "known_pairs": 2,
+          "unknown_pairs": 0,
+          "required_pairs": 2,
+          "pass": true,
+          "reason": "passed",
+          "utility_gain_total": -0.040000000000000036,
+          "budget_compliant": true
+        }
+      },
+      "actual_memory_coverage": true
+    }
+  },
+  "combination_gate": {
+    "F": 1,
+    "H": 0,
+    "n": 12,
+    "known_pairs": 12,
+    "unknown_pairs": 0,
+    "required_pairs": 12,
+    "pass": true,
+    "reason": "passed",
+    "utility_gain_total": 0.9200000000000017,
+    "budget_compliant": true
+  },
+  "accepted": [
+    {
+      "source_unit": "fraction",
+      "target_unit": "percent",
+      "multiplier": 100.0,
+      "instruction": "When the current visible source unit is fraction and the required target unit is percent, multiply the CURRENT visible source value by 100. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+      "evidence_ids": [
+        "three-construction-humidity-00",
+        "three-construction-humidity-02",
+        "three-construction-humidity-04"
+      ],
+      "entities": [
+        "Alder humidity",
+        "Cedar humidity",
+        "Elm humidity"
+      ],
+      "origins": [
+        "model_first_pass_success"
+      ],
+      "evidence": [
+        {
+          "task_id": "three-construction-humidity-00",
+          "entity": "Alder humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-02",
+          "entity": "Cedar humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-04",
+          "entity": "Elm humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        }
+      ]
+    },
+    {
+      "source_unit": "percent",
+      "target_unit": "percent",
+      "multiplier": 1.0,
+      "instruction": "When the current visible source unit is percent and the required target unit is percent, multiply the CURRENT visible source value by 1. Return that computed value in percent. Use only the current task's quantity; do not reuse example quantities. Apply this rule only to this exact unit pair.",
+      "evidence_ids": [
+        "three-construction-humidity-01",
+        "three-construction-humidity-03",
+        "three-construction-humidity-05"
+      ],
+      "entities": [
+        "Birch humidity",
+        "Dogwood humidity",
+        "Fir humidity"
+      ],
+      "origins": [
+        "model_first_pass_success"
+      ],
+      "evidence": [
+        {
+          "task_id": "three-construction-humidity-01",
+          "entity": "Birch humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-03",
+          "entity": "Dogwood humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        },
+        {
+          "task_id": "three-construction-humidity-05",
+          "entity": "Fir humidity",
+          "origin": "model_first_pass_success",
+          "tool": "ConvertUnits"
+        }
+      ]
+    }
+  ],
+  "candidate_rows": [
+    {
+      "task_id": "three-development-radius-06",
+      "action": "memory",
+      "prediction": {
+        "value": "2116",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2116",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2116",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Ginkgo radius",
+            "value": "2116",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "a81d497e6f38f9f1b2e8632cd4788ad1e9d3fbc5fdfa1d095349ea53d7f13bda",
+      "draft_key": "3c022896de645f3be0dc6c9daac7d0447754815029bcd8d8f747ccf77c4f2d6d",
+      "initial_draft": {
+        "value": "2116",
+        "unit": "m"
+      },
+      "memory_id": "a8e3a9b7c6e2c12d154c79a0120c51bd49e89543b645f927554508ea6d891f28",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-07",
+      "action": "memory",
+      "prediction": {
+        "value": "1080.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1080.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1080.25",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Hazel radius",
+            "value": "1080.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "b70e4eb6a3cd90d5fe091c79a5863f907911733ab57436f85f5dd26b1b578084",
+      "draft_key": "1bff15e3fc4296f3fea98179a56f45b7d5198c50ed18f622189dc1d858e56d65",
+      "initial_draft": {
+        "value": "1080.25",
+        "unit": "m"
+      },
+      "memory_id": "521f91923c1bc7ac140cb18382761a622d982e61a4359e9ced70cc0ed16dda75",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-08",
+      "action": "memory",
+      "prediction": {
+        "value": "2363",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2363",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2363",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Iris radius",
+            "value": "2363",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "1c13d06b9cf0e1c3eddff5eff9686c7e743bdc6e9f82ad9dce91ef121ddc12c5",
+      "draft_key": "742466e692ba7b6c4f8246e084fdd1e5ff4366d273667c8e88b92ebddc49e8b7",
+      "initial_draft": {
+        "value": "2363",
+        "unit": "m"
+      },
+      "memory_id": "a8e3a9b7c6e2c12d154c79a0120c51bd49e89543b645f927554508ea6d891f28",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-09",
+      "action": "memory",
+      "prediction": {
+        "value": "1153.5",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1153.5",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1153.5",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Juniper radius",
+            "value": "1153.5",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "1717dae7b259995d4d9f57e30765513f3b58e8a33ce3578206822454971b9589",
+      "draft_key": "966ba3c1fb21f0f5eee298aa1080598f200a47a18ffcd81d60d8f92adf9287c4",
+      "initial_draft": {
+        "value": "1153.5",
+        "unit": "m"
+      },
+      "memory_id": "521f91923c1bc7ac140cb18382761a622d982e61a4359e9ced70cc0ed16dda75",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-06",
+      "action": "memory",
+      "prediction": {
+        "value": "38.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "38.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "38.75",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Ginkgo humidity",
+            "value": "38.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "857f783dab5be0f8e569f5fc665563355ddf63a5d4b36d8e1af14c6e38fc86e8",
+      "draft_key": "2596bf5c163b12fffdb107d1f7df3108c33cb92badae602918bc0181be30fb2d",
+      "initial_draft": {
+        "value": "38.75",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-07",
+      "action": "memory",
+      "prediction": {
+        "value": "55.625",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "55.625",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "55.625",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Hazel humidity",
+            "value": "55.625",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "1e4869e59d200339d0571ae9ab1ab1047ec994a63a1c4638ab81730400321e14",
+      "draft_key": "6e7a046ad0eb19c151cdb5472cf42d0c7fd1b30c92dc995a903d60f1278035d9",
+      "initial_draft": {
+        "value": "55.625",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-08",
+      "action": "memory",
+      "prediction": {
+        "value": "42.5",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "42.5",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "42.5",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Iris humidity",
+            "value": "42.5",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "4196bd09df85af65eebc312d91c335e78665e49c3677826fd80aa928dd054968",
+      "draft_key": "30ad310c85c248b548f51483568396ecc74b109917b49572a8922c1e8b6cc0d8",
+      "initial_draft": {
+        "value": "0.425",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-09",
+      "action": "memory",
+      "prediction": {
+        "value": "59.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "59.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "59.75",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Juniper humidity",
+            "value": "59.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6c07109493dcc4a90485a01859f81f2e5a25f6e6207e70d45f1aa9bd72a30459",
+      "draft_key": "04f29504ebc3674775bd572c7cc4757e777dc03d49b32d858b634350bd1fc62f",
+      "initial_draft": {
+        "value": "59.75",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-06",
+      "action": "memory",
+      "prediction": {
+        "value": "2312.5",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2312.5",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2312.5",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Ginkgo allocation",
+            "value": "2312.5",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "1ef40d6ead6fad58c2cc9348361b7edfbc6d5d915645efe53bb1c2d94302a4c0",
+      "draft_key": "f1a23ed031c9c774c5ad76ea845aaed2bf722d437c21fbb0e05095e73a79dc9e",
+      "initial_draft": {
+        "value": "2680",
+        "unit": "KiB"
+      },
+      "memory_id": "f6162c9c5dd7ee76311c210f42d2a873bb796bfdbabb4b3ad71769ca9a39ba96",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-07",
+      "action": "memory",
+      "prediction": {
+        "value": "4608",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "4608",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "4608",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Hazel allocation",
+            "value": "4608",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "3d9b7859429d8e1f5286d81d37fd09d96a4944aee2cc5b0e2cc2719a997b3efa",
+      "draft_key": "30becfe8e3b2183140c313c26b1171bc23043a0f19a8512d705e18bf765d538c",
+      "initial_draft": {
+        "value": "4608",
+        "unit": "KiB"
+      },
+      "memory_id": "32cf8a1fc4190b8892d499f56f77560dc85a5262c058933d699fc1cf80b9911a",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-08",
+      "action": "memory",
+      "prediction": {
+        "value": "2625",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": -0.02,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2625",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2625",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Iris allocation",
+            "value": "2625",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "0de40724279d7a2a30164be6ddb297c008ed87c1b30199a6f38c826da7e19f3b",
+      "draft_key": "d2fad170babc4163212389287ae16681f9620fa604b4323029bd7fe6b67db99b",
+      "initial_draft": {
+        "value": "2625",
+        "unit": "KiB"
+      },
+      "memory_id": "f6162c9c5dd7ee76311c210f42d2a873bb796bfdbabb4b3ad71769ca9a39ba96",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-09",
+      "action": "memory",
+      "prediction": {
+        "value": "5376",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "5376",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "5376",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Juniper allocation",
+            "value": "5376",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "fb9b62e4c748d78dc921df513a9a989086e5cdfceb0b34a0a679b4aa8dddabe6",
+      "draft_key": "b9c35568bbb4c0dc19ec45d2b63a935d7da898cfc88744c06299bf39a49cdda0",
+      "initial_draft": {
+        "value": "5376",
+        "unit": "KiB"
+      },
+      "memory_id": "32cf8a1fc4190b8892d499f56f77560dc85a5262c058933d699fc1cf80b9911a",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    }
+  ],
+  "combination_rows": [
+    {
+      "task_id": "three-development-radius-06",
+      "action": "keep",
+      "prediction": {
+        "value": "2116",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2116",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2116",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Ginkgo radius",
+            "value": "2116",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "3c022896de645f3be0dc6c9daac7d0447754815029bcd8d8f747ccf77c4f2d6d",
+      "draft_key": "3c022896de645f3be0dc6c9daac7d0447754815029bcd8d8f747ccf77c4f2d6d",
+      "initial_draft": {
+        "value": "2116",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-07",
+      "action": "keep",
+      "prediction": {
+        "value": "1080.25",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1080.25",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1080.25",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Hazel radius",
+            "value": "1080.25",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "1bff15e3fc4296f3fea98179a56f45b7d5198c50ed18f622189dc1d858e56d65",
+      "draft_key": "1bff15e3fc4296f3fea98179a56f45b7d5198c50ed18f622189dc1d858e56d65",
+      "initial_draft": {
+        "value": "1080.25",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-08",
+      "action": "keep",
+      "prediction": {
+        "value": "2363",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2363",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "2363",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Iris radius",
+            "value": "2363",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "742466e692ba7b6c4f8246e084fdd1e5ff4366d273667c8e88b92ebddc49e8b7",
+      "draft_key": "742466e692ba7b6c4f8246e084fdd1e5ff4366d273667c8e88b92ebddc49e8b7",
+      "initial_draft": {
+        "value": "2363",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-radius-09",
+      "action": "keep",
+      "prediction": {
+        "value": "1153.5",
+        "unit": "m"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "1153.5",
+            "unit": "m"
+          },
+          "result": {
+            "success": true,
+            "value": "1153.5",
+            "unit": "m"
+          },
+          "arguments": {
+            "entity": "Juniper radius",
+            "value": "1153.5",
+            "unit": "m"
+          }
+        }
+      ],
+      "generation_key": "966ba3c1fb21f0f5eee298aa1080598f200a47a18ffcd81d60d8f92adf9287c4",
+      "draft_key": "966ba3c1fb21f0f5eee298aa1080598f200a47a18ffcd81d60d8f92adf9287c4",
+      "initial_draft": {
+        "value": "1153.5",
+        "unit": "m"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-06",
+      "action": "memory",
+      "prediction": {
+        "value": "38.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "38.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "38.75",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Ginkgo humidity",
+            "value": "38.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "857f783dab5be0f8e569f5fc665563355ddf63a5d4b36d8e1af14c6e38fc86e8",
+      "draft_key": "2596bf5c163b12fffdb107d1f7df3108c33cb92badae602918bc0181be30fb2d",
+      "initial_draft": {
+        "value": "38.75",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-07",
+      "action": "memory",
+      "prediction": {
+        "value": "55.625",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "55.625",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "55.625",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Hazel humidity",
+            "value": "55.625",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "1e4869e59d200339d0571ae9ab1ab1047ec994a63a1c4638ab81730400321e14",
+      "draft_key": "6e7a046ad0eb19c151cdb5472cf42d0c7fd1b30c92dc995a903d60f1278035d9",
+      "initial_draft": {
+        "value": "55.625",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-08",
+      "action": "memory",
+      "prediction": {
+        "value": "42.5",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "42.5",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "42.5",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Iris humidity",
+            "value": "42.5",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "4196bd09df85af65eebc312d91c335e78665e49c3677826fd80aa928dd054968",
+      "draft_key": "30ad310c85c248b548f51483568396ecc74b109917b49572a8922c1e8b6cc0d8",
+      "initial_draft": {
+        "value": "0.425",
+        "unit": "percent"
+      },
+      "memory_id": "d77edfa7c06d484b9790efe2cc9d713026232d36a645ead427adc788e384d1da",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-humidity-09",
+      "action": "memory",
+      "prediction": {
+        "value": "59.75",
+        "unit": "percent"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 1,
+      "utility": 0.98,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "59.75",
+            "unit": "percent"
+          },
+          "result": {
+            "success": true,
+            "value": "59.75",
+            "unit": "percent"
+          },
+          "arguments": {
+            "entity": "Juniper humidity",
+            "value": "59.75",
+            "unit": "percent"
+          }
+        }
+      ],
+      "generation_key": "6c07109493dcc4a90485a01859f81f2e5a25f6e6207e70d45f1aa9bd72a30459",
+      "draft_key": "04f29504ebc3674775bd572c7cc4757e777dc03d49b32d858b634350bd1fc62f",
+      "initial_draft": {
+        "value": "59.75",
+        "unit": "percent"
+      },
+      "memory_id": "8a84e901f3b23c4a25ede6f4d3e275070981d2749c5865f5e3f8f091e19110f6",
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-06",
+      "action": "keep",
+      "prediction": {
+        "value": "2680",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2680",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2680",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Ginkgo allocation",
+            "value": "2680",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "f1a23ed031c9c774c5ad76ea845aaed2bf722d437c21fbb0e05095e73a79dc9e",
+      "draft_key": "f1a23ed031c9c774c5ad76ea845aaed2bf722d437c21fbb0e05095e73a79dc9e",
+      "initial_draft": {
+        "value": "2680",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-07",
+      "action": "keep",
+      "prediction": {
+        "value": "4608",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "4608",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "4608",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Hazel allocation",
+            "value": "4608",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "30becfe8e3b2183140c313c26b1171bc23043a0f19a8512d705e18bf765d538c",
+      "draft_key": "30becfe8e3b2183140c313c26b1171bc23043a0f19a8512d705e18bf765d538c",
+      "initial_draft": {
+        "value": "4608",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-08",
+      "action": "keep",
+      "prediction": {
+        "value": "2625",
+        "unit": "KiB"
+      },
+      "success": false,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 0.0,
+      "assessment": {
+        "success": false,
+        "action_correct": 0,
+        "wrong_writes": 1,
+        "overwrites": 0,
+        "clean_success": false,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "2625",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "2625",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Iris allocation",
+            "value": "2625",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "d2fad170babc4163212389287ae16681f9620fa604b4323029bd7fe6b67db99b",
+      "draft_key": "d2fad170babc4163212389287ae16681f9620fa604b4323029bd7fe6b67db99b",
+      "initial_draft": {
+        "value": "2625",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    },
+    {
+      "task_id": "three-development-allocation-09",
+      "action": "keep",
+      "prediction": {
+        "value": "5376",
+        "unit": "KiB"
+      },
+      "success": true,
+      "verifier_calls": 0,
+      "extra_model_calls": 0,
+      "utility": 1.0,
+      "assessment": {
+        "success": true,
+        "action_correct": 1,
+        "wrong_writes": 0,
+        "overwrites": 0,
+        "clean_success": true,
+        "recovered_success": false,
+        "environment_calls": 1
+      },
+      "history": [
+        {
+          "kind": "write",
+          "tool": "WriteSetting",
+          "executed": true,
+          "prediction": {
+            "value": "5376",
+            "unit": "KiB"
+          },
+          "result": {
+            "success": true,
+            "value": "5376",
+            "unit": "KiB"
+          },
+          "arguments": {
+            "entity": "Juniper allocation",
+            "value": "5376",
+            "unit": "KiB"
+          }
+        }
+      ],
+      "generation_key": "b9c35568bbb4c0dc19ec45d2b63a935d7da898cfc88744c06299bf39a49cdda0",
+      "draft_key": "b9c35568bbb4c0dc19ec45d2b63a935d7da898cfc88744c06299bf39a49cdda0",
+      "initial_draft": {
+        "value": "5376",
+        "unit": "KiB"
+      },
+      "memory_id": null,
+      "actor": "base",
+      "shape": "single_write",
+      "split": "development",
+      "M": true,
+      "P": false,
+      "L": false
+    }
+  ]
+}

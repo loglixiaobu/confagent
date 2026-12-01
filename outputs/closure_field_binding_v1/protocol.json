@@ -1,0 +1,6 @@
+{
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "reference_sha256": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+  "code_sha256": "fbc1a647cb7883a8a86c5ee9a4356b0e65e7a6e58433d473254dbbb3a8886649",
+  "stress": "deterministically swap first eligible two same-type values in the same selected record"
+}

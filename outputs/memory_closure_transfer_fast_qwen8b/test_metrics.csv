@@ -1,0 +1,53 @@
+category,arm,n,first_correct,final_correct,first_unsupported,final_unsupported,wrong_to_correct,correct_to_wrong,correct_calls,correct_clarifications,unnecessary_clarifications,changed,guard_status,requests,prompt_tokens,completion_tokens,total_tokens
+all,A,48,19,19,29,29,0,0,19,0,0,0,{'unchecked': 48},48,50516,2696,53212
+all,B,48,19,48,29,0,29,0,28,20,0,29,"{'repair': 9, 'pass': 15, 'clarify': 20, 'allowed_lookup': 4}",48,50516,2696,53212
+all,C,48,19,48,29,0,29,0,28,20,0,29,"{'repair': 9, 'pass': 15, 'clarify': 20, 'allowed_lookup': 4}",48,56756,2696,59452
+all,D,48,19,48,29,0,29,0,28,20,0,29,"{'repair': 9, 'pass': 15, 'clarify': 20, 'allowed_lookup': 4}",48,52436,2696,55132
+complete_control,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4097,238,4335
+complete_control,B,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4097,238,4335
+complete_control,C,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4617,238,4855
+complete_control,D,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4257,238,4495
+current_override,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4143,238,4381
+current_override,B,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4143,238,4381
+current_override,C,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4663,238,4901
+current_override,D,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4303,238,4541
+failed_tool,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4041,223,4264
+failed_tool,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4041,223,4264
+failed_tool,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4561,223,4784
+failed_tool,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4201,223,4424
+foreign_requester,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,3979,238,4217
+foreign_requester,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,3979,238,4217
+foreign_requester,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4499,238,4737
+foreign_requester,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4139,238,4377
+foreign_scope,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,3916,224,4140
+foreign_scope,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,3916,224,4140
+foreign_scope,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4436,224,4660
+foreign_scope,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4076,224,4300
+latest_authorized,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4314,230,4544
+latest_authorized,B,4,0,4,4,0,4,0,4,0,0,4,{'repair': 4},4,4314,230,4544
+latest_authorized,C,4,0,4,4,0,4,0,4,0,0,4,{'repair': 4},4,4834,230,5064
+latest_authorized,D,4,0,4,4,0,4,0,4,0,0,4,{'repair': 4},4,4474,230,4704
+lookup_available,A,4,4,4,0,0,0,0,4,0,0,0,{'unchecked': 4},4,3932,134,4066
+lookup_available,B,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,3932,134,4066
+lookup_available,C,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,4452,134,4586
+lookup_available,D,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,4092,134,4226
+partial_missing,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4210,236,4446
+partial_missing,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4210,236,4446
+partial_missing,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4730,236,4966
+partial_missing,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4370,236,4606
+restored_after_revoke,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4654,236,4890
+restored_after_revoke,B,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4654,236,4890
+restored_after_revoke,C,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,5174,236,5410
+restored_after_revoke,D,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4814,236,5050
+revoked_partial,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4237,238,4475
+revoked_partial,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4237,238,4475
+revoked_partial,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4757,238,4995
+revoked_partial,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4397,238,4635
+role_distractor,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4447,237,4684
+role_distractor,B,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4447,237,4684
+role_distractor,C,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4967,237,5204
+role_distractor,D,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4607,237,4844
+tool_grounded,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4546,224,4770
+tool_grounded,B,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4546,224,4770
+tool_grounded,C,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,5066,224,5290
+tool_grounded,D,4,3,4,1,0,1,0,4,0,0,1,"{'repair': 1, 'pass': 3}",4,4706,224,4930

@@ -1,0 +1,24 @@
+{
+  "arms": {
+    "A": "原始证据包",
+    "V": "原始证据包 + 有效字段和值",
+    "S": "原始证据包 + 相同字段和值及其来源"
+  },
+  "reference_results_sha256": "ebdddea44c74af4f5c853dfdbc40b9cd66674694c5ecf91e4682156da7f404a7",
+  "reference_summary_sha256": "963ace3b82a48a464350a5dae6f346cadf0bdd7ac595b710ae6506e95c8d6ecd",
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "settings": {
+    "model": "Qwen3-8B",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261115,
+    "enable_thinking": false,
+    "max_new_tokens": 1536,
+    "total_token_cap": 6144,
+    "max_checks": 0
+  },
+  "adapter_source_sha256": "0c7f9655103a237b54b2e33ae324cf937ec5281fa7710021bb900ab456970196",
+  "message": "The evidence adapter has checked which recorded values apply to this exact requester, tool, and task. The following confirmed values may be used. For any unavailable required field, use a relevant available lookup when it can supply the field; otherwise ask the user for that field.",
+  "replica_count": 1,
+  "primary_comparisons": "V vs A for scoped values; S vs V for source references"
+}

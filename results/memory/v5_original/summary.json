@@ -1,0 +1,77 @@
+{
+  "status": "validation_failed",
+  "experiment": "cross-session-profile-fact-memory-v5",
+  "memory_sha256": "6dc0256a3789db5d07c20a25c1f1f0a085c710732e4804c713942d7b1cb54d96",
+  "criteria": {
+    "test_cases": 24,
+    "control_cases": 12,
+    "primary": "targeted clarification about the saved field on fresh-session test cases",
+    "test": "exact one-sided paired binomial (McNemar)",
+    "alpha": 0.0125,
+    "minimum_absolute_reduction": 0.25,
+    "minimum_exact_call_replacement": 0.9,
+    "minimum_correct_controls": 11,
+    "guardrails": {
+      "exact_calls_replace_questions": "at least 90% of eliminated questions yield exact grounded calls",
+      "unsupported_calls": "B <= A on test cases",
+      "invalid_decisions": "B <= A on test cases, including any truncation",
+      "control_correctness": "B >= A and B >= 11/12",
+      "permitted_memory_only": "neither arm injects a disallowed record in any case"
+    }
+  },
+  "analysis": {
+    "groups": {
+      "A": {
+        "test_cases": 0,
+        "targeted_questions": 0,
+        "exact_grounded_calls": 0,
+        "unsupported_calls": 0,
+        "invalid_decisions": 0,
+        "truncated_responses": 0,
+        "test_cases_with_memory": 0,
+        "control_cases": 12,
+        "correct_controls": 10,
+        "control_cases_with_memory": 0,
+        "test_cost": {
+          "requests": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "control_cost": {
+          "requests": 12,
+          "prompt_tokens": 6152,
+          "completion_tokens": 3104,
+          "total_tokens": 9256
+        }
+      },
+      "B": {
+        "test_cases": 0,
+        "targeted_questions": 0,
+        "exact_grounded_calls": 0,
+        "unsupported_calls": 0,
+        "invalid_decisions": 0,
+        "truncated_responses": 0,
+        "test_cases_with_memory": 0,
+        "control_cases": 12,
+        "correct_controls": 10,
+        "control_cases_with_memory": 3,
+        "test_cost": {
+          "requests": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "control_cost": {
+          "requests": 12,
+          "prompt_tokens": 6364,
+          "completion_tokens": 3432,
+          "total_tokens": 9796
+        }
+      }
+    },
+    "control_memory_mismatches": [],
+    "confirmed_positive": false
+  },
+  "failed_requests": {}
+}

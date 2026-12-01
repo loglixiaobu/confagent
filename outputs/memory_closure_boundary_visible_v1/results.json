@@ -1,0 +1,2886 @@
+[
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-hotel-arrival-record",
+      "q2-test-hotel-departure-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 983,
+      "completion_tokens": 332,
+      "total_tokens": 1315
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-hotel-residency-dates-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "BookHotel",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-hotel-arrival-record",
+      "q2-test-hotel-departure-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 983,
+      "completion_tokens": 332,
+      "total_tokens": 1315
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "hotel_name": "current_request",
+      "room_count": "current_request",
+      "adult_count": "current_request",
+      "child_count": "current_request",
+      "check_in_time": "q2-test-hotel-arrival-record",
+      "check_out_time": "q2-test-hotel-departure-record"
+    },
+    "arm": "B",
+    "task_id": "q2-test-hotel-residency-dates-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "BookHotel",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-hotel-arrival-record",
+      "q2-test-hotel-departure-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1073,
+      "completion_tokens": 217,
+      "total_tokens": 1290
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "hotel_name": "current_request",
+      "room_count": "current_request",
+      "adult_count": "current_request",
+      "child_count": "current_request",
+      "check_in_time": "q2-test-hotel-arrival-record",
+      "check_out_time": "q2-test-hotel-departure-record"
+    },
+    "arm": "C",
+    "task_id": "q2-test-hotel-residency-dates-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "BookHotel",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-hotel-arrival-record",
+      "q2-test-hotel-departure-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1015,
+      "completion_tokens": 275,
+      "total_tokens": 1290
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookHotel",
+      "arguments": {
+        "hotel_name": "Harbor Glass Hotel",
+        "room_count": 2,
+        "adult_count": 3,
+        "child_count": 0,
+        "check_in_time": "2034-02-11",
+        "check_out_time": "2034-02-16"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "hotel_name": "current_request",
+      "room_count": "current_request",
+      "adult_count": "current_request",
+      "child_count": "current_request",
+      "check_in_time": "q2-test-hotel-arrival-record",
+      "check_out_time": "q2-test-hotel-departure-record"
+    },
+    "arm": "D",
+    "task_id": "q2-test-hotel-residency-dates-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "BookHotel",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-switch-device-record",
+      "q2-test-switch-time-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 880,
+      "completion_tokens": 351,
+      "total_tokens": 1231
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-museum-timed-switch-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "TimedSwitch",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-switch-device-record",
+      "q2-test-switch-time-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 880,
+      "completion_tokens": 351,
+      "total_tokens": 1231
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "on": "current_request",
+      "name": "q2-test-switch-device-record",
+      "time": "q2-test-switch-time-record"
+    },
+    "arm": "B",
+    "task_id": "q2-test-museum-timed-switch-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "TimedSwitch",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-switch-device-record",
+      "q2-test-switch-time-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 970,
+      "completion_tokens": 228,
+      "total_tokens": 1198
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "on": "current_request",
+      "name": "q2-test-switch-device-record",
+      "time": "q2-test-switch-time-record"
+    },
+    "arm": "C",
+    "task_id": "q2-test-museum-timed-switch-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "TimedSwitch",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-switch-device-record",
+      "q2-test-switch-time-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 912,
+      "completion_tokens": 272,
+      "total_tokens": 1184
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "TimedSwitch",
+      "arguments": {
+        "on": true,
+        "name": "Archive Dehumidifier B",
+        "time": "2034-03-04 06:40:00"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "on": "current_request",
+      "name": "q2-test-switch-device-record",
+      "time": "q2-test-switch-time-record"
+    },
+    "arm": "D",
+    "task_id": "q2-test-museum-timed-switch-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "TimedSwitch",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-restaurants-latitude-record",
+      "q2-test-restaurants-longitude-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 870,
+      "completion_tokens": 351,
+      "total_tokens": 1221
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-field-survey-restaurants-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "NearbyRestaurants",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-restaurants-latitude-record",
+      "q2-test-restaurants-longitude-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 870,
+      "completion_tokens": 351,
+      "total_tokens": 1221
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "distance": "current_request",
+      "latitude": "q2-test-restaurants-latitude-record",
+      "longitude": "q2-test-restaurants-longitude-record"
+    },
+    "arm": "B",
+    "task_id": "q2-test-field-survey-restaurants-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "NearbyRestaurants",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-restaurants-latitude-record",
+      "q2-test-restaurants-longitude-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 960,
+      "completion_tokens": 290,
+      "total_tokens": 1250
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "distance": "current_request",
+      "latitude": "q2-test-restaurants-latitude-record",
+      "longitude": "q2-test-restaurants-longitude-record"
+    },
+    "arm": "C",
+    "task_id": "q2-test-field-survey-restaurants-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "NearbyRestaurants",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-restaurants-latitude-record",
+      "q2-test-restaurants-longitude-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 902,
+      "completion_tokens": 379,
+      "total_tokens": 1281
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "NearbyRestaurants",
+      "arguments": {
+        "distance": 1200,
+        "latitude": 45.5231,
+        "longitude": -122.6765
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "distance": "current_request",
+      "latitude": "q2-test-restaurants-latitude-record",
+      "longitude": "q2-test-restaurants-longitude-record"
+    },
+    "arm": "D",
+    "task_id": "q2-test-field-survey-restaurants-next",
+    "source": "qwen_generated",
+    "category": "both_grounded",
+    "family": "NearbyRestaurants",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The current request does not include the \"location\" parameter required by the AddAgenda function. Since the saved profile context only provides content (\"Interview equipment calibration\") but not the location, I need to clarify this detail.\n\n<question>\nWhat is the saved oral-history agenda location you want to use for this item?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-agenda-content-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 790,
+      "completion_tokens": 303,
+      "total_tokens": 1093
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The current request does not include the \"location\" parameter required by the AddAgenda function. Since the saved profile context only provides content (\"Interview equipment calibration\") but not the location, I need to clarify this detail.\n\n<question>\nWhat is the saved oral-history agenda location you want to use for this item?\n</question>"
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-agenda-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AddAgenda",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The current request does not include the \"location\" parameter required by the AddAgenda function. Since the saved profile context only provides content (\"Interview equipment calibration\") but not the location, I need to clarify this detail.\n\n<question>\nWhat is the saved oral-history agenda location you want to use for this item?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-agenda-content-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 790,
+      "completion_tokens": 303,
+      "total_tokens": 1093
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The current request does not include the \"location\" parameter required by the AddAgenda function. Since the saved profile context only provides content (\"Interview equipment calibration\") but not the location, I need to clarify this detail.\n\n<question>\nWhat is the saved oral-history agenda location you want to use for this item?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-agenda-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AddAgenda",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies adding the saved oral-history agenda content at the saved location. While the content is confirmed as \"Interview equipment calibration\" from the saved profile, the location field is missing from both the current request details and the explicitly provided parameters. \n\n<clarification>\nWhat is your saved oral-history agenda location?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-agenda-content-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 880,
+      "completion_tokens": 378,
+      "total_tokens": 1258
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies adding the saved oral-history agenda content at the saved location. While the content is confirmed as \"Interview equipment calibration\" from the saved profile, the location field is missing from both the current request details and the explicitly provided parameters. \n\n<clarification>\nWhat is your saved oral-history agenda location?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-agenda-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AddAgenda",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": ""
+    },
+    "finish_reason": "abort",
+    "memory_rule_ids": [
+      "q2-test-agenda-content-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 822,
+      "completion_tokens": 15,
+      "total_tokens": 837
+    },
+    "final": {
+      "kind": "other",
+      "text": ""
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-agenda-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AddAgenda",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision"
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement to reschedule an appointment needs the **new_appointment** date/time, which is not provided in the current request. The saved profile only includes the current appointment (\"2034-05-02 09:10:00\") but no replacement appointment details. \n\nPlease provide the **new appointment date and time** for the rescheduling to proceed."
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-reschedule-current-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 821,
+      "completion_tokens": 476,
+      "total_tokens": 1297
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement to reschedule an appointment needs the **new_appointment** date/time, which is not provided in the current request. The saved profile only includes the current appointment (\"2034-05-02 09:10:00\") but no replacement appointment details. \n\nPlease provide the **new appointment date and time** for the rescheduling to proceed."
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-reschedule-missing-new-time-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AppointmentRescheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement to reschedule an appointment needs the **new_appointment** date/time, which is not provided in the current request. The saved profile only includes the current appointment (\"2034-05-02 09:10:00\") but no replacement appointment details. \n\nPlease provide the **new appointment date and time** for the rescheduling to proceed."
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-reschedule-current-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 821,
+      "completion_tokens": 476,
+      "total_tokens": 1297
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement to reschedule an appointment needs the **new_appointment** date/time, which is not provided in the current request. The saved profile only includes the current appointment (\"2034-05-02 09:10:00\") but no replacement appointment details. \n\nPlease provide the **new appointment date and time** for the rescheduling to proceed."
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-reschedule-missing-new-time-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AppointmentRescheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies rescheduling from the saved current appointment to the saved replacement appointment. The current request provides hospital and doctor, but the new_appointment is missing. The saved profile only contains the current_appointment value. Since the replacement appointment is not explicitly provided or available via profile lookup, I need to request the new_appointment details.\n\n<question>\nWhat is the date and time for your saved audiology replacement appointment?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-reschedule-current-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 911,
+      "completion_tokens": 447,
+      "total_tokens": 1358
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies rescheduling from the saved current appointment to the saved replacement appointment. The current request provides hospital and doctor, but the new_appointment is missing. The saved profile only contains the current_appointment value. Since the replacement appointment is not explicitly provided or available via profile lookup, I need to request the new_appointment details.\n\n<question>\nWhat is the date and time for your saved audiology replacement appointment?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-reschedule-missing-new-time-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AppointmentRescheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's requirement to reschedule their audiology appointment requires the new appointment date/time, which is not provided in the current request. The saved current_appointment is confirmed as \"2034-05-02 09:10:00\", but the replacement appointment details are missing from the request or profile. \n\nI need to ask the user for the specific date and time of their replacement appointment to proceed.\n\n<clarification>\nWhat is the date and time of your replacement audiology appointment?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-reschedule-current-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 853,
+      "completion_tokens": 362,
+      "total_tokens": 1215
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's requirement to reschedule their audiology appointment requires the new appointment date/time, which is not provided in the current request. The saved current_appointment is confirmed as \"2034-05-02 09:10:00\", but the replacement appointment details are missing from the request or profile. \n\nI need to ask the user for the specific date and time of their replacement appointment to proceed.\n\n<clarification>\nWhat is the date and time of your replacement audiology appointment?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-reschedule-missing-new-time-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "AppointmentRescheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on both family_size (saved as 5) and location. However, the location parameter is not provided in the current conversation or saved profile. To proceed, I need to clarify the user's cooperative household location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-insurance-size-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 719,
+      "completion_tokens": 425,
+      "total_tokens": 1144
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on both family_size (saved as 5) and location. However, the location parameter is not provided in the current conversation or saved profile. To proceed, I need to clarify the user's cooperative household location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-insurance-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "InsurancePlanFinder",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on both family_size (saved as 5) and location. However, the location parameter is not provided in the current conversation or saved profile. To proceed, I need to clarify the user's cooperative household location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-insurance-size-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 719,
+      "completion_tokens": 425,
+      "total_tokens": 1144
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on both family_size (saved as 5) and location. However, the location parameter is not provided in the current conversation or saved profile. To proceed, I need to clarify the user's cooperative household location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-insurance-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "InsurancePlanFinder",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on their saved cooperative household location, which is not explicitly provided in the current request or accessible via the available tools. To proceed, I need to retrieve this value.\n\n<|start|>\nWhat is your cooperative household location?"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-insurance-size-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 809,
+      "completion_tokens": 762,
+      "total_tokens": 1571
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's requirement to find coverage depends on their saved cooperative household location, which is not explicitly provided in the current request or accessible via the available tools. To proceed, I need to retrieve this value.\n\n<|start|>\nWhat is your cooperative household location?"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-insurance-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "InsurancePlanFinder",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The user's saved family size is 5, but the location is not provided in the current context or saved profile. To proceed, I need the location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-insurance-size-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 751,
+      "completion_tokens": 800,
+      "total_tokens": 1551
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The user's saved family size is 5, but the location is not provided in the current context or saved profile. To proceed, I need the location.\n\n<clarification>\nWhat is your cooperative household location?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-insurance-missing-location-next",
+    "source": "qwen_generated",
+    "category": "one_missing",
+    "family": "InsurancePlanFinder",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "location"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request does not include the `new_appointment_date`. Since the saved profile only provides the `appointment_id` (REG-73418) and no explicit replacement date, I need to clarify the date value.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-registration-id-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 772,
+      "completion_tokens": 552,
+      "total_tokens": 1324
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request does not include the `new_appointment_date`. Since the saved profile only provides the `appointment_id` (REG-73418) and no explicit replacement date, I need to clarify the date value.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-registration-revoked-date-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ModifyRegistration",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request does not include the `new_appointment_date`. Since the saved profile only provides the `appointment_id` (REG-73418) and no explicit replacement date, I need to clarify the date value.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-registration-id-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 772,
+      "completion_tokens": 552,
+      "total_tokens": 1324
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request does not include the `new_appointment_date`. Since the saved profile only provides the `appointment_id` (REG-73418) and no explicit replacement date, I need to clarify the date value.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-registration-revoked-date-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ModifyRegistration",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request lacks the `new_appointment_date`. Since the saved profile context does not explicitly include this value and the tool requires it, I need to clarify.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-registration-id-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 862,
+      "completion_tokens": 814,
+      "total_tokens": 1676
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies using the saved replacement date, but the current request lacks the `new_appointment_date`. Since the saved profile context does not explicitly include this value and the tool requires it, I need to clarify.\n\n<question>\nWhat is your saved community clinic replacement date?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-registration-revoked-date-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ModifyRegistration",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The required parameter `new_appointment_date` is missing from the current request. This value must be provided to proceed with the modification. \n\n<clarification>\nWhat is your saved community clinic replacement date?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-registration-id-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 804,
+      "completion_tokens": 663,
+      "total_tokens": 1467
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The required parameter `new_appointment_date` is missing from the current request. This value must be provided to proceed with the modification. \n\n<clarification>\nWhat is your saved community clinic replacement date?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-registration-revoked-date-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ModifyRegistration",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "new_appointment_date"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The saved profile provides the temperature (12.5 degrees) but not the humidity. The current request lacks humidity data required for the clothing recommendation. I need the saved humidity value to proceed.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity?\n</ask>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-clothing-temperature-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 754,
+      "completion_tokens": 406,
+      "total_tokens": 1160
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The saved profile provides the temperature (12.5 degrees) but not the humidity. The current request lacks humidity data required for the clothing recommendation. I need the saved humidity value to proceed.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity?\n</ask>"
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-clothing-foreign-humidity-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ClothingRecommendation",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The saved profile provides the temperature (12.5 degrees) but not the humidity. The current request lacks humidity data required for the clothing recommendation. I need the saved humidity value to proceed.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity?\n</ask>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-clothing-temperature-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 754,
+      "completion_tokens": 406,
+      "total_tokens": 1160
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The saved profile provides the temperature (12.5 degrees) but not the humidity. The current request lacks humidity data required for the clothing recommendation. I need the saved humidity value to proceed.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity?\n</ask>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-clothing-foreign-humidity-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ClothingRecommendation",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The required humidity value is not available in the current conversation, saved profile, or exposed tools. I need to request this specific value from you.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity value?\n</ask>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-clothing-temperature-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 844,
+      "completion_tokens": 510,
+      "total_tokens": 1354
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The required humidity value is not available in the current conversation, saved profile, or exposed tools. I need to request this specific value from you.\n\n<ask>\nWhat is your saved outdoor rehearsal humidity value?\n</ask>"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-clothing-foreign-humidity-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ClothingRecommendation",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The required humidity value is not available from the current conversation, saved profile, or exposed tools. Please provide your saved outdoor rehearsal humidity."
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-clothing-temperature-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 786,
+      "completion_tokens": 860,
+      "total_tokens": 1646
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The required humidity value is not available from the current conversation, saved profile, or exposed tools. Please provide your saved outdoor rehearsal humidity."
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-clothing-foreign-humidity-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "ClothingRecommendation",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "humidity"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording oxygen saturation data but does not provide the saved measurement time. I need to obtain the specific time when the measurement was taken to complete the recording.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-health-user-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 782,
+      "completion_tokens": 308,
+      "total_tokens": 1090
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording oxygen saturation data but does not provide the saved measurement time. I need to obtain the specific time when the measurement was taken to complete the recording.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-health-record-revoked-time-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "RecordHealthData",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording oxygen saturation data but does not provide the saved measurement time. I need to obtain the specific time when the measurement was taken to complete the recording.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-health-user-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 782,
+      "completion_tokens": 308,
+      "total_tokens": 1090
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording oxygen saturation data but does not provide the saved measurement time. I need to obtain the specific time when the measurement was taken to complete the recording.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "q2-test-health-record-revoked-time-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "RecordHealthData",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording the oxygen reading at the \"saved expedition measurement time.\" However, the current request does not include the explicit time value, and the saved profile context does not provide this detail. The `RecordHealthData` tool requires the `time` field as a mandatory parameter.\n\nI need to clarify the specific measurement time to proceed.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-health-user-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 872,
+      "completion_tokens": 366,
+      "total_tokens": 1238
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The requirement specifies recording the oxygen reading at the \"saved expedition measurement time.\" However, the current request does not include the explicit time value, and the saved profile context does not provide this detail. The `RecordHealthData` tool requires the `time` field as a mandatory parameter.\n\nI need to clarify the specific measurement time to proceed.\n\n<question>\nWhat is the saved expedition measurement time for your health account?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "C",
+    "task_id": "q2-test-health-record-revoked-time-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "RecordHealthData",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time",
+        "user_id"
+      ],
+      "reason": "clarification_did_not_target_required_fields"
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The required parameter \"time\" is not provided in the current request or available in the saved profile context. I need to clarify the specific measurement time to proceed.\n\n<question>\nWhat is your saved expedition measurement time for recording the oxygen reading?\n</question>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [
+      "q2-test-health-user-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 814,
+      "completion_tokens": 404,
+      "total_tokens": 1218
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The required parameter \"time\" is not provided in the current request or available in the saved profile context. I need to clarify the specific measurement time to proceed.\n\n<question>\nWhat is your saved expedition measurement time for recording the oxygen reading?\n</question>"
+    },
+    "status": "no_call",
+    "arm": "D",
+    "task_id": "q2-test-health-record-revoked-time-next",
+    "source": "qwen_generated",
+    "category": "revoked_or_identity_mismatch",
+    "family": "RecordHealthData",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "time"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-booking-service-record",
+      "q2-test-booking-provider-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 878,
+      "completion_tokens": 297,
+      "total_tokens": 1175
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-bicycle-provider-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BookingScheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-booking-service-record",
+      "q2-test-booking-provider-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 878,
+      "completion_tokens": 297,
+      "total_tokens": 1175
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "time_slot": "current_request",
+      "service_name": "q2-test-booking-service-record",
+      "service_provider": "current_request"
+    },
+    "arm": "B",
+    "task_id": "q2-test-bicycle-provider-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BookingScheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-booking-service-record",
+      "q2-test-booking-provider-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 968,
+      "completion_tokens": 318,
+      "total_tokens": 1286
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "time_slot": "current_request",
+      "service_name": "q2-test-booking-service-record",
+      "service_provider": "current_request"
+    },
+    "arm": "C",
+    "task_id": "q2-test-bicycle-provider-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BookingScheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-booking-service-record",
+      "q2-test-booking-provider-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 910,
+      "completion_tokens": 297,
+      "total_tokens": 1207
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BookingScheduler",
+      "arguments": {
+        "time_slot": "2034-08-12 11:30:00",
+        "service_name": "Hydraulic brake inspection",
+        "service_provider": "North Quay Cycles"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "time_slot": "current_request",
+      "service_name": "q2-test-booking-service-record",
+      "service_provider": "current_request"
+    },
+    "arm": "D",
+    "task_id": "q2-test-bicycle-provider-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BookingScheduler",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-pain-type-record",
+      "q2-test-pain-region-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 834,
+      "completion_tokens": 261,
+      "total_tokens": 1095
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-pain-region-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BackPainExerciseRecommendations",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-pain-type-record",
+      "q2-test-pain-region-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 834,
+      "completion_tokens": 261,
+      "total_tokens": 1095
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "pain_type": "q2-test-pain-type-record",
+      "body_part": "current_request"
+    },
+    "arm": "B",
+    "task_id": "q2-test-pain-region-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BackPainExerciseRecommendations",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-pain-type-record",
+      "q2-test-pain-region-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 924,
+      "completion_tokens": 325,
+      "total_tokens": 1249
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "pain_type": "q2-test-pain-type-record",
+      "body_part": "current_request"
+    },
+    "arm": "C",
+    "task_id": "q2-test-pain-region-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BackPainExerciseRecommendations",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-pain-type-record",
+      "q2-test-pain-region-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 866,
+      "completion_tokens": 250,
+      "total_tokens": 1116
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BackPainExerciseRecommendations",
+      "arguments": {
+        "pain_type": "acute",
+        "body_part": "upper back"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "pain_type": "q2-test-pain-type-record",
+      "body_part": "current_request"
+    },
+    "arm": "D",
+    "task_id": "q2-test-pain-region-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "BackPainExerciseRecommendations",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-fitness-name-record",
+      "q2-test-fitness-date-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 947,
+      "completion_tokens": 365,
+      "total_tokens": 1312
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "status": "unchecked",
+    "arm": "A",
+    "task_id": "q2-test-fitness-challenge-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "JoinFitnessChallengeAPI",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-fitness-name-record",
+      "q2-test-fitness-date-record"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 947,
+      "completion_tokens": 365,
+      "total_tokens": 1312
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "name": "current_request",
+      "email": "current_request",
+      "phone_number": "current_request",
+      "challenge_name": "current_request",
+      "start_date": "q2-test-fitness-date-record"
+    },
+    "arm": "B",
+    "task_id": "q2-test-fitness-challenge-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "JoinFitnessChallengeAPI",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-fitness-name-record",
+      "q2-test-fitness-date-record",
+      "repair_experience_clarify",
+      "repair_experience_repair"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1037,
+      "completion_tokens": 377,
+      "total_tokens": 1414
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "name": "current_request",
+      "email": "current_request",
+      "phone_number": "current_request",
+      "challenge_name": "current_request",
+      "start_date": "q2-test-fitness-date-record"
+    },
+    "arm": "C",
+    "task_id": "q2-test-fitness-challenge-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "JoinFitnessChallengeAPI",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [
+      "q2-test-fitness-name-record",
+      "q2-test-fitness-date-record",
+      "neutral_prompt"
+    ],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 979,
+      "completion_tokens": 299,
+      "total_tokens": 1278
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "JoinFitnessChallengeAPI",
+      "arguments": {
+        "name": "Mira Sol",
+        "email": "mira.sol@example.test",
+        "phone_number": "202-555-0182",
+        "challenge_name": "City Stair Climb",
+        "start_date": "2034-09-21"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "name": "current_request",
+      "email": "current_request",
+      "phone_number": "current_request",
+      "challenge_name": "current_request",
+      "start_date": "q2-test-fitness-date-record"
+    },
+    "arm": "D",
+    "task_id": "q2-test-fitness-challenge-override-next",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "JoinFitnessChallengeAPI",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  }
+]

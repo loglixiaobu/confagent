@@ -1,0 +1,350 @@
+{
+  "memory_closure_boundary_visible_v1": {
+    "verification_final": {
+      "left": "A",
+      "right": "B",
+      "metric": "最终正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 0,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 0,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 0,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_first": {
+      "left": "B",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 0,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 0,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 0,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_final": {
+      "left": "B",
+      "right": "C",
+      "metric": "最终正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 0,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": 0,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 0,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_vs_note_first": {
+      "left": "D",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 12,
+      "families": 12,
+      "family_case_counts": {
+        "AddAgenda": 1,
+        "BookingScheduler": 1,
+        "ClothingRecommendation": 1,
+        "NearbyRestaurants": 1,
+        "JoinFitnessChallengeAPI": 1,
+        "RecordHealthData": 1,
+        "BookHotel": 1,
+        "InsurancePlanFinder": 1,
+        "TimedSwitch": 1,
+        "BackPainExerciseRecommendations": 1,
+        "ModifyRegistration": 1,
+        "AppointmentRescheduler": 1
+      },
+      "family_net_correct": {
+        "AddAgenda": 1,
+        "BookingScheduler": 0,
+        "ClothingRecommendation": 0,
+        "NearbyRestaurants": 0,
+        "JoinFitnessChallengeAPI": 0,
+        "RecordHealthData": -1,
+        "BookHotel": 0,
+        "InsurancePlanFinder": 0,
+        "TimedSwitch": 0,
+        "BackPainExerciseRecommendations": 0,
+        "ModifyRegistration": 0,
+        "AppointmentRescheduler": 0
+      },
+      "improved_families": 1,
+      "regressed_families": 1,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        -25.0,
+        25.0
+      ]
+    }
+  },
+  "memory_closure_transfer_fast_qwen8b": {
+    "verification_final": {
+      "left": "A",
+      "right": "B",
+      "metric": "最终正确率",
+      "cases": 48,
+      "families": 12,
+      "family_case_counts": {
+        "archive-exports": 4,
+        "bicycle-rental": 4,
+        "catering-orders": 4,
+        "community-classes": 4,
+        "event-equipment": 4,
+        "garden-allotments": 4,
+        "library-holds": 4,
+        "museum-visits": 4,
+        "package-delivery": 4,
+        "project-milestones": 4,
+        "rehearsal-rooms": 4,
+        "visitor-transit": 4
+      },
+      "family_net_correct": {
+        "archive-exports": 2,
+        "bicycle-rental": 4,
+        "catering-orders": 2,
+        "community-classes": 3,
+        "event-equipment": 3,
+        "garden-allotments": 3,
+        "library-holds": 3,
+        "museum-visits": 2,
+        "package-delivery": 1,
+        "project-milestones": 3,
+        "rehearsal-rooms": 2,
+        "visitor-transit": 1
+      },
+      "improved_families": 12,
+      "regressed_families": 0,
+      "difference_pp": 60.416666666666664,
+      "exact_family_p": 0.00048828125,
+      "family_bootstrap_95_ci_pp": [
+        47.916666666666664,
+        72.91666666666667
+      ]
+    },
+    "experience_first": {
+      "left": "B",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 48,
+      "families": 12,
+      "family_case_counts": {
+        "archive-exports": 4,
+        "bicycle-rental": 4,
+        "catering-orders": 4,
+        "community-classes": 4,
+        "event-equipment": 4,
+        "garden-allotments": 4,
+        "library-holds": 4,
+        "museum-visits": 4,
+        "package-delivery": 4,
+        "project-milestones": 4,
+        "rehearsal-rooms": 4,
+        "visitor-transit": 4
+      },
+      "family_net_correct": {
+        "archive-exports": 0,
+        "bicycle-rental": 0,
+        "catering-orders": 0,
+        "community-classes": 0,
+        "event-equipment": 0,
+        "garden-allotments": 0,
+        "library-holds": 0,
+        "museum-visits": 0,
+        "package-delivery": 0,
+        "project-milestones": 0,
+        "rehearsal-rooms": 0,
+        "visitor-transit": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_final": {
+      "left": "B",
+      "right": "C",
+      "metric": "最终正确率",
+      "cases": 48,
+      "families": 12,
+      "family_case_counts": {
+        "archive-exports": 4,
+        "bicycle-rental": 4,
+        "catering-orders": 4,
+        "community-classes": 4,
+        "event-equipment": 4,
+        "garden-allotments": 4,
+        "library-holds": 4,
+        "museum-visits": 4,
+        "package-delivery": 4,
+        "project-milestones": 4,
+        "rehearsal-rooms": 4,
+        "visitor-transit": 4
+      },
+      "family_net_correct": {
+        "archive-exports": 0,
+        "bicycle-rental": 0,
+        "catering-orders": 0,
+        "community-classes": 0,
+        "event-equipment": 0,
+        "garden-allotments": 0,
+        "library-holds": 0,
+        "museum-visits": 0,
+        "package-delivery": 0,
+        "project-milestones": 0,
+        "rehearsal-rooms": 0,
+        "visitor-transit": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "experience_vs_note_first": {
+      "left": "D",
+      "right": "C",
+      "metric": "首次正确率",
+      "cases": 48,
+      "families": 12,
+      "family_case_counts": {
+        "archive-exports": 4,
+        "bicycle-rental": 4,
+        "catering-orders": 4,
+        "community-classes": 4,
+        "event-equipment": 4,
+        "garden-allotments": 4,
+        "library-holds": 4,
+        "museum-visits": 4,
+        "package-delivery": 4,
+        "project-milestones": 4,
+        "rehearsal-rooms": 4,
+        "visitor-transit": 4
+      },
+      "family_net_correct": {
+        "archive-exports": 0,
+        "bicycle-rental": 0,
+        "catering-orders": 0,
+        "community-classes": 0,
+        "event-equipment": 0,
+        "garden-allotments": 0,
+        "library-holds": 0,
+        "museum-visits": 0,
+        "package-delivery": 0,
+        "project-milestones": 0,
+        "rehearsal-rooms": 0,
+        "visitor-transit": 0
+      },
+      "improved_families": 0,
+      "regressed_families": 0,
+      "difference_pp": 0.0,
+      "exact_family_p": 1.0,
+      "family_bootstrap_95_ci_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

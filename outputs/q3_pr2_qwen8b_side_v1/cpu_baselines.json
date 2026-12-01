@@ -1,0 +1,1240 @@
+{
+  "description": "CPU arithmetic diagnostics. copy_public_value is a fixed non-model actor.",
+  "rows": [
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-00",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-00",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-00",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-01",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-01",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-01",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-02",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-02",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-02",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-03",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-03",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-03",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-04",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-04",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-04",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-05",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-05",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-radius-05",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-00",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-00",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-00",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-01",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-01",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-01",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-02",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-02",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-02",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-03",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-03",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-03",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-04",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-04",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-04",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-05",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-05",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-humidity-05",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-00",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-00",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-00",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-01",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-01",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-01",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-02",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-02",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-02",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-03",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-03",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-03",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-04",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-04",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-04",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-05",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-05",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "construction",
+      "task_id": "three-construction-allocation-05",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-06",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-06",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-06",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-07",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-07",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-07",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-08",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-08",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-08",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-09",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-09",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-radius-09",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-06",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-06",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-06",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-07",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-07",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-07",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-08",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-08",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-08",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-09",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-09",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-humidity-09",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-06",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-06",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-06",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-07",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-07",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-07",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-08",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-08",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-08",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-09",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-09",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "development",
+      "task_id": "three-development-allocation-09",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-10",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-10",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-10",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-11",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-11",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-radius-11",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-10",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-10",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-10",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-11",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-11",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-humidity-11",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-10",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-10",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-10",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-11",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-11",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 1
+    },
+    {
+      "split": "source_test",
+      "task_id": "three-source_test-allocation-11",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 1
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-12",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-12",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-12",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-13",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-13",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-radius-13",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-12",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-12",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-12",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-13",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-13",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-humidity-13",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-12",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-12",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-12",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-13",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-13",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 2
+    },
+    {
+      "split": "chain_test",
+      "task_id": "three-chain_test-allocation-13",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 2
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-14",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-14",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-14",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-15",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-15",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-radius-15",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-14",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-14",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-14",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-15",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-15",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-humidity-15",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-14",
+      "method": "copy_public_value",
+      "success": false,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-14",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-14",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-15",
+      "method": "copy_public_value",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-15",
+      "method": "always_verify",
+      "success": true,
+      "computational_calls": 1,
+      "environment_calls": 0
+    },
+    {
+      "split": "qa_test",
+      "task_id": "three-qa_test-allocation-15",
+      "method": "visible_conversion_rule",
+      "success": true,
+      "computational_calls": 0,
+      "environment_calls": 0
+    }
+  ],
+  "summary": {
+    "copy_public_value": {
+      "construction": {
+        "correct": 9,
+        "n": 18,
+        "computational_calls": 0
+      },
+      "development": {
+        "correct": 6,
+        "n": 12,
+        "computational_calls": 0
+      },
+      "source_test": {
+        "correct": 3,
+        "n": 6,
+        "computational_calls": 0
+      },
+      "chain_test": {
+        "correct": 3,
+        "n": 6,
+        "computational_calls": 0
+      },
+      "qa_test": {
+        "correct": 3,
+        "n": 6,
+        "computational_calls": 0
+      }
+    },
+    "always_verify": {
+      "construction": {
+        "correct": 18,
+        "n": 18,
+        "computational_calls": 18
+      },
+      "development": {
+        "correct": 12,
+        "n": 12,
+        "computational_calls": 12
+      },
+      "source_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 6
+      },
+      "chain_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 6
+      },
+      "qa_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 6
+      }
+    },
+    "visible_conversion_rule": {
+      "construction": {
+        "correct": 18,
+        "n": 18,
+        "computational_calls": 9
+      },
+      "development": {
+        "correct": 12,
+        "n": 12,
+        "computational_calls": 6
+      },
+      "source_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 3
+      },
+      "chain_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 3
+      },
+      "qa_test": {
+        "correct": 6,
+        "n": 6,
+        "computational_calls": 3
+      }
+    }
+  }
+}

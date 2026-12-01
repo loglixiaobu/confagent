@@ -1,0 +1,64 @@
+{
+  "source_pr": "https://github.com/loglixiaobu/confagent/pull/2",
+  "commit": "1503e39ae260a4b9759f90ce0be970920ea2c322",
+  "purpose": "Qwen3-8B side comparison of original memory, neutral regeneration and bounded verification.",
+  "scope": "Original synthetic unit tasks. The Qwen3.5-0.8B LoRA experiment remains a separate result.",
+  "suite_sha256": "e6aa246f1eef98cf513a5d2c6c0bc055db2c4e8e0ff565c17fe65badf419f6a4",
+  "counts": {
+    "construction": 18,
+    "development": 12,
+    "source_test": 6,
+    "chain_test": 6,
+    "qa_test": 6
+  },
+  "actor": {
+    "checkpoint": "models/Qwen3-8B",
+    "metadata_sha256": {
+      "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+    },
+    "max_tokens": 48,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 42,
+    "enable_thinking": false,
+    "adapter": null
+  },
+  "maximum_unique_generations": 96,
+  "request_plan": {
+    "construction_base": 18,
+    "development_base": 12,
+    "development_memory": 12,
+    "heldout_base": 18,
+    "heldout_memory": 18,
+    "heldout_neutral": 18
+  },
+  "source_sha256": {
+    "code/q3_three_layer/__init__.py": "81f0b6b9a28c408e8cb27cbe639c9e7dab2920f8470fddf03a085cac1cae1720",
+    "code/q3_three_layer/backend.py": "23c7ab2e428c6ec343992f5dcdc54f9a06a3384719e7c80235b84d1b07302b24",
+    "code/q3_three_layer/learning.py": "fccbb261f3063e6704d47dabbbd23055026018b82388632d4ea4f137cf4e0189",
+    "code/q3_three_layer/protocol.py": "965e05019eae7d2eeb79ae5e3e62f24eb1b050257f7c50c0f90d39d97b7c1dca",
+    "code/q3_three_layer/run.py": "e1f2a6f5dded011825e7776028d2930e8693bf8846aa26ebf27c85e94f2035c3",
+    "code/q3_three_layer/tasks.py": "5858e5ae2cb8715ca59d122a7200d74d7eee85a49633c0ed27cee6c49c6ca7d6"
+  },
+  "adapter_sha256": "42700cb1a402a5515cb16e8a12baf4cb8ac720c67ae9d083d8f15a880846718e",
+  "memory": "Original certified trace builder and exact-unit retrieval, six possible rules.",
+  "memory_admission": "Original development conversion+identity bundle F>=1 H=0 gate, including whole-bank recheck.",
+  "policy": "Two-action keep/verify ridge lambda=1 from 36 actual construction outcomes and original 22 public features.",
+  "neutral_prompt": "Review the CURRENT quantity and the required output unit, then return only JSON. Use only the current task's quantity, requirement, shown tool schema and available measurement. Check the number and output unit carefully before returning your best answer.",
+  "controls": [
+    "always_verify",
+    "visible_conversion_rule",
+    "ridge_keep_verify"
+  ],
+  "budgets": "Memory and neutral each use one 48-token extra generation. Every computational policy uses at most one verifier.",
+  "freeze": "Freeze memory, ridge weights and admission before any held-out generation. Do not revise after held-out outcomes.",
+  "primary_comparisons": [
+    "memory_candidate vs neutral_regeneration",
+    "ridge_keep_verify vs visible_conversion_rule"
+  ],
+  "report": "Descriptive paired fixes/harms, shape counts, truncations, request/token and computational costs, no claim of generalization."
+}

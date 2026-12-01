@@ -37,7 +37,8 @@ outputs/**/events_binary.jsonl
 .env.*
 
 # Keep portable confidence scores and compact samples, not inference runtime data
-outputs/**/requests.jsonl
+outputs/**/requests*.jsonl
+outputs/**/validation_requests.jsonl
 outputs/**/thermal*.json*
 outputs/**/*.pid
 outputs/**/environment.json
@@ -65,3 +66,8 @@ outputs/**/cpu_validation.log
 !/data/memory_versioned_boundaries_cases.json
 !/data/memory_versioned_provenance_cases.json
 !/data/memory_multislot_cases.json
+!/data/memory_closure_cases.json
+!/data/memory_closure_dev_candidates.json
+!/data/memory_multislot_boundary_cases.json
+!/data/memory_multislot_boundary_cases.md
+!/data/memory_multiturn_evidence_cases.json

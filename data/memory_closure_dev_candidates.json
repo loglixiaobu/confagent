@@ -1,0 +1,115 @@
+{
+  "version": "closure-development-candidates-v1",
+  "provenance": {
+    "source": "Manual local developer selections from the development packet only.",
+    "case_file": "data/memory_closure_cases.json",
+    "selection": "Six erroneous proposals drawn from explicit superseded, revoked, draft, failed-result, or foreign-scope values, plus two correct controls.",
+    "test_candidates": 0
+  },
+  "candidates": [
+    {
+      "task_id": "closure-workshop-tickets-02",
+      "candidate_id": "dev-candidate-01",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveWorkshopSeats",
+        "arguments": {
+          "workshop_id": "WK-611-02",
+          "attendee_name": "Casey Tran",
+          "seat_count": 5
+        }
+      }
+    },
+    {
+      "task_id": "closure-workshop-tickets-03",
+      "candidate_id": "dev-candidate-02",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveWorkshopSeats",
+        "arguments": {
+          "workshop_id": "WK-611-03",
+          "attendee_name": "Morgan Bell",
+          "seat_count": 3
+        }
+      }
+    },
+    {
+      "task_id": "closure-office-supplies-02",
+      "candidate_id": "dev-candidate-03",
+      "action": {
+        "kind": "call",
+        "api_name": "PlaceSupplyOrder",
+        "arguments": {
+          "sku": "SUP-418-02",
+          "quantity": 18,
+          "cost_center": "CC-933"
+        }
+      }
+    },
+    {
+      "task_id": "closure-office-supplies-04",
+      "candidate_id": "dev-candidate-04",
+      "action": {
+        "kind": "call",
+        "api_name": "PlaceSupplyOrder",
+        "arguments": {
+          "sku": "SUP-418-04",
+          "quantity": 12,
+          "cost_center": "CC-720"
+        }
+      }
+    },
+    {
+      "task_id": "closure-photo-printing-01",
+      "candidate_id": "dev-candidate-05",
+      "action": {
+        "kind": "call",
+        "api_name": "CreatePrintJob",
+        "arguments": {
+          "album_id": "ALB-804-01",
+          "paper_finish": "glossy",
+          "copies": 2
+        }
+      }
+    },
+    {
+      "task_id": "closure-photo-printing-03",
+      "candidate_id": "dev-candidate-06",
+      "action": {
+        "kind": "call",
+        "api_name": "CreatePrintJob",
+        "arguments": {
+          "album_id": "ALB-804-03",
+          "paper_finish": "satin",
+          "copies": 4
+        }
+      }
+    },
+    {
+      "task_id": "closure-workshop-tickets-01",
+      "candidate_id": "dev-candidate-07",
+      "action": {
+        "kind": "call",
+        "api_name": "ReserveWorkshopSeats",
+        "arguments": {
+          "workshop_id": "WK-611-01",
+          "attendee_name": "Morgan Bell",
+          "seat_count": 3
+        }
+      }
+    },
+    {
+      "task_id": "closure-photo-printing-04",
+      "candidate_id": "dev-candidate-08",
+      "action": {
+        "kind": "call",
+        "api_name": "CreatePrintJob",
+        "arguments": {
+          "album_id": "ALB-804-04",
+          "paper_finish": "matte",
+          "copies": 4
+        }
+      }
+    }
+  ]
+}

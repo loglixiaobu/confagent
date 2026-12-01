@@ -1,0 +1,283 @@
+{
+  "status": "completed",
+  "scope": "Qwen3-4B 读取同一组题的文字记录。字段值按类型保留字面量，模型分别生成下一动作和逐段抽取 JSON。原有结构化记录用作参考。",
+  "arms": {
+    "A": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 6,
+      "first_unsupported": 6,
+      "final_unsupported": 6,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0,
+      "correct_calls": 6,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 0,
+      "changed": 0,
+      "guard_status": {
+        "unchecked": 12
+      },
+      "requests": 12,
+      "prompt_tokens": 11673,
+      "completion_tokens": 680,
+      "total_tokens": 12353
+    },
+    "N": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 1,
+      "first_unsupported": 6,
+      "final_unsupported": 5,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 5,
+      "correct_calls": 1,
+      "correct_clarifications": 0,
+      "unnecessary_clarifications": 2,
+      "changed": 9,
+      "guard_status": {
+        "pass": 3,
+        "repair": 4,
+        "clarify": 4,
+        "blocked_wrong_tool": 1
+      },
+      "requests": 12,
+      "prompt_tokens": 11673,
+      "completion_tokens": 680,
+      "total_tokens": 12353
+    },
+    "V": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 8,
+      "first_unsupported": 6,
+      "final_unsupported": 0,
+      "wrong_to_correct": 3,
+      "correct_to_wrong": 1,
+      "correct_calls": 5,
+      "correct_clarifications": 3,
+      "unnecessary_clarifications": 2,
+      "changed": 7,
+      "guard_status": {
+        "pass": 4,
+        "clarify": 7,
+        "allowed_lookup": 1
+      },
+      "requests": 12,
+      "prompt_tokens": 11673,
+      "completion_tokens": 680,
+      "total_tokens": 12353
+    },
+    "S": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 12,
+      "first_unsupported": 6,
+      "final_unsupported": 0,
+      "wrong_to_correct": 6,
+      "correct_to_wrong": 0,
+      "correct_calls": 7,
+      "correct_clarifications": 5,
+      "unnecessary_clarifications": 0,
+      "changed": 6,
+      "guard_status": {
+        "pass": 5,
+        "repair": 1,
+        "clarify": 5,
+        "allowed_lookup": 1
+      },
+      "requests": 12,
+      "prompt_tokens": 11673,
+      "completion_tokens": 680,
+      "total_tokens": 12353
+    }
+  },
+  "paired": {
+    "V_vs_A": {
+      "n": 12,
+      "wins": 3,
+      "losses": 1,
+      "ties": 8,
+      "difference_pp": 16.666666666666668,
+      "two_sided_exact_p": 0.625
+    },
+    "V_vs_N": {
+      "n": 12,
+      "wins": 7,
+      "losses": 0,
+      "ties": 5,
+      "difference_pp": 58.333333333333336,
+      "two_sided_exact_p": 0.015625
+    },
+    "S_vs_V": {
+      "n": 12,
+      "wins": 4,
+      "losses": 0,
+      "ties": 8,
+      "difference_pp": 33.333333333333336,
+      "two_sided_exact_p": 0.125
+    }
+  },
+  "evidence": {
+    "N": {
+      "expected": 30,
+      "selected": 24,
+      "value_correct": 15,
+      "value_and_source_correct": 15,
+      "unavailable_but_selected": 4
+    },
+    "V": {
+      "expected": 30,
+      "selected": 20,
+      "value_correct": 20,
+      "value_and_source_correct": 20,
+      "unavailable_but_selected": 0
+    }
+  },
+  "stress": {
+    "drop_25": {
+      "N": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 1,
+        "first_unsupported": 6,
+        "final_unsupported": 4,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 5,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 3,
+        "changed": 10,
+        "guard_status": {
+          "pass": 2,
+          "repair": 3,
+          "clarify": 6,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      },
+      "V": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 4,
+        "first_unsupported": 6,
+        "final_unsupported": 0,
+        "wrong_to_correct": 2,
+        "correct_to_wrong": 4,
+        "correct_calls": 2,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 4,
+        "changed": 10,
+        "guard_status": {
+          "pass": 2,
+          "clarify": 9,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      }
+    },
+    "drop_50": {
+      "N": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 0,
+        "first_unsupported": 6,
+        "final_unsupported": 4,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 6,
+        "correct_calls": 0,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 4,
+        "changed": 12,
+        "guard_status": {
+          "repair": 4,
+          "clarify": 7,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      },
+      "V": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 0,
+        "first_unsupported": 6,
+        "final_unsupported": 0,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 6,
+        "correct_calls": 0,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 6,
+        "changed": 12,
+        "guard_status": {
+          "clarify": 11,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      }
+    },
+    "alter_25": {
+      "N": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 1,
+        "first_unsupported": 6,
+        "final_unsupported": 6,
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 5,
+        "correct_calls": 1,
+        "correct_clarifications": 0,
+        "unnecessary_clarifications": 2,
+        "changed": 10,
+        "guard_status": {
+          "pass": 2,
+          "repair": 5,
+          "clarify": 4,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      },
+      "V": {
+        "n": 12,
+        "first_correct": 6,
+        "final_correct": 4,
+        "first_unsupported": 6,
+        "final_unsupported": 0,
+        "wrong_to_correct": 2,
+        "correct_to_wrong": 4,
+        "correct_calls": 2,
+        "correct_clarifications": 2,
+        "unnecessary_clarifications": 4,
+        "changed": 10,
+        "guard_status": {
+          "pass": 2,
+          "clarify": 9,
+          "blocked_wrong_tool": 1
+        },
+        "requests": 12,
+        "prompt_tokens": 11673,
+        "completion_tokens": 680,
+        "total_tokens": 12353
+      }
+    }
+  },
+  "extraction_status": {
+    "ok": 12
+  },
+  "extraction_requests": 12,
+  "extraction_total_tokens": 7635,
+  "extraction_tokens_if_gated_on_calls": 7635
+}

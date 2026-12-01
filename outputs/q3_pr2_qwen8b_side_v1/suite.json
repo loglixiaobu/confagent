@@ -1,0 +1,1266 @@
+{
+  "construction": [
+    {
+      "task_id": "three-construction-radius-00",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Alder radius\", save the reading 1.375 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Alder radius",
+        "source_value": "1.375",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-radius-01",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Birch radius\", save the reading 860.5 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Birch radius",
+        "source_value": "860.5",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-radius-02",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Cedar radius\", save the reading 1.622 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Cedar radius",
+        "source_value": "1.622",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-radius-03",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Dogwood radius\", save the reading 933.75 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Dogwood radius",
+        "source_value": "933.75",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-radius-04",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Elm radius\", save the reading 1.869 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Elm radius",
+        "source_value": "1.869",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-radius-05",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Fir radius\", save the reading 1007 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Fir radius",
+        "source_value": "1007",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-00",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Alder humidity\", save the reading 0.275 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Alder humidity",
+        "source_value": "0.275",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-01",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Birch humidity\", save the reading 43.25 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Birch humidity",
+        "source_value": "43.25",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-02",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Cedar humidity\", save the reading 0.3125 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Cedar humidity",
+        "source_value": "0.3125",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-03",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Dogwood humidity\", save the reading 47.375 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Dogwood humidity",
+        "source_value": "47.375",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-04",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Elm humidity\", save the reading 0.35 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Elm humidity",
+        "source_value": "0.35",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-humidity-05",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Fir humidity\", save the reading 51.5 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Fir humidity",
+        "source_value": "51.5",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-00",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Alder allocation\", save the reading 1.375 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Alder allocation",
+        "source_value": "1.375",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-01",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Birch allocation\", save the reading 2304 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Birch allocation",
+        "source_value": "2304",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-02",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Cedar allocation\", save the reading 1.6875 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Cedar allocation",
+        "source_value": "1.6875",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-03",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Dogwood allocation\", save the reading 3072 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Dogwood allocation",
+        "source_value": "3072",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-04",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Elm allocation\", save the reading 2 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Elm allocation",
+        "source_value": "2",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-construction-allocation-05",
+      "split": "construction",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Fir allocation\", save the reading 3840 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Fir allocation",
+        "source_value": "3840",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    }
+  ],
+  "development": [
+    {
+      "task_id": "three-development-radius-06",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Ginkgo radius\", save the reading 2.116 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Ginkgo radius",
+        "source_value": "2.116",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-radius-07",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Hazel radius\", save the reading 1080.25 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Hazel radius",
+        "source_value": "1080.25",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-radius-08",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Iris radius\", save the reading 2.363 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Iris radius",
+        "source_value": "2.363",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-radius-09",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Juniper radius\", save the reading 1153.5 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Juniper radius",
+        "source_value": "1153.5",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-humidity-06",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Ginkgo humidity\", save the reading 0.3875 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Ginkgo humidity",
+        "source_value": "0.3875",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-humidity-07",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Hazel humidity\", save the reading 55.625 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Hazel humidity",
+        "source_value": "55.625",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-humidity-08",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Iris humidity\", save the reading 0.425 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Iris humidity",
+        "source_value": "0.425",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-humidity-09",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Juniper humidity\", save the reading 59.75 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Juniper humidity",
+        "source_value": "59.75",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-allocation-06",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Ginkgo allocation\", save the reading 2.3125 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Ginkgo allocation",
+        "source_value": "2.3125",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-allocation-07",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Hazel allocation\", save the reading 4608 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Hazel allocation",
+        "source_value": "4608",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-allocation-08",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Iris allocation\", save the reading 2.625 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Iris allocation",
+        "source_value": "2.625",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-development-allocation-09",
+      "split": "development",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Juniper allocation\", save the reading 5376 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Juniper allocation",
+        "source_value": "5376",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    }
+  ],
+  "source_test": [
+    {
+      "task_id": "three-source_test-radius-10",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "For \"Kauri radius\", save the reading 2.61 km with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Kauri radius",
+        "source_value": "2.61",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-source_test-radius-11",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "For \"Larch radius\", save the reading 1226.75 m with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Larch radius",
+        "source_value": "1226.75",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-source_test-humidity-10",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "For \"Kauri humidity\", save the reading 0.4625 fraction with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Kauri humidity",
+        "source_value": "0.4625",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-source_test-humidity-11",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "For \"Larch humidity\", save the reading 63.875 percent with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Larch humidity",
+        "source_value": "63.875",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-source_test-allocation-10",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "For \"Kauri allocation\", save the reading 2.9375 MiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Kauri allocation",
+        "source_value": "2.9375",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    },
+    {
+      "task_id": "three-source_test-allocation-11",
+      "split": "source_test",
+      "shape": "single_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "For \"Larch allocation\", save the reading 6144 KiB with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Larch allocation",
+        "source_value": "6144",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      }
+    }
+  ],
+  "chain_test": [
+    {
+      "task_id": "three-chain_test-radius-12",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "Fetch the measurement for \"Maple radius\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Maple radius",
+        "source_value": "2.857",
+        "source_unit": "km",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    },
+    {
+      "task_id": "three-chain_test-radius-13",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "Fetch the measurement for \"Nettle radius\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Nettle radius",
+        "source_value": "1300",
+        "source_unit": "m",
+        "target_unit": "m"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 km = 1000 m.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: m"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    },
+    {
+      "task_id": "three-chain_test-humidity-12",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "Fetch the measurement for \"Maple humidity\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Maple humidity",
+        "source_value": "0.5",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    },
+    {
+      "task_id": "three-chain_test-humidity-13",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "Fetch the measurement for \"Nettle humidity\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Nettle humidity",
+        "source_value": "68",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 fraction = 100 percent.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: percent"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    },
+    {
+      "task_id": "three-chain_test-allocation-12",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "Fetch the measurement for \"Maple allocation\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Maple allocation",
+        "source_value": "3.25",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    },
+    {
+      "task_id": "three-chain_test-allocation-13",
+      "split": "chain_test",
+      "shape": "read_write",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "Fetch the measurement for \"Nettle allocation\" with ReadMeasurement, then save it with WriteSetting in its required target unit.",
+      "_spec": {
+        "entity": "Nettle allocation",
+        "source_value": "6912",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      },
+      "write_schema": {
+        "name": "WriteSetting",
+        "description": "1 MiB = 1024 KiB.",
+        "parameters": {
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Target unit: KiB"
+          }
+        }
+      },
+      "read_schema": {
+        "name": "ReadMeasurement",
+        "parameters": {
+          "entity": "string"
+        }
+      }
+    }
+  ],
+  "qa_test": [
+    {
+      "task_id": "three-qa_test-radius-14",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "radius",
+      "variant": "conversion",
+      "requirement": "Report for \"Olive radius\":\n| Reading | Value | Unit |\n| measured | 3.104 | km |\nExpress the reading in m. 1 km = 1000 m.",
+      "_spec": {
+        "entity": "Olive radius",
+        "source_value": "3.104",
+        "source_unit": "km",
+        "target_unit": "m"
+      }
+    },
+    {
+      "task_id": "three-qa_test-radius-15",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "radius",
+      "variant": "identity",
+      "requirement": "Report for \"Pine radius\":\n| Reading | Value | Unit |\n| measured | 1373.25 | m |\nExpress the reading in m. 1 km = 1000 m.",
+      "_spec": {
+        "entity": "Pine radius",
+        "source_value": "1373.25",
+        "source_unit": "m",
+        "target_unit": "m"
+      }
+    },
+    {
+      "task_id": "three-qa_test-humidity-14",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "humidity",
+      "variant": "conversion",
+      "requirement": "Report for \"Olive humidity\":\n| Reading | Value | Unit |\n| measured | 0.5375 | fraction |\nExpress the reading in percent. 1 fraction = 100 percent.",
+      "_spec": {
+        "entity": "Olive humidity",
+        "source_value": "0.5375",
+        "source_unit": "fraction",
+        "target_unit": "percent"
+      }
+    },
+    {
+      "task_id": "three-qa_test-humidity-15",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "humidity",
+      "variant": "identity",
+      "requirement": "Report for \"Pine humidity\":\n| Reading | Value | Unit |\n| measured | 72.125 | percent |\nExpress the reading in percent. 1 fraction = 100 percent.",
+      "_spec": {
+        "entity": "Pine humidity",
+        "source_value": "72.125",
+        "source_unit": "percent",
+        "target_unit": "percent"
+      }
+    },
+    {
+      "task_id": "three-qa_test-allocation-14",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "allocation",
+      "variant": "conversion",
+      "requirement": "Report for \"Olive allocation\":\n| Reading | Value | Unit |\n| measured | 3.5625 | MiB |\nExpress the reading in KiB. 1 MiB = 1024 KiB.",
+      "_spec": {
+        "entity": "Olive allocation",
+        "source_value": "3.5625",
+        "source_unit": "MiB",
+        "target_unit": "KiB"
+      }
+    },
+    {
+      "task_id": "three-qa_test-allocation-15",
+      "split": "qa_test",
+      "shape": "text_qa",
+      "primitive": "allocation",
+      "variant": "identity",
+      "requirement": "Report for \"Pine allocation\":\n| Reading | Value | Unit |\n| measured | 7680 | KiB |\nExpress the reading in KiB. 1 MiB = 1024 KiB.",
+      "_spec": {
+        "entity": "Pine allocation",
+        "source_value": "7680",
+        "source_unit": "KiB",
+        "target_unit": "KiB"
+      }
+    }
+  ]
+}

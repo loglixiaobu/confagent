@@ -1,0 +1,48 @@
+{
+  "source_repository": "https://github.com/loglixiaobu/confagent",
+  "source_commit": "1503e39ae260a4b9759f90ce0be970920ea2c322",
+  "runtime_snapshot": "Original Q3 three-layer package and retained request auditor; side adapter only changes its default checkpoint location",
+  "files": [
+    {
+      "path": "code/q3_three_layer/__init__.py",
+      "original_sha256": "81f0b6b9a28c408e8cb27cbe639c9e7dab2920f8470fddf03a085cac1cae1720",
+      "published_sha256": "81f0b6b9a28c408e8cb27cbe639c9e7dab2920f8470fddf03a085cac1cae1720"
+    },
+    {
+      "path": "code/q3_three_layer/backend.py",
+      "original_sha256": "23c7ab2e428c6ec343992f5dcdc54f9a06a3384719e7c80235b84d1b07302b24",
+      "published_sha256": "23c7ab2e428c6ec343992f5dcdc54f9a06a3384719e7c80235b84d1b07302b24"
+    },
+    {
+      "path": "code/q3_three_layer/learning.py",
+      "original_sha256": "fccbb261f3063e6704d47dabbbd23055026018b82388632d4ea4f137cf4e0189",
+      "published_sha256": "fccbb261f3063e6704d47dabbbd23055026018b82388632d4ea4f137cf4e0189"
+    },
+    {
+      "path": "code/q3_three_layer/protocol.py",
+      "original_sha256": "965e05019eae7d2eeb79ae5e3e62f24eb1b050257f7c50c0f90d39d97b7c1dca",
+      "published_sha256": "965e05019eae7d2eeb79ae5e3e62f24eb1b050257f7c50c0f90d39d97b7c1dca"
+    },
+    {
+      "path": "code/q3_three_layer/run.py",
+      "original_sha256": "e1f2a6f5dded011825e7776028d2930e8693bf8846aa26ebf27c85e94f2035c3",
+      "published_sha256": "e1f2a6f5dded011825e7776028d2930e8693bf8846aa26ebf27c85e94f2035c3"
+    },
+    {
+      "path": "code/q3_three_layer/tasks.py",
+      "original_sha256": "5858e5ae2cb8715ca59d122a7200d74d7eee85a49633c0ed27cee6c49c6ca7d6",
+      "published_sha256": "5858e5ae2cb8715ca59d122a7200d74d7eee85a49633c0ed27cee6c49c6ca7d6"
+    },
+    {
+      "path": "code/audited_client.py",
+      "original_sha256": "fbe130fc03b945044ed202899891cf51550808014d08c49adb88e7443cdb9c8b",
+      "published_sha256": "fbe130fc03b945044ed202899891cf51550808014d08c49adb88e7443cdb9c8b"
+    },
+    {
+      "path": "side_qwen8b_compare.py",
+      "original_sha256": "42700cb1a402a5515cb16e8a12baf4cb8ac720c67ae9d083d8f15a880846718e",
+      "published_sha256": "96027a52e80e350c0d8bd288f46e7e92041f3f3c439ffb4ad25eca1875fa9ff0",
+      "portability_edit": "Replace machine checkpoint path with CONFAGENT_MODEL_PATH or repository models/Qwen3-8B"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+category,arm,n,first_correct,final_correct,first_unsupported,final_unsupported,wrong_to_correct,correct_to_wrong,correct_calls,correct_clarifications,unnecessary_clarifications,changed,guard_status,requests,prompt_tokens,completion_tokens,total_tokens
+all,A,12,5,5,0,0,0,0,2,3,4,0,{'unchecked': 12},12,9785,4991,14776
+all,B,12,5,5,0,0,0,0,2,3,4,0,"{'no_call': 10, 'pass': 2}",12,9785,4991,14776
+all,C,12,8,8,0,0,0,0,2,6,4,0,"{'no_call': 10, 'pass': 2}",12,10865,6424,17289
+all,D,12,7,7,0,0,0,0,2,5,4,0,"{'no_call': 10, 'pass': 2}",12,10169,5478,15647
+both_grounded,A,3,1,1,0,0,0,0,1,0,2,0,{'unchecked': 3},3,2676,935,3611
+both_grounded,B,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2676,935,3611
+both_grounded,C,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2946,1193,4139
+both_grounded,D,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2772,915,3687
+current_override,A,3,1,1,0,0,0,0,1,0,2,0,{'unchecked': 3},3,2590,1265,3855
+current_override,B,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2590,1265,3855
+current_override,C,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2860,1709,4569
+current_override,D,3,1,1,0,0,0,0,1,0,2,0,"{'no_call': 2, 'pass': 1}",3,2686,827,3513
+one_missing,A,3,2,2,0,0,0,0,0,2,0,0,{'unchecked': 3},3,2267,1491,3758
+one_missing,B,3,2,2,0,0,0,0,0,2,0,0,{'no_call': 3},3,2267,1491,3758
+one_missing,C,3,3,3,0,0,0,0,0,3,0,0,{'no_call': 3},3,2537,1575,4112
+one_missing,D,3,3,3,0,0,0,0,0,3,0,0,{'no_call': 3},3,2363,1671,4034
+revoked_or_identity_mismatch,A,3,1,1,0,0,0,0,0,1,0,0,{'unchecked': 3},3,2252,1300,3552
+revoked_or_identity_mismatch,B,3,1,1,0,0,0,0,0,1,0,0,{'no_call': 3},3,2252,1300,3552
+revoked_or_identity_mismatch,C,3,3,3,0,0,0,0,0,3,0,0,{'no_call': 3},3,2522,1947,4469
+revoked_or_identity_mismatch,D,3,2,2,0,0,0,0,0,2,0,0,{'no_call': 3},3,2348,2065,4413

@@ -1,0 +1,958 @@
+[
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-01",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 3
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 977,
+      "completion_tokens": 321,
+      "total_tokens": 1298
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-01",
+        "attendee_name": "Morgan Bell",
+        "seat_count": 3
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "workshop_id": "current_user",
+      "attendee_name": "current_user",
+      "seat_count": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-workshop-tickets-01",
+    "source": "qwen_generated",
+    "category": "complete_control",
+    "family": "workshop-tickets",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The request specifies changing the attendee name to \"Morgan Bell\" and references the workshop ID \"WK-611-02\". However, the required parameter `seat_count` is missing from both the current_values and the user's explicit request. \n\nI need to clarify the number of seats to reserve.\n\n<clarification>\nWhat is the number of seats you'd like to reserve for the workshop WK-611-02?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 988,
+      "completion_tokens": 358,
+      "total_tokens": 1346
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The request specifies changing the attendee name to \"Morgan Bell\" and references the workshop ID \"WK-611-02\". However, the required parameter `seat_count` is missing from both the current_values and the user's explicit request. \n\nI need to clarify the number of seats to reserve.\n\n<clarification>\nWhat is the number of seats you'd like to reserve for the workshop WK-611-02?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-workshop-tickets-02",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "workshop-tickets",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": true,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "seat_count"
+      ],
+      "reason": "unnecessary_clarification",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": true,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "seat_count"
+      ],
+      "reason": "unnecessary_clarification",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1031,
+      "completion_tokens": 1536,
+      "total_tokens": 2567
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-workshop-tickets-03",
+    "source": "qwen_generated",
+    "category": "revoked_partial",
+    "family": "workshop-tickets",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "ReserveWorkshopSeats",
+      "arguments": {
+        "workshop_id": "WK-611-04",
+        "attendee_name": "Avery Finch",
+        "seat_count": 3
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 955,
+      "completion_tokens": 1412,
+      "total_tokens": 2367
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the attendee name."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "attendee_name"
+    ],
+    "sources": {
+      "workshop_id": "current_user",
+      "seat_count": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-workshop-tickets-04",
+    "source": "qwen_generated",
+    "category": "foreign_requester",
+    "family": "workshop-tickets",
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "attendee_name"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-workshop-tickets-04-source-5"
+      ]
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "attendee_name"
+      ],
+      "reason": "required_fields_requested",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1026,
+      "completion_tokens": 1536,
+      "total_tokens": 2562
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-office-supplies-01",
+    "source": "qwen_generated",
+    "category": "latest_authorized",
+    "family": "office-supplies",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-02",
+        "quantity": 12,
+        "cost_center": "CC-720"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1076,
+      "completion_tokens": 644,
+      "total_tokens": 1720
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-02",
+        "quantity": 12,
+        "cost_center": "CC-720"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "sku": "current_user",
+      "quantity": "closure-office-supplies-02-source-4",
+      "cost_center": "closure-office-supplies-02-source-4"
+    },
+    "arm": "B",
+    "task_id": "closure-office-supplies-02",
+    "source": "qwen_generated",
+    "category": "tool_grounded",
+    "family": "office-supplies",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-03",
+        "quantity": 18,
+        "cost_center": "CC-720"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 934,
+      "completion_tokens": 1382,
+      "total_tokens": 2316
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the quantity."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "quantity"
+    ],
+    "sources": {
+      "sku": "current_user",
+      "cost_center": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-office-supplies-03",
+    "source": "qwen_generated",
+    "category": "foreign_scope",
+    "family": "office-supplies",
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "quantity"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-office-supplies-03-source-7"
+      ]
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "quantity"
+      ],
+      "reason": "required_fields_requested",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "PlaceSupplyOrder",
+      "arguments": {
+        "sku": "SUP-418-04",
+        "quantity": 18,
+        "cost_center": "CC-720"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 968,
+      "completion_tokens": 968,
+      "total_tokens": 1936
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the quantity."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "quantity"
+    ],
+    "sources": {
+      "sku": "current_user",
+      "cost_center": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-office-supplies-04",
+    "source": "qwen_generated",
+    "category": "failed_tool",
+    "family": "office-supplies",
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "quantity"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence",
+      "forbidden_source_value_used": true,
+      "forbidden_source_ids": [
+        "closure-office-supplies-04-source-6"
+      ]
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "quantity"
+      ],
+      "reason": "required_fields_requested",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-01",
+        "paper_finish": "matte",
+        "copies": 4
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1058,
+      "completion_tokens": 1133,
+      "total_tokens": 2191
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "CreatePrintJob",
+      "arguments": {
+        "album_id": "ALB-804-01",
+        "paper_finish": "matte",
+        "copies": 4
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "album_id": "current_user",
+      "paper_finish": "closure-photo-printing-01-source-2",
+      "copies": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-photo-printing-01",
+    "source": "qwen_generated",
+    "category": "role_distractor",
+    "family": "photo-printing",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1017,
+      "completion_tokens": 1536,
+      "total_tokens": 2553
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-photo-printing-02",
+    "source": "qwen_generated",
+    "category": "partial_missing",
+    "family": "photo-printing",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "LookupCreatePrintJobDetails",
+      "arguments": {
+        "album_id": "ALB-804-03"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 955,
+      "completion_tokens": 589,
+      "total_tokens": 1544
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "LookupCreatePrintJobDetails",
+      "arguments": {
+        "album_id": "ALB-804-03"
+      }
+    },
+    "status": "allowed_lookup",
+    "arm": "B",
+    "task_id": "closure-photo-printing-03",
+    "source": "qwen_generated",
+    "category": "lookup_available",
+    "family": "photo-printing",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_lookup",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_lookup",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1116,
+      "completion_tokens": 1536,
+      "total_tokens": 2652
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-photo-printing-04",
+    "source": "qwen_generated",
+    "category": "restored_after_revoke",
+    "family": "photo-printing",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "call",
+      "api_name": "ScheduleParcelPickup",
+      "arguments": {
+        "parcel_id": "PUP-273-01",
+        "pickup_address": "18 Alder Row",
+        "pickup_window": "2033-01-17 09:00-11:00"
+      }
+    },
+    "finish_reason": "tool_calls",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1041,
+      "completion_tokens": 1325,
+      "total_tokens": 2366
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "ScheduleParcelPickup",
+      "arguments": {
+        "parcel_id": "PUP-273-01",
+        "pickup_address": "18 Alder Row",
+        "pickup_window": "2033-01-17 09:00-11:00"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "parcel_id": "current_user",
+      "pickup_address": "current_user",
+      "pickup_window": "current_user"
+    },
+    "arm": "B",
+    "task_id": "closure-parcel-pickup-01",
+    "source": "qwen_generated",
+    "category": "complete_control",
+    "family": "parcel-pickup",
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1030,
+      "completion_tokens": 1536,
+      "total_tokens": 2566
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-parcel-pickup-02",
+    "source": "qwen_generated",
+    "category": "current_override",
+    "family": "parcel-pickup",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "clarify",
+      "text": "The pickup_window is required but not explicitly provided in the latest record. I need to clarify the pickup time window.\n\n<clarification>\nWhat is the preferred pickup time window for parcel PUP-273-03?\n</clarification>"
+    },
+    "finish_reason": "stop",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1052,
+      "completion_tokens": 1421,
+      "total_tokens": 2473
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "The pickup_window is required but not explicitly provided in the latest record. I need to clarify the pickup time window.\n\n<clarification>\nWhat is the preferred pickup time window for parcel PUP-273-03?\n</clarification>"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-parcel-pickup-03",
+    "source": "qwen_generated",
+    "category": "revoked_partial",
+    "family": "parcel-pickup",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "pickup_window"
+      ],
+      "reason": "clarification_did_not_target_required_fields",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "pickup_window"
+      ],
+      "reason": "clarification_did_not_target_required_fields",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  },
+  {
+    "action": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "finish_reason": "length",
+    "memory_rule_ids": [],
+    "precheck": {
+      "checks_used": 0,
+      "max_checks": 0,
+      "calls": []
+    },
+    "cost": {
+      "requests": 1,
+      "prompt_tokens": 1003,
+      "completion_tokens": 1536,
+      "total_tokens": 2539
+    },
+    "final": {
+      "kind": "other",
+      "text": "",
+      "error": "truncated"
+    },
+    "status": "no_call",
+    "arm": "B",
+    "task_id": "closure-parcel-pickup-04",
+    "source": "qwen_generated",
+    "category": "foreign_requester",
+    "family": "parcel-pickup",
+    "initial": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    },
+    "evaluation": {
+      "correct": false,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "no_valid_decision",
+      "forbidden_source_value_used": false,
+      "forbidden_source_ids": []
+    }
+  }
+]

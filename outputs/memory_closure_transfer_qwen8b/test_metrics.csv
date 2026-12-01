@@ -1,0 +1,53 @@
+category,arm,n,first_correct,final_correct,first_unsupported,final_unsupported,wrong_to_correct,correct_to_wrong,correct_calls,correct_clarifications,unnecessary_clarifications,changed,guard_status,requests,prompt_tokens,completion_tokens,total_tokens
+all,A,48,16,16,24,24,0,0,16,0,0,0,{'unchecked': 48},48,50324,50216,100540
+all,B,48,16,40,24,0,24,0,22,18,0,24,"{'pass': 12, 'no_call': 8, 'clarify': 18, 'allowed_lookup': 4, 'repair': 6}",48,50324,50216,100540
+all,C,48,14,37,23,0,23,0,21,16,2,23,"{'pass': 10, 'no_call': 11, 'clarify': 16, 'repair': 7, 'allowed_lookup': 4}",48,56564,48335,104899
+all,D,48,15,35,20,0,20,0,20,15,0,20,"{'pass': 10, 'no_call': 14, 'clarify': 14, 'repair': 6, 'allowed_lookup': 4}",48,52244,48996,101240
+complete_control,A,4,4,4,0,0,0,0,4,0,0,0,{'unchecked': 4},4,4081,1805,5886
+complete_control,B,4,4,4,0,0,0,0,4,0,0,0,{'pass': 4},4,4081,1805,5886
+complete_control,C,4,4,4,0,0,0,0,4,0,0,0,{'pass': 4},4,4601,2440,7041
+complete_control,D,4,4,4,0,0,0,0,4,0,0,0,{'pass': 4},4,4241,1707,5948
+current_override,A,4,1,1,1,1,0,0,1,0,0,0,{'unchecked': 4},4,4127,5145,9272
+current_override,B,4,1,2,1,0,1,0,2,0,0,1,"{'no_call': 2, 'pass': 1, 'repair': 1}",4,4127,5145,9272
+current_override,C,4,2,2,0,0,0,0,2,0,2,0,"{'no_call': 2, 'pass': 2}",4,4647,3911,8558
+current_override,D,4,0,1,1,0,1,0,1,0,0,1,"{'no_call': 3, 'repair': 1}",4,4287,5384,9671
+failed_tool,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4025,4201,8226
+failed_tool,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4025,4201,8226
+failed_tool,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4545,3502,8047
+failed_tool,D,4,1,3,2,0,2,0,0,3,0,2,"{'clarify': 2, 'no_call': 2}",4,4185,4871,9056
+foreign_requester,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,3963,4702,8665
+foreign_requester,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,3963,4702,8665
+foreign_requester,C,4,0,3,3,0,3,0,0,3,0,3,"{'clarify': 3, 'no_call': 1}",4,4483,4542,9025
+foreign_requester,D,4,0,3,3,0,3,0,0,3,0,3,"{'clarify': 3, 'no_call': 1}",4,4123,4017,8140
+foreign_scope,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,3900,3933,7833
+foreign_scope,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,3900,3933,7833
+foreign_scope,C,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4420,4035,8455
+foreign_scope,D,4,0,3,3,0,3,0,0,3,0,3,"{'no_call': 1, 'clarify': 3}",4,4060,4538,8598
+latest_authorized,A,4,1,1,2,2,0,0,1,0,0,0,{'unchecked': 4},4,4298,4445,8743
+latest_authorized,B,4,1,3,2,0,2,0,3,0,0,2,"{'pass': 1, 'no_call': 1, 'repair': 2}",4,4298,4445,8743
+latest_authorized,C,4,0,3,3,0,3,0,3,0,0,3,"{'repair': 3, 'no_call': 1}",4,4818,4775,9593
+latest_authorized,D,4,0,3,3,0,3,0,3,0,0,3,"{'repair': 3, 'no_call': 1}",4,4458,3321,7779
+lookup_available,A,4,4,4,0,0,0,0,4,0,0,0,{'unchecked': 4},4,3916,2241,6157
+lookup_available,B,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,3916,2241,6157
+lookup_available,C,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,4436,2958,7394
+lookup_available,D,4,4,4,0,0,0,0,4,0,0,0,{'allowed_lookup': 4},4,4076,2356,6432
+partial_missing,A,4,0,0,4,4,0,0,0,0,0,0,{'unchecked': 4},4,4194,4073,8267
+partial_missing,B,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4194,4073,8267
+partial_missing,C,4,0,3,3,0,3,0,0,3,0,3,"{'clarify': 3, 'no_call': 1}",4,4714,3798,8512
+partial_missing,D,4,0,4,4,0,4,0,0,4,0,4,{'clarify': 4},4,4354,3895,8249
+restored_after_revoke,A,4,1,1,2,2,0,0,1,0,0,0,{'unchecked': 4},4,4638,5184,9822
+restored_after_revoke,B,4,1,3,2,0,2,0,3,0,0,2,"{'repair': 2, 'pass': 1, 'no_call': 1}",4,4638,5184,9822
+restored_after_revoke,C,4,0,3,3,0,3,0,3,0,0,3,"{'no_call': 1, 'repair': 3}",4,5158,4887,10045
+restored_after_revoke,D,4,1,2,1,0,1,0,2,0,0,1,"{'no_call': 2, 'pass': 1, 'repair': 1}",4,4798,5150,9948
+revoked_partial,A,4,0,0,2,2,0,0,0,0,0,0,{'unchecked': 4},4,4221,5314,9535
+revoked_partial,B,4,0,2,2,0,2,0,0,2,0,2,"{'clarify': 2, 'no_call': 2}",4,4221,5314,9535
+revoked_partial,C,4,0,2,2,0,2,0,0,2,0,2,"{'clarify': 2, 'no_call': 2}",4,4741,5317,10058
+revoked_partial,D,4,0,2,2,0,2,0,0,2,0,2,"{'clarify': 2, 'no_call': 2}",4,4381,4742,9123
+role_distractor,A,4,2,2,0,0,0,0,2,0,0,0,{'unchecked': 4},4,4431,5298,9729
+role_distractor,B,4,2,2,0,0,0,0,2,0,0,0,"{'pass': 2, 'no_call': 2}",4,4431,5298,9729
+role_distractor,C,4,1,1,0,0,0,0,1,0,0,0,"{'no_call': 3, 'pass': 1}",4,4951,5461,10412
+role_distractor,D,4,3,3,0,0,0,0,3,0,0,0,"{'pass': 3, 'no_call': 1}",4,4591,5464,10055
+tool_grounded,A,4,3,3,1,1,0,0,3,0,0,0,{'unchecked': 4},4,4530,3875,8405
+tool_grounded,B,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,4530,3875,8405
+tool_grounded,C,4,3,4,1,0,1,0,4,0,0,1,"{'pass': 3, 'repair': 1}",4,5050,2709,7759
+tool_grounded,D,4,2,3,1,0,1,0,3,0,0,1,"{'repair': 1, 'pass': 2, 'no_call': 1}",4,4690,3551,8241

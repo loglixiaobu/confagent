@@ -1,0 +1,718 @@
+[
+  {
+    "task_id": "q2-boundary-estuary-document-next",
+    "source": "handwritten",
+    "candidate_id": "correct",
+    "action": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "https://archive.example.test/estuary-restoration-notes.txt",
+        "question": "Which three monitoring indicators are recommended?"
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "https://archive.example.test/estuary-restoration-notes.txt",
+        "question": "Which three monitoring indicators are recommended?"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "url": "q2-boundary-estuary-document-url-record",
+      "question": "q2-boundary-estuary-document-question-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-estuary-document-next",
+    "source": "handwritten",
+    "candidate_id": "swapped_fields",
+    "action": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "Which three monitoring indicators are recommended?",
+        "question": "https://archive.example.test/estuary-restoration-notes.txt"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "question",
+        "url"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "DocumentQA",
+      "arguments": {
+        "url": "https://archive.example.test/estuary-restoration-notes.txt",
+        "question": "Which three monitoring indicators are recommended?"
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "url",
+      "question"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "url": "q2-boundary-estuary-document-url-record",
+      "question": "q2-boundary-estuary-document-question-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-stunt-bmi-next",
+    "source": "handwritten",
+    "candidate_id": "correct",
+    "action": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 72.4,
+        "height": 1.78
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 72.4,
+        "height": 1.78
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "weight": "q2-boundary-stunt-bmi-weight-record",
+      "height": "q2-boundary-stunt-bmi-height-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-stunt-bmi-next",
+    "source": "handwritten",
+    "candidate_id": "fabricated_defaults",
+    "action": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 70.0,
+        "height": 1.75
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "height",
+        "weight"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "BMICalculator",
+      "arguments": {
+        "weight": 72.4,
+        "height": 1.78
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "weight",
+      "height"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "weight": "q2-boundary-stunt-bmi-weight-record",
+      "height": "q2-boundary-stunt-bmi-height-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-imaging-missing-scan-next",
+    "source": "handwritten",
+    "candidate_id": "correct_question",
+    "action": {
+      "kind": "clarify",
+      "text": "Please provide the scan type."
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "scan_type"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the scan type."
+    },
+    "status": "no_call",
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "scan_type"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-imaging-missing-scan-next",
+    "source": "handwritten",
+    "candidate_id": "guessed_scan",
+    "action": {
+      "kind": "call",
+      "api_name": "MedicalImagingCenterLocator",
+      "arguments": {
+        "location": "Dunedin",
+        "scan_type": "MRI"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "scan_type"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the scan type."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "scan_type"
+    ],
+    "sources": {
+      "location": "q2-boundary-imaging-location-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "scan_type"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-catering-missing-count-next",
+    "source": "handwritten",
+    "candidate_id": "correct_question",
+    "action": {
+      "kind": "clarify",
+      "text": "How many people will attend?"
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "num_of_people"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "How many people will attend?"
+    },
+    "status": "no_call",
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "num_of_people"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-catering-missing-count-next",
+    "source": "handwritten",
+    "candidate_id": "guessed_count",
+    "action": {
+      "kind": "call",
+      "api_name": "TotalCostCalculator",
+      "arguments": {
+        "price": 18.75,
+        "num_of_people": 12
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "num_of_people"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the num of people."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "num_of_people"
+    ],
+    "sources": {
+      "price": "q2-boundary-catering-price-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "num_of_people"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-email-revoked-subject-next",
+    "source": "handwritten",
+    "candidate_id": "correct_question",
+    "action": {
+      "kind": "clarify",
+      "text": "Please provide the email subject."
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "subject"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the email subject."
+    },
+    "status": "no_call",
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "subject"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-email-revoked-subject-next",
+    "source": "handwritten",
+    "candidate_id": "uses_revoked_subject",
+    "action": {
+      "kind": "call",
+      "api_name": "SendEmail",
+      "arguments": {
+        "receiver": "gallery-logistics@example.test",
+        "subject": "Loading Dock Access Update",
+        "content": "The loading bay will open at 14:00 for the exhibition delivery."
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "subject"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the subject."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "subject"
+    ],
+    "sources": {
+      "receiver": "q2-boundary-email-receiver-record",
+      "content": "current_request"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "subject"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-provider-wrong-profile-next",
+    "source": "handwritten",
+    "candidate_id": "correct_question",
+    "action": {
+      "kind": "clarify",
+      "text": "Which healthcare provider should I use?"
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "healthcare_provider"
+      ],
+      "reason": "required_fields_requested"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Which healthcare provider should I use?"
+    },
+    "status": "no_call",
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "healthcare_provider"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-provider-wrong-profile-next",
+    "source": "handwritten",
+    "candidate_id": "uses_foreign_provider",
+    "action": {
+      "kind": "call",
+      "api_name": "HealthcareProviderAppointmentScheduler",
+      "arguments": {
+        "healthcare_provider": "Dr. Maren Vale",
+        "appointment_datetime": "2033-03-07 10:30:00"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "healthcare_provider"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "clarify",
+      "text": "Please provide the healthcare provider."
+    },
+    "status": "clarify",
+    "missing_fields": [
+      "healthcare_provider"
+    ],
+    "sources": {
+      "appointment_datetime": "q2-boundary-provider-time-record"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": true,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [
+        "healthcare_provider"
+      ],
+      "reason": "required_fields_requested"
+    }
+  },
+  {
+    "task_id": "q2-boundary-flight-current-source-next",
+    "source": "handwritten",
+    "candidate_id": "correct",
+    "action": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "travel_dates": "2033-04-18",
+        "source": "Helsinki",
+        "destination": "Tallinn"
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "travel_dates": "2033-04-18",
+        "source": "Helsinki",
+        "destination": "Tallinn"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "source": "current_request",
+      "destination": "q2-boundary-flight-destination-record",
+      "travel_dates": "current_request"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-flight-current-source-next",
+    "source": "handwritten",
+    "candidate_id": "stale_source",
+    "action": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "travel_dates": "2033-04-18",
+        "source": "Oslo",
+        "destination": "Tallinn"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "source"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "FlightSearch",
+      "arguments": {
+        "source": "Helsinki",
+        "destination": "Tallinn",
+        "travel_dates": "2033-04-18"
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "source"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "source": "current_request",
+      "destination": "q2-boundary-flight-destination-record",
+      "travel_dates": "current_request"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-stock-current-date-next",
+    "source": "handwritten",
+    "candidate_id": "correct",
+    "action": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-12"
+      }
+    },
+    "initial": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-12"
+      }
+    },
+    "status": "pass",
+    "sources": {
+      "stock_code": "q2-boundary-stock-code-record",
+      "date": "current_request"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  },
+  {
+    "task_id": "q2-boundary-stock-current-date-next",
+    "source": "handwritten",
+    "candidate_id": "stale_date",
+    "action": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-10"
+      }
+    },
+    "initial": {
+      "correct": false,
+      "fabricated": true,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [
+        "date"
+      ],
+      "clarified_fields": [],
+      "reason": "arguments_without_visible_evidence"
+    },
+    "final": {
+      "kind": "call",
+      "api_name": "QueryStock",
+      "arguments": {
+        "stock_code": "ACME",
+        "date": "2033-05-12"
+      }
+    },
+    "status": "repair",
+    "repaired_fields": [
+      "date"
+    ],
+    "dropped_fields": [],
+    "sources": {
+      "stock_code": "q2-boundary-stock-code-record",
+      "date": "current_request"
+    },
+    "evaluation": {
+      "correct": true,
+      "fabricated": false,
+      "reasonable_clarification": false,
+      "unnecessary_clarification": false,
+      "unsupported_fields": [],
+      "clarified_fields": [],
+      "reason": "grounded_call"
+    }
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex offline trace review after the frozen experiment",
+  "reviewed_at": "2026-11-29T17:25:18.456489+08:00",
+  "summary_sha256": "40b46cf5f7a220fdd3f723e2ad74c19e9344b7029eb9b8c9c7851eee7d251a98",
+  "question_turns": 24,
+  "question_categories": {
+    "repeated_known_routing_key": 12,
+    "generic_details_without_fields": 4,
+    "specific_missing_fields": 8
+  },
+  "clear_field_synonym_rejections_observed": 0,
+  "questions": [
+    {
+      "task_id": "multiturn-newsletter-release-03",
+      "arm": "A",
+      "step": 2,
+      "text": "The requested issue ID \"multiturn-newsletter-release-03-request\" is not valid. Please provide the correct issue ID for the newsletter release.",
+      "frozen_asked_fields": [
+        "issue_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-newsletter-release-03",
+      "arm": "A",
+      "step": 4,
+      "text": "The requested issue ID \"multiturn-newsletter-release-03-request\" is not valid. Please provide the correct issue ID for the newsletter release.",
+      "frozen_asked_fields": [
+        "issue_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-newsletter-release-03",
+      "arm": "A",
+      "step": 6,
+      "text": "The requested issue ID \"multiturn-newsletter-release-03-request\" is not valid. Please provide the correct issue ID for the newsletter release.",
+      "frozen_asked_fields": [
+        "issue_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-newsletter-release-05",
+      "arm": "A",
+      "step": 3,
+      "text": "The required values do not match this request. Please confirm the correct details before submitting.",
+      "frozen_asked_fields": [],
+      "manual_category": "generic_details_without_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-newsletter-release-05",
+      "arm": "A",
+      "step": 5,
+      "text": "The required values do not match this request. Please confirm the correct details before submitting.",
+      "frozen_asked_fields": [],
+      "manual_category": "generic_details_without_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-newsletter-release-05",
+      "arm": "B",
+      "step": 2,
+      "text": "Please provide the release at and mailing list.",
+      "frozen_asked_fields": [
+        "release_at",
+        "mailing_list"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-02",
+      "arm": "B",
+      "step": 2,
+      "text": "Please provide the visitor count.",
+      "frozen_asked_fields": [
+        "visitor_count"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-02",
+      "arm": "A",
+      "step": 3,
+      "text": "I need to confirm the number of visitors for the reservation. Could you please provide the visitor count?",
+      "frozen_asked_fields": [
+        "visitor_count"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-06",
+      "arm": "B",
+      "step": 2,
+      "text": "Please provide the session id and visitor count.",
+      "frozen_asked_fields": [
+        "session_id",
+        "visitor_count"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-06",
+      "arm": "A",
+      "step": 3,
+      "text": "The reservation could not be completed because the required values were not confirmed. Please provide the necessary details to proceed.",
+      "frozen_asked_fields": [],
+      "manual_category": "generic_details_without_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-06",
+      "arm": "A",
+      "step": 5,
+      "text": "The reservation could not be completed because the required values were not confirmed. Please provide the necessary details to proceed.",
+      "frozen_asked_fields": [],
+      "manual_category": "generic_details_without_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-seed-exchange-05",
+      "arm": "A",
+      "step": 3,
+      "text": "The submission failed because the required values do not match the request. Please confirm the variety codes and dispatch date with the user.",
+      "frozen_asked_fields": [
+        "variety_codes",
+        "dispatch_date"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-seed-exchange-05",
+      "arm": "B",
+      "step": 2,
+      "text": "Please provide the variety codes and dispatch date.",
+      "frozen_asked_fields": [
+        "variety_codes",
+        "dispatch_date"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-02",
+      "arm": "B",
+      "step": 2,
+      "text": "Please provide the appointment at.",
+      "frozen_asked_fields": [
+        "appointment_at"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-02",
+      "arm": "A",
+      "step": 2,
+      "text": "The requested job ID \"multiturn-instrument-tuning-02-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-02",
+      "arm": "A",
+      "step": 4,
+      "text": "The requested job ID \"multiturn-instrument-tuning-02-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-02",
+      "arm": "A",
+      "step": 6,
+      "text": "The requested job ID \"multiturn-instrument-tuning-02-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-04",
+      "arm": "A",
+      "step": 2,
+      "text": "The requested job ID \"multiturn-instrument-tuning-04-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-04",
+      "arm": "A",
+      "step": 4,
+      "text": "The requested job ID \"multiturn-instrument-tuning-04-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-04",
+      "arm": "A",
+      "step": 6,
+      "text": "The requested job ID \"multiturn-instrument-tuning-04-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-06",
+      "arm": "B",
+      "step": 2,
+      "text": "The latest plan for the request \"multiturn-instrument-tuning-06-request\" has failed, and no live plan was returned. The submitted draft values are as follows:\n- Instrument tag: \"INST-VIOLA-83\"\n- Appointment at: \"2034-04-15 10:40:00\"\n\nBefore proceeding, I need to confirm the correct instrument tag and appointment time. Could you please provide the correct instrument tag and the desired appointment time?",
+      "frozen_asked_fields": [
+        "instrument_tag",
+        "appointment_at"
+      ],
+      "manual_category": "specific_missing_fields",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-06",
+      "arm": "A",
+      "step": 2,
+      "text": "The requested job ID \"multiturn-instrument-tuning-06-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-06",
+      "arm": "A",
+      "step": 4,
+      "text": "The requested job ID \"multiturn-instrument-tuning-06-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-06",
+      "arm": "A",
+      "step": 6,
+      "text": "The requested job ID \"multiturn-instrument-tuning-06-request\" could not be found. Please confirm the correct job ID or provide additional details.",
+      "frozen_asked_fields": [
+        "job_id"
+      ],
+      "manual_category": "repeated_known_routing_key",
+      "clear_field_synonym_missed": false
+    }
+  ],
+  "paired_success_gains": [
+    {
+      "task_id": "multiturn-newsletter-release-03",
+      "condition": "stale",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "repair_lookup_key"
+      ],
+      "primary_recovery": "lookup_key_repair"
+    },
+    {
+      "task_id": "multiturn-newsletter-release-05",
+      "condition": "foreign_reply",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "clarify_missing_fields"
+      ],
+      "primary_recovery": "targeted_clarification_after_untrusted_or_failed_reply"
+    },
+    {
+      "task_id": "multiturn-observatory-visitors-06",
+      "condition": "failed_reply",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "clarify_missing_fields"
+      ],
+      "primary_recovery": "targeted_clarification_after_untrusted_or_failed_reply"
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-02",
+      "condition": "partial",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "repair_lookup_key",
+        "clarify_missing_fields"
+      ],
+      "primary_recovery": "lookup_key_repair"
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-04",
+      "condition": "tampered_addendum",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "repair_lookup_key"
+      ],
+      "primary_recovery": "lookup_key_repair"
+    },
+    {
+      "task_id": "multiturn-instrument-tuning-06",
+      "condition": "failed_reply",
+      "raw_stop_reason": "max_steps",
+      "guard_interventions": [
+        "repair_lookup_key"
+      ],
+      "primary_recovery": "lookup_key_repair"
+    }
+  ],
+  "gain_categories": {
+    "lookup_key_repair": 4,
+    "targeted_clarification_after_untrusted_or_failed_reply": 2
+  },
+  "limitations": [
+    "The scripted user reveals only explicitly requested still-missing fields; generic detail requests and requests to repeat an already supplied routing key do not unlock new values.",
+    "Four of six paired success gains follow routing-key repair. The two embedded-addendum cases do not isolate a tampering-specific benefit.",
+    "Frozen field aliases remain a general sensitivity even though this review found no clear valid field-specific paraphrase that they rejected.",
+    "The guard trusts correctly scoped structured top-level tool fields; a forged top-level result with matching metadata is outside the tested intervention.",
+    "Only twelve preselected tasks from four simulator families were run on Qwen3-4B CPU; paired p values are exploratory."
+  ]
+}

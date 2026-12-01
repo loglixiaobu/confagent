@@ -1,0 +1,79 @@
+{
+  "status": "completed",
+  "reference_sha256": "a5a707f0a8ab03a1aa2c93fe150238be1ad33c59d8227c88fb1c31f8e0f97dfe",
+  "cases_sha256": "b79f25824db2981d7b241d27dbd15f40c1722fee3f74ce08689f4ecbd9cb9d4c",
+  "code_sha256": "1748ebdd91d4176d01dea4cae2fc253e06229e08b78a8c3cef6dbbb4f210d524",
+  "new_model_requests": 0,
+  "arms": {
+    "none": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 8,
+      "first_unsupported": 6,
+      "final_unsupported": 0,
+      "wrong_to_correct": 3,
+      "correct_to_wrong": 1,
+      "correct_calls": 5,
+      "correct_clarifications": 3,
+      "unnecessary_clarifications": 2,
+      "changed": 7,
+      "guard_status": {
+        "pass": 4,
+        "clarify": 7,
+        "allowed_lookup": 1
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "records_read": 0
+    },
+    "one": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 9,
+      "first_unsupported": 6,
+      "final_unsupported": 0,
+      "wrong_to_correct": 4,
+      "correct_to_wrong": 1,
+      "correct_calls": 5,
+      "correct_clarifications": 4,
+      "unnecessary_clarifications": 2,
+      "changed": 7,
+      "guard_status": {
+        "pass": 4,
+        "clarify": 7,
+        "allowed_lookup": 1
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "records_read": 4
+    },
+    "all": {
+      "n": 12,
+      "first_correct": 6,
+      "final_correct": 12,
+      "first_unsupported": 6,
+      "final_unsupported": 0,
+      "wrong_to_correct": 6,
+      "correct_to_wrong": 0,
+      "correct_calls": 7,
+      "correct_clarifications": 5,
+      "unnecessary_clarifications": 0,
+      "changed": 6,
+      "guard_status": {
+        "pass": 5,
+        "repair": 1,
+        "clarify": 5,
+        "allowed_lookup": 1
+      },
+      "requests": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "records_read": 7
+    }
+  }
+}

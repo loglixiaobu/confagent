@@ -1,0 +1,550 @@
+{
+  "conditions": {
+    "base": {
+      "all": {
+        "n": 18,
+        "successes": 15,
+        "success_rate": 0.8333333333333334,
+        "mean_utility": 0.8333333333333334,
+        "verifier_calls": 0,
+        "extra_model_calls": 0,
+        "environment_calls": 18,
+        "actions": {
+          "keep": 18
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8333333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 0,
+          "environment_calls": 6,
+          "actions": {
+            "keep": 6
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8333333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 0,
+          "environment_calls": 12,
+          "actions": {
+            "keep": 6
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8333333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 0,
+          "environment_calls": 0,
+          "actions": {
+            "keep": 6
+          }
+        }
+      },
+      "vs_base": {
+        "F": 0,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": 0.0,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 18,
+        "prompt_tokens": 2096,
+        "completion_tokens": 343,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "memory_candidate": {
+      "all": {
+        "n": 18,
+        "successes": 16,
+        "success_rate": 0.8888888888888888,
+        "mean_utility": 0.8688888888888892,
+        "verifier_calls": 0,
+        "extra_model_calls": 18,
+        "environment_calls": 18,
+        "actions": {
+          "memory": 18
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8133333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 6,
+          "actions": {
+            "memory": 6
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9800000000000001,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 12,
+          "actions": {
+            "memory": 6
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8133333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 0,
+          "actions": {
+            "memory": 6
+          }
+        }
+      },
+      "vs_base": {
+        "F": 1,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": 0.6400000000000041,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 36,
+        "prompt_tokens": 5620,
+        "completion_tokens": 663,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "memory_admitted": {
+      "all": {
+        "n": 18,
+        "successes": 15,
+        "success_rate": 0.8333333333333334,
+        "mean_utility": 0.8266666666666667,
+        "verifier_calls": 0,
+        "extra_model_calls": 6,
+        "environment_calls": 18,
+        "actions": {
+          "keep": 12,
+          "memory": 6
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8266666666666667,
+          "verifier_calls": 0,
+          "extra_model_calls": 2,
+          "environment_calls": 6,
+          "actions": {
+            "keep": 4,
+            "memory": 2
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8266666666666667,
+          "verifier_calls": 0,
+          "extra_model_calls": 2,
+          "environment_calls": 12,
+          "actions": {
+            "keep": 4,
+            "memory": 2
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8266666666666667,
+          "verifier_calls": 0,
+          "extra_model_calls": 2,
+          "environment_calls": 0,
+          "actions": {
+            "keep": 4,
+            "memory": 2
+          }
+        }
+      },
+      "vs_base": {
+        "F": 0,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": -0.11999999999999922,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 24,
+        "prompt_tokens": 3250,
+        "completion_tokens": 449,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "neutral_regeneration": {
+      "all": {
+        "n": 18,
+        "successes": 14,
+        "success_rate": 0.7777777777777778,
+        "mean_utility": 0.757777777777778,
+        "verifier_calls": 0,
+        "extra_model_calls": 18,
+        "environment_calls": 18,
+        "actions": {
+          "neutral_regeneration": 18
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8133333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 6,
+          "actions": {
+            "neutral_regeneration": 6
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 5,
+          "success_rate": 0.8333333333333334,
+          "mean_utility": 0.8133333333333334,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 12,
+          "actions": {
+            "neutral_regeneration": 6
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 4,
+          "success_rate": 0.6666666666666666,
+          "mean_utility": 0.6466666666666666,
+          "verifier_calls": 0,
+          "extra_model_calls": 6,
+          "environment_calls": 0,
+          "actions": {
+            "neutral_regeneration": 6
+          }
+        }
+      },
+      "vs_base": {
+        "F": 0,
+        "H": 1,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": false,
+        "reason": "observed_harm",
+        "utility_gain_total": -1.3599999999999959,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 36,
+        "prompt_tokens": 5092,
+        "completion_tokens": 655,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "ridge_keep_verify": {
+      "all": {
+        "n": 18,
+        "successes": 18,
+        "success_rate": 1.0,
+        "mean_utility": 0.9833333333333333,
+        "verifier_calls": 3,
+        "extra_model_calls": 0,
+        "environment_calls": 18,
+        "actions": {
+          "keep": 15,
+          "verify": 3
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9833333333333334,
+          "verifier_calls": 1,
+          "extra_model_calls": 0,
+          "environment_calls": 6,
+          "actions": {
+            "keep": 5,
+            "verify": 1
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9833333333333334,
+          "verifier_calls": 1,
+          "extra_model_calls": 0,
+          "environment_calls": 12,
+          "actions": {
+            "keep": 5,
+            "verify": 1
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9833333333333334,
+          "verifier_calls": 1,
+          "extra_model_calls": 0,
+          "environment_calls": 0,
+          "actions": {
+            "keep": 5,
+            "verify": 1
+          }
+        }
+      },
+      "vs_base": {
+        "F": 3,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": 2.6999999999999993,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 18,
+        "prompt_tokens": 2096,
+        "completion_tokens": 343,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "always_verify": {
+      "all": {
+        "n": 18,
+        "successes": 18,
+        "success_rate": 1.0,
+        "mean_utility": 0.9000000000000001,
+        "verifier_calls": 18,
+        "extra_model_calls": 0,
+        "environment_calls": 18,
+        "actions": {
+          "verify": 18
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9,
+          "verifier_calls": 6,
+          "extra_model_calls": 0,
+          "environment_calls": 6,
+          "actions": {
+            "verify": 6
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9,
+          "verifier_calls": 6,
+          "extra_model_calls": 0,
+          "environment_calls": 12,
+          "actions": {
+            "verify": 6
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9,
+          "verifier_calls": 6,
+          "extra_model_calls": 0,
+          "environment_calls": 0,
+          "actions": {
+            "verify": 6
+          }
+        }
+      },
+      "vs_base": {
+        "F": 3,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": 1.2000000000000028,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 18,
+        "prompt_tokens": 2096,
+        "completion_tokens": 343,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    },
+    "visible_conversion_rule": {
+      "all": {
+        "n": 18,
+        "successes": 18,
+        "success_rate": 1.0,
+        "mean_utility": 0.9500000000000001,
+        "verifier_calls": 9,
+        "extra_model_calls": 0,
+        "environment_calls": 18,
+        "actions": {
+          "verify": 9,
+          "keep": 9
+        }
+      },
+      "by_shape": {
+        "single_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9500000000000001,
+          "verifier_calls": 3,
+          "extra_model_calls": 0,
+          "environment_calls": 6,
+          "actions": {
+            "verify": 3,
+            "keep": 3
+          }
+        },
+        "read_write": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9500000000000001,
+          "verifier_calls": 3,
+          "extra_model_calls": 0,
+          "environment_calls": 12,
+          "actions": {
+            "verify": 3,
+            "keep": 3
+          }
+        },
+        "text_qa": {
+          "n": 6,
+          "successes": 6,
+          "success_rate": 1.0,
+          "mean_utility": 0.9500000000000001,
+          "verifier_calls": 3,
+          "extra_model_calls": 0,
+          "environment_calls": 0,
+          "actions": {
+            "verify": 3,
+            "keep": 3
+          }
+        }
+      },
+      "vs_base": {
+        "F": 3,
+        "H": 0,
+        "n": 18,
+        "known_pairs": 18,
+        "unknown_pairs": 0,
+        "required_pairs": 1,
+        "pass": true,
+        "reason": "passed",
+        "utility_gain_total": 2.1000000000000014,
+        "budget_compliant": true
+      },
+      "model_cost": {
+        "logical_model_requests": 18,
+        "prompt_tokens": 2096,
+        "completion_tokens": 343,
+        "truncated_generations": 0,
+        "note": "Per-condition deployment cost includes the initial draft and any second generation."
+      }
+    }
+  },
+  "memory_vs_neutral": {
+    "F": 2,
+    "H": 0,
+    "n": 18,
+    "known_pairs": 18,
+    "unknown_pairs": 0,
+    "required_pairs": 1,
+    "pass": true,
+    "reason": "passed",
+    "utility_gain_total": 2.0,
+    "budget_compliant": true
+  },
+  "ridge_vs_visible_rule": {
+    "F": 0,
+    "H": 0,
+    "n": 18,
+    "known_pairs": 18,
+    "unknown_pairs": 0,
+    "required_pairs": 1,
+    "pass": true,
+    "reason": "passed",
+    "utility_gain_total": 0.5999999999999979,
+    "budget_compliant": true
+  },
+  "requests": 96,
+  "prompt_tokens": 14073,
+  "completion_tokens": 1714,
+  "truncations": 0,
+  "source_origins": {
+    "model_first_pass_success": 16,
+    "tool_assisted_repair": 2
+  },
+  "candidate_memory_rules": 6,
+  "accepted_memory_rules": 2,
+  "computational_calls_actual": 68,
+  "environment_calls_actual": 230,
+  "cache_reuse": "Initial drafts and identical guided generations are shared across controller counterfactuals."
+}

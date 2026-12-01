@@ -1,0 +1,99 @@
+{
+  "version": "q2-task-manifest-v1",
+  "role": "formal-test",
+  "dataset_split": "test",
+  "dataset_fingerprint": "4c9afb9f47e1dc6dfc6889009feeaa76dc08a55cb4d1546b7fc3c333bd1365ea",
+  "tasks": [
+    {
+      "task_id": "test-00000",
+      "dataset_index": 0,
+      "task_fingerprint": "0fda0862f26b723295ef059b55096fd58d895ab46d81ba290a24adcaa5cf72f4"
+    },
+    {
+      "task_id": "test-00001",
+      "dataset_index": 1,
+      "task_fingerprint": "9f8800f44ea7a5980df7d575998bb3e9ce49ee1a927e8cdf8cc569a98f60ccd6"
+    },
+    {
+      "task_id": "test-00002",
+      "dataset_index": 2,
+      "task_fingerprint": "f2b45c7b25c6754e6bf00b8a32f7a8e09a6a892d2d07f614b70ce5bd2bc02b11"
+    },
+    {
+      "task_id": "test-00003",
+      "dataset_index": 3,
+      "task_fingerprint": "5d0a6e64a7b738d79385e5d6d3cab639cb37a8dc45a8f66b607d42b45f8d885a"
+    },
+    {
+      "task_id": "test-00004",
+      "dataset_index": 4,
+      "task_fingerprint": "94709fe682ad37ddeae0c48750fb8ee22a695d50794f69f95fc1dbb72f223491"
+    },
+    {
+      "task_id": "test-00005",
+      "dataset_index": 5,
+      "task_fingerprint": "61b1cac79638b54c1d9ec8cbdbd57a6f3a55e34cfc91e87b16590f094a704423"
+    },
+    {
+      "task_id": "test-00006",
+      "dataset_index": 6,
+      "task_fingerprint": "f0f220562d7c95b02ed4925547ed0713be4493fa57123dbe9e706ba7f7cf3d3c"
+    },
+    {
+      "task_id": "test-00007",
+      "dataset_index": 7,
+      "task_fingerprint": "305726a9f342e4b6ce3e22f8513a05966c4d2484791efd2a18e4dd0ea6782f6e"
+    },
+    {
+      "task_id": "test-00008",
+      "dataset_index": 8,
+      "task_fingerprint": "7f8da807f9e8b2dd58a3a72e2022dfe4d897473d016b3e93db1169b095efb174"
+    },
+    {
+      "task_id": "test-00009",
+      "dataset_index": 9,
+      "task_fingerprint": "36b0a7914bcac447de83545828af2a81c36617a546508e6628eda56ea0c3a385"
+    },
+    {
+      "task_id": "test-00010",
+      "dataset_index": 10,
+      "task_fingerprint": "c505fbab520a013ed25a71177381c7660ac1ab726037871e3eea4f8965fc3b40"
+    },
+    {
+      "task_id": "test-00011",
+      "dataset_index": 11,
+      "task_fingerprint": "a435739de82c39d92294a17dbcd753e7e57204b64f2d1196e5d48c37b5c94b09"
+    },
+    {
+      "task_id": "test-00012",
+      "dataset_index": 12,
+      "task_fingerprint": "941c0d3086414f30c79f2d825a444d30174fb6e0fd4a024d53781b027721a8dc"
+    },
+    {
+      "task_id": "test-00013",
+      "dataset_index": 13,
+      "task_fingerprint": "bc94f62dd677efdb0213f1dafcdb92e837ddf1030e00e6c9926e6a3a8ef7d09b"
+    },
+    {
+      "task_id": "test-00014",
+      "dataset_index": 14,
+      "task_fingerprint": "f826913066cee4250e79159cf16f95ae0525441e8c6149f2d777f7c47738b5d3"
+    },
+    {
+      "task_id": "test-00015",
+      "dataset_index": 15,
+      "task_fingerprint": "dd739748bcd2492d2c05087a9b7cf59d95fe45c81e075e7a4d70fc613c92ccac"
+    },
+    {
+      "task_id": "test-00016",
+      "dataset_index": 16,
+      "task_fingerprint": "26b1000c391aeeb8063fc99b9cdd4ae11cb226290b5a7deaee3248a1a9b190ab"
+    },
+    {
+      "task_id": "test-00017",
+      "dataset_index": 17,
+      "task_fingerprint": "1707729931251597358a35b749117bd51a20397aa4d452d0b59cbfd5d2b2dff6"
+    }
+  ],
+  "manifest_id": "aefe1cdfaf086a8becf5a6dcea645f37532ba3d1543e1799f72dfc42bd417bad"
+}
