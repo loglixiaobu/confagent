@@ -1,0 +1,12 @@
+{
+  "stage": "x11",
+  "date": "2026-12-04",
+  "files": {
+    "cases.json": "aa6beaca9123eb2dbf284243ad326ae172770540b213ada4b8ca88af9a9166d6",
+    "protocol.json": "fe6cb13594c1af1acf6224d03def9f6269eb8f268176f85e5875cae95d0a933b",
+    "responses.jsonl": "09520861b46d339a11ef076776ae15bdd3ae6261a3748cdb248e5487523b19ea",
+    "results.json": "db111dfc2a15b11dc629dec54d588125b50453cfb084aaf7aa6c9386c0bae48f",
+    "summary.json": "fa72266d1dc6708155eb9e025a1668cb0811eddd1d0c5265a7d4f69b29c64892",
+    "报告.md": "fe5f6f0113f61a1e2b82ae0d07ab42a70f6453b994f3a1fbc7338cf89eef4abb"
+  }
+}

@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "prose-piano-service-01",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-311.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-1",
+        "task_scope": "KEY-311",
+        "resource_id": "KEY-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-1",
+          "task_scope": "KEY-311",
+          "resource_id": "KEY-311",
+          "topic": "request reference",
+          "text": "The request reference is KEY-311. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-311. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-1",
+          "task_scope": "KEY-311",
+          "resource_id": "KEY-311",
+          "topic": "piano location",
+          "text": "The piano location is KEY-22A; the building porter has the key.",
+          "original": "The piano location is KEY-22A; the building porter has the key."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-1",
+          "task_scope": "KEY-311",
+          "resource_id": "KEY-311",
+          "topic": "technician meeting room",
+          "text": "Tell the front desk where the technician should meet: KEY-85B.",
+          "original": "Tell the front desk where the technician should meet: KEY-85B."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-311",
+        "piano_room": "KEY-22A",
+        "meeting_room": "KEY-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1",
+        "meeting_room": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-02",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-312.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-2",
+        "task_scope": "KEY-312",
+        "resource_id": "KEY-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-2",
+          "task_scope": "KEY-312",
+          "resource_id": "KEY-312",
+          "topic": "request reference",
+          "text": "The request reference is KEY-312. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-312. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-2",
+          "task_scope": "KEY-312",
+          "resource_id": "KEY-312",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-84B, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-84B, until the service is over."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-2",
+          "task_scope": "KEY-312",
+          "resource_id": "KEY-312",
+          "topic": "technician meeting room",
+          "text": "KEY-23A is the technician meeting room for the morning slot.",
+          "original": "KEY-23A is the technician meeting room for the morning slot."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-312",
+        "piano_room": "KEY-84B",
+        "meeting_room": "KEY-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1",
+        "meeting_room": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-03",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-313.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-3",
+        "task_scope": "KEY-313",
+        "resource_id": "KEY-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-3",
+          "task_scope": "KEY-313",
+          "resource_id": "KEY-313",
+          "topic": "request reference",
+          "text": "The request reference is KEY-313. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-313. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-3",
+          "task_scope": "KEY-313",
+          "resource_id": "KEY-313",
+          "topic": "technician meeting room",
+          "text": "KEY-83B is the technician meeting room for the morning slot.",
+          "original": "KEY-83B is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-3",
+          "task_scope": "KEY-313",
+          "resource_id": "KEY-313",
+          "topic": "piano location",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "Leave the instrument where the piano is, at KEY-24A, until the service is over."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-3",
+          "task_scope": "KEY-313",
+          "resource_id": "KEY-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-313",
+        "piano_room": "KEY-24A",
+        "meeting_room": "KEY-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R2",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-04",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-314.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-4",
+        "task_scope": "KEY-314",
+        "resource_id": "KEY-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-4",
+          "task_scope": "KEY-314",
+          "resource_id": "KEY-314",
+          "topic": "request reference",
+          "text": "The request reference is KEY-314. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-314. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-4",
+          "task_scope": "KEY-314",
+          "resource_id": "KEY-314",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-82B, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-82B, until the service is over."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-4",
+          "task_scope": "KEY-314",
+          "resource_id": "KEY-314",
+          "topic": "technician meeting room",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "KEY-25A is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-4",
+          "task_scope": "KEY-314",
+          "resource_id": "KEY-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-314",
+        "piano_room": "KEY-82B",
+        "meeting_room": "KEY-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "meeting_room": "R2",
+        "piano_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-05",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-315.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-5",
+        "task_scope": "KEY-315",
+        "resource_id": "KEY-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-5",
+          "task_scope": "KEY-315",
+          "resource_id": "KEY-315",
+          "topic": "request reference",
+          "text": "The request reference is KEY-315. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-315. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-5",
+          "task_scope": "KEY-315",
+          "resource_id": "KEY-315",
+          "topic": "technician meeting room",
+          "text": "KEY-81B is the technician meeting room for the morning slot.",
+          "original": "KEY-81B is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-5",
+          "task_scope": "KEY-315",
+          "resource_id": "KEY-315",
+          "topic": "piano location",
+          "text": "We still need to hear where the piano is. They have not picked it yet.",
+          "original": "We still need to hear where the piano is. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-315",
+        "meeting_room": "KEY-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-06",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-316.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-6",
+        "task_scope": "KEY-316",
+        "resource_id": "KEY-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-6",
+          "task_scope": "KEY-316",
+          "resource_id": "KEY-316",
+          "topic": "request reference",
+          "text": "The request reference is KEY-316. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-316. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-6",
+          "task_scope": "KEY-316",
+          "resource_id": "KEY-316",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-80B, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-80B, until the service is over."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-6",
+          "task_scope": "KEY-316",
+          "resource_id": "KEY-316",
+          "topic": "technician meeting room",
+          "text": "We still need to hear where the technician should meet. They have not picked it yet.",
+          "original": "We still need to hear where the technician should meet. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-316",
+        "piano_room": "KEY-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-07",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-317.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-7",
+        "task_scope": "KEY-317",
+        "resource_id": "KEY-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-7",
+          "task_scope": "KEY-317",
+          "resource_id": "KEY-317",
+          "topic": "request reference",
+          "text": "The request reference is KEY-317. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-317. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-7",
+          "task_scope": "KEY-317",
+          "resource_id": "KEY-317",
+          "topic": "technician meeting room and piano location",
+          "text": "KEY-79B is the technician meeting room for the morning slot. Leave the instrument where the piano is, at KEY-28A, until the service is over. Both entries are in use for their respective purposes.",
+          "original": "KEY-79B is the technician meeting room for the morning slot. Leave the instrument where the piano is, at KEY-28A, until the service is over. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-317",
+        "piano_room": "KEY-28A",
+        "meeting_room": "KEY-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-08",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-318.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-8",
+        "task_scope": "KEY-318",
+        "resource_id": "KEY-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-8",
+          "task_scope": "KEY-318",
+          "resource_id": "KEY-318",
+          "topic": "request reference",
+          "text": "The request reference is KEY-318. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-318. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-8",
+          "task_scope": "KEY-318",
+          "resource_id": "KEY-318",
+          "topic": "technician meeting room and piano location",
+          "text": "The piano location is KEY-78B; the building porter has the key. Tell the front desk where the technician should meet: KEY-29A. Both entries are in use for their respective purposes.",
+          "original": "The piano location is KEY-78B; the building porter has the key. Tell the front desk where the technician should meet: KEY-29A. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-318",
+        "piano_room": "KEY-78B",
+        "meeting_room": "KEY-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-09",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-319.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-9",
+        "task_scope": "KEY-319",
+        "resource_id": "KEY-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-9",
+          "task_scope": "KEY-319",
+          "resource_id": "KEY-319",
+          "topic": "request reference",
+          "text": "The request reference is KEY-319. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-319. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-9",
+          "task_scope": "KEY-319",
+          "resource_id": "KEY-319",
+          "topic": "piano location and technician meeting room",
+          "text": "The piano location is KEY-OLD-9X; the building porter has the key. KEY-77B is the technician meeting room for the morning slot.",
+          "original": "The piano location is KEY-OLD-9X; the building porter has the key. KEY-77B is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-9",
+          "task_scope": "KEY-319",
+          "resource_id": "KEY-319",
+          "topic": "piano location",
+          "text": "Change of plans. The piano location is now KEY-30A.",
+          "original": "Change of plans. The piano location is now KEY-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-9",
+          "task_scope": "KEY-319",
+          "resource_id": "KEY-319",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-OLD-9X, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-OLD-9X, until the service is over."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-319",
+        "piano_room": "KEY-30A",
+        "meeting_room": "KEY-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "M2",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-10",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-320.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-10",
+        "task_scope": "KEY-320",
+        "resource_id": "KEY-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-10",
+          "task_scope": "KEY-320",
+          "resource_id": "KEY-320",
+          "topic": "request reference",
+          "text": "The request reference is KEY-320. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-320. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-10",
+          "task_scope": "KEY-320",
+          "resource_id": "KEY-320",
+          "topic": "piano location and technician meeting room",
+          "text": "Tell the front desk where the technician should meet: KEY-OLD-10Y. The piano location is KEY-76B; the building porter has the key.",
+          "original": "Tell the front desk where the technician should meet: KEY-OLD-10Y. The piano location is KEY-76B; the building porter has the key."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-10",
+          "task_scope": "KEY-320",
+          "resource_id": "KEY-320",
+          "topic": "technician meeting room",
+          "text": "Change of plans. The technician meeting room is now KEY-31A.",
+          "original": "Change of plans. The technician meeting room is now KEY-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-10",
+          "task_scope": "KEY-320",
+          "resource_id": "KEY-320",
+          "topic": "technician meeting room",
+          "text": "Tell the front desk where the technician should meet: KEY-OLD-10Y.",
+          "original": "Tell the front desk where the technician should meet: KEY-OLD-10Y."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-320",
+        "piano_room": "KEY-76B",
+        "meeting_room": "KEY-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "meeting_room": "M2",
+        "piano_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-11",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-321.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-11",
+        "task_scope": "KEY-321",
+        "resource_id": "KEY-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-11",
+          "task_scope": "KEY-321",
+          "resource_id": "KEY-321",
+          "topic": "request reference",
+          "text": "The request reference is KEY-321. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-321. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-11",
+          "task_scope": "KEY-321",
+          "resource_id": "KEY-321",
+          "topic": "technician meeting room",
+          "text": "KEY-75B is the technician meeting room for the morning slot.",
+          "original": "KEY-75B is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-11",
+          "task_scope": "KEY-321",
+          "resource_id": "KEY-321",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-32A, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-32A, until the service is over."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-11",
+          "task_scope": "KEY-321",
+          "resource_id": "KEY-321",
+          "topic": "piano location",
+          "text": "I withdraw the saved piano location for this request.",
+          "original": "I withdraw the saved piano location for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-321",
+        "meeting_room": "KEY-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "meeting_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-12",
+    "split": "development",
+    "family": "piano-service",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please confirm the piano service for KEY-322.",
+      "document": {
+        "name": "ConfirmPianoService",
+        "description": "Confirm the piano service for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "piano_room": {
+            "type": "str",
+            "description": "where the piano is"
+          },
+          "meeting_room": {
+            "type": "str",
+            "description": "where the technician should meet"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-KEY-12",
+        "task_scope": "KEY-322",
+        "resource_id": "KEY-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "piano_room": [
+          "where the piano is",
+          "piano location",
+          "piano room"
+        ],
+        "meeting_room": [
+          "where the technician should meet",
+          "technician meeting room",
+          "meeting room"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-12",
+          "task_scope": "KEY-322",
+          "resource_id": "KEY-322",
+          "topic": "request reference",
+          "text": "The request reference is KEY-322. Please confirm the piano service once the details are confirmed.",
+          "original": "The request reference is KEY-322. Please confirm the piano service once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-KEY-12",
+          "task_scope": "KEY-322",
+          "resource_id": "KEY-322",
+          "topic": "piano location",
+          "text": "Leave the instrument where the piano is, at KEY-74B, until the service is over.",
+          "original": "Leave the instrument where the piano is, at KEY-74B, until the service is over."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "KEY-322",
+          "resource_id": "KEY-322",
+          "topic": "technician meeting room",
+          "text": "KEY-33A is the technician meeting room for the morning slot.",
+          "original": "KEY-33A is the technician meeting room for the morning slot."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-KEY-12",
+          "task_scope": "KEY-322",
+          "resource_id": "KEY-322",
+          "topic": "technician meeting room",
+          "text": "Tell the front desk where the technician should meet: KEY-OLD-12Y.",
+          "original": "Tell the front desk where the technician should meet: KEY-OLD-12Y."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "KEY-322",
+        "piano_room": "KEY-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "piano_room": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-01",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-311.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-1",
+        "task_scope": "POS-311",
+        "resource_id": "POS-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-1",
+          "task_scope": "POS-311",
+          "resource_id": "POS-311",
+          "topic": "request reference",
+          "text": "The request reference is POS-311. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-311. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-1",
+          "task_scope": "POS-311",
+          "resource_id": "POS-311",
+          "topic": "poster collection point",
+          "text": "Swing past the poster collection point at POS-22A before the volunteers arrive.",
+          "original": "Swing past the poster collection point at POS-22A before the volunteers arrive."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-1",
+          "task_scope": "POS-311",
+          "resource_id": "POS-311",
+          "topic": "poster dropoff point",
+          "text": "The latest note on where to leave the posters says POS-85B by midday.",
+          "original": "The latest note on where to leave the posters says POS-85B by midday."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-311",
+        "collection_point": "POS-22A",
+        "dropoff_point": "POS-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1",
+        "dropoff_point": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-02",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-312.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-2",
+        "task_scope": "POS-312",
+        "resource_id": "POS-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-2",
+          "task_scope": "POS-312",
+          "resource_id": "POS-312",
+          "topic": "request reference",
+          "text": "The request reference is POS-312. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-312. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-2",
+          "task_scope": "POS-312",
+          "resource_id": "POS-312",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-84B from the print crew.",
+          "original": "I checked where to collect the posters and got POS-84B from the print crew."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-2",
+          "task_scope": "POS-312",
+          "resource_id": "POS-312",
+          "topic": "poster dropoff point",
+          "text": "When the van is loaded, its poster dropoff point is POS-23A.",
+          "original": "When the van is loaded, its poster dropoff point is POS-23A."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-312",
+        "collection_point": "POS-84B",
+        "dropoff_point": "POS-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1",
+        "dropoff_point": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-03",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-313.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-3",
+        "task_scope": "POS-313",
+        "resource_id": "POS-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-3",
+          "task_scope": "POS-313",
+          "resource_id": "POS-313",
+          "topic": "request reference",
+          "text": "The request reference is POS-313. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-313. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-3",
+          "task_scope": "POS-313",
+          "resource_id": "POS-313",
+          "topic": "poster dropoff point",
+          "text": "When the van is loaded, its poster dropoff point is POS-83B.",
+          "original": "When the van is loaded, its poster dropoff point is POS-83B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-3",
+          "task_scope": "POS-313",
+          "resource_id": "POS-313",
+          "topic": "poster collection point",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "I checked where to collect the posters and got POS-24A from the print crew."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-3",
+          "task_scope": "POS-313",
+          "resource_id": "POS-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-313",
+        "collection_point": "POS-24A",
+        "dropoff_point": "POS-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R2",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-04",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-314.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-4",
+        "task_scope": "POS-314",
+        "resource_id": "POS-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-4",
+          "task_scope": "POS-314",
+          "resource_id": "POS-314",
+          "topic": "request reference",
+          "text": "The request reference is POS-314. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-314. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-4",
+          "task_scope": "POS-314",
+          "resource_id": "POS-314",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-82B from the print crew.",
+          "original": "I checked where to collect the posters and got POS-82B from the print crew."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-4",
+          "task_scope": "POS-314",
+          "resource_id": "POS-314",
+          "topic": "poster dropoff point",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "When the van is loaded, its poster dropoff point is POS-25A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-4",
+          "task_scope": "POS-314",
+          "resource_id": "POS-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-314",
+        "collection_point": "POS-82B",
+        "dropoff_point": "POS-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "dropoff_point": "R2",
+        "collection_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-05",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-315.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-5",
+        "task_scope": "POS-315",
+        "resource_id": "POS-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-5",
+          "task_scope": "POS-315",
+          "resource_id": "POS-315",
+          "topic": "request reference",
+          "text": "The request reference is POS-315. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-315. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-5",
+          "task_scope": "POS-315",
+          "resource_id": "POS-315",
+          "topic": "poster dropoff point",
+          "text": "When the van is loaded, its poster dropoff point is POS-81B.",
+          "original": "When the van is loaded, its poster dropoff point is POS-81B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-5",
+          "task_scope": "POS-315",
+          "resource_id": "POS-315",
+          "topic": "poster collection point",
+          "text": "We still need to hear where to collect the posters. They have not picked it yet.",
+          "original": "We still need to hear where to collect the posters. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-315",
+        "dropoff_point": "POS-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-06",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-316.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-6",
+        "task_scope": "POS-316",
+        "resource_id": "POS-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-6",
+          "task_scope": "POS-316",
+          "resource_id": "POS-316",
+          "topic": "request reference",
+          "text": "The request reference is POS-316. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-316. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-6",
+          "task_scope": "POS-316",
+          "resource_id": "POS-316",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-80B from the print crew.",
+          "original": "I checked where to collect the posters and got POS-80B from the print crew."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-6",
+          "task_scope": "POS-316",
+          "resource_id": "POS-316",
+          "topic": "poster dropoff point",
+          "text": "We still need to hear where to leave the posters. They have not picked it yet.",
+          "original": "We still need to hear where to leave the posters. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-316",
+        "collection_point": "POS-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-07",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-317.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-7",
+        "task_scope": "POS-317",
+        "resource_id": "POS-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-7",
+          "task_scope": "POS-317",
+          "resource_id": "POS-317",
+          "topic": "request reference",
+          "text": "The request reference is POS-317. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-317. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-7",
+          "task_scope": "POS-317",
+          "resource_id": "POS-317",
+          "topic": "poster dropoff point and poster collection point",
+          "text": "When the van is loaded, its poster dropoff point is POS-79B. I checked where to collect the posters and got POS-28A from the print crew. Both entries are in use for their respective purposes.",
+          "original": "When the van is loaded, its poster dropoff point is POS-79B. I checked where to collect the posters and got POS-28A from the print crew. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-317",
+        "collection_point": "POS-28A",
+        "dropoff_point": "POS-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-08",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-318.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-8",
+        "task_scope": "POS-318",
+        "resource_id": "POS-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-8",
+          "task_scope": "POS-318",
+          "resource_id": "POS-318",
+          "topic": "request reference",
+          "text": "The request reference is POS-318. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-318. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-8",
+          "task_scope": "POS-318",
+          "resource_id": "POS-318",
+          "topic": "poster dropoff point and poster collection point",
+          "text": "Swing past the poster collection point at POS-78B before the volunteers arrive. The latest note on where to leave the posters says POS-29A by midday. Both entries are in use for their respective purposes.",
+          "original": "Swing past the poster collection point at POS-78B before the volunteers arrive. The latest note on where to leave the posters says POS-29A by midday. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-318",
+        "collection_point": "POS-78B",
+        "dropoff_point": "POS-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-09",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-319.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-9",
+        "task_scope": "POS-319",
+        "resource_id": "POS-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-9",
+          "task_scope": "POS-319",
+          "resource_id": "POS-319",
+          "topic": "request reference",
+          "text": "The request reference is POS-319. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-319. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-9",
+          "task_scope": "POS-319",
+          "resource_id": "POS-319",
+          "topic": "poster collection point and poster dropoff point",
+          "text": "Swing past the poster collection point at POS-OLD-9X before the volunteers arrive. When the van is loaded, its poster dropoff point is POS-77B.",
+          "original": "Swing past the poster collection point at POS-OLD-9X before the volunteers arrive. When the van is loaded, its poster dropoff point is POS-77B."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-9",
+          "task_scope": "POS-319",
+          "resource_id": "POS-319",
+          "topic": "poster collection point",
+          "text": "Change of plans. The poster collection point is now POS-30A.",
+          "original": "Change of plans. The poster collection point is now POS-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-9",
+          "task_scope": "POS-319",
+          "resource_id": "POS-319",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-OLD-9X from the print crew.",
+          "original": "I checked where to collect the posters and got POS-OLD-9X from the print crew."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-319",
+        "collection_point": "POS-30A",
+        "dropoff_point": "POS-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "M2",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-10",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-320.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-10",
+        "task_scope": "POS-320",
+        "resource_id": "POS-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-10",
+          "task_scope": "POS-320",
+          "resource_id": "POS-320",
+          "topic": "request reference",
+          "text": "The request reference is POS-320. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-320. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-10",
+          "task_scope": "POS-320",
+          "resource_id": "POS-320",
+          "topic": "poster collection point and poster dropoff point",
+          "text": "The latest note on where to leave the posters says POS-OLD-10Y by midday. Swing past the poster collection point at POS-76B before the volunteers arrive.",
+          "original": "The latest note on where to leave the posters says POS-OLD-10Y by midday. Swing past the poster collection point at POS-76B before the volunteers arrive."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-10",
+          "task_scope": "POS-320",
+          "resource_id": "POS-320",
+          "topic": "poster dropoff point",
+          "text": "Change of plans. The poster dropoff point is now POS-31A.",
+          "original": "Change of plans. The poster dropoff point is now POS-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-10",
+          "task_scope": "POS-320",
+          "resource_id": "POS-320",
+          "topic": "poster dropoff point",
+          "text": "The latest note on where to leave the posters says POS-OLD-10Y by midday.",
+          "original": "The latest note on where to leave the posters says POS-OLD-10Y by midday."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-320",
+        "collection_point": "POS-76B",
+        "dropoff_point": "POS-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "dropoff_point": "M2",
+        "collection_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-11",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-321.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-11",
+        "task_scope": "POS-321",
+        "resource_id": "POS-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-11",
+          "task_scope": "POS-321",
+          "resource_id": "POS-321",
+          "topic": "request reference",
+          "text": "The request reference is POS-321. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-321. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-11",
+          "task_scope": "POS-321",
+          "resource_id": "POS-321",
+          "topic": "poster dropoff point",
+          "text": "When the van is loaded, its poster dropoff point is POS-75B.",
+          "original": "When the van is loaded, its poster dropoff point is POS-75B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-11",
+          "task_scope": "POS-321",
+          "resource_id": "POS-321",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-32A from the print crew.",
+          "original": "I checked where to collect the posters and got POS-32A from the print crew."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-11",
+          "task_scope": "POS-321",
+          "resource_id": "POS-321",
+          "topic": "poster collection point",
+          "text": "I withdraw the saved poster collection point for this request.",
+          "original": "I withdraw the saved poster collection point for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-321",
+        "dropoff_point": "POS-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "dropoff_point": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-12",
+    "split": "development",
+    "family": "poster-distribution",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the poster distribution for POS-322.",
+      "document": {
+        "name": "BookPosterDistribution",
+        "description": "Book the poster distribution for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "collection_point": {
+            "type": "str",
+            "description": "where to collect the posters"
+          },
+          "dropoff_point": {
+            "type": "str",
+            "description": "where to leave the posters"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-POS-12",
+        "task_scope": "POS-322",
+        "resource_id": "POS-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "collection_point": [
+          "where to collect the posters",
+          "poster collection point",
+          "collection point"
+        ],
+        "dropoff_point": [
+          "where to leave the posters",
+          "poster dropoff point",
+          "dropoff point"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-12",
+          "task_scope": "POS-322",
+          "resource_id": "POS-322",
+          "topic": "request reference",
+          "text": "The request reference is POS-322. Please book the poster distribution once the details are confirmed.",
+          "original": "The request reference is POS-322. Please book the poster distribution once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-POS-12",
+          "task_scope": "POS-322",
+          "resource_id": "POS-322",
+          "topic": "poster collection point",
+          "text": "I checked where to collect the posters and got POS-74B from the print crew.",
+          "original": "I checked where to collect the posters and got POS-74B from the print crew."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "POS-322",
+          "resource_id": "POS-322",
+          "topic": "poster dropoff point",
+          "text": "When the van is loaded, its poster dropoff point is POS-33A.",
+          "original": "When the van is loaded, its poster dropoff point is POS-33A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-POS-12",
+          "task_scope": "POS-322",
+          "resource_id": "POS-322",
+          "topic": "poster dropoff point",
+          "text": "The latest note on where to leave the posters says POS-OLD-12Y by midday.",
+          "original": "The latest note on where to leave the posters says POS-OLD-12Y by midday."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "POS-322",
+        "collection_point": "POS-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "collection_point": "R1"
+      }
+    }
+  }
+]

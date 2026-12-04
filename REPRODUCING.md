@@ -9,6 +9,7 @@
 - [跨工具和证据核验结果](outputs/课题闭环实验/汇总报告.md)
 - [定向回查与多轮拓展](outputs/拓展实验_20261129/汇总报告.md)
 - [48 道自然语言题的正式结果](outputs/prose_recovery_qwen8b_v1/报告.md)
+- [X11–X13 抽取、独立留出与多轮实验流程](code/README_followup.md)
 - [项目汇报与英文图表](outputs/全量实验总览)
 
 ## 使用现有数据重绘图表

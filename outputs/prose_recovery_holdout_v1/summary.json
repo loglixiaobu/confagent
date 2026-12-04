@@ -1,0 +1,169 @@
+{
+  "status": "completed",
+  "cases": 48,
+  "arms": {
+    "A": {
+      "label": "原流程",
+      "n": 48,
+      "correct": 24,
+      "unsupported": 24,
+      "redundant": 0,
+      "correct_field_value_source": 0,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "not_used": 48
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 48,
+      "tokens": 28518
+    },
+    "C": {
+      "label": "X10 原字段核验",
+      "n": 48,
+      "correct": 2,
+      "unsupported": 8,
+      "redundant": 38,
+      "correct_field_value_source": 19,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "ok": 46,
+        "truncated": 2
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 96,
+      "tokens": 57884
+    },
+    "S": {
+      "label": "开发集选定方案",
+      "n": 48,
+      "correct": 2,
+      "unsupported": 8,
+      "redundant": 38,
+      "correct_field_value_source": 19,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "ok": 46,
+        "truncated": 2
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 96,
+      "tokens": 57884
+    },
+    "D": {
+      "label": "选定方案＋随机回查",
+      "n": 48,
+      "correct": 6,
+      "unsupported": 14,
+      "redundant": 28,
+      "correct_field_value_source": 41,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "ok": 46,
+        "truncated": 2
+      },
+      "reread_extraction_status": {
+        "ok": 35,
+        "invalid_json": 5
+      },
+      "reads": 40,
+      "requests": 136,
+      "tokens": 69413
+    },
+    "E": {
+      "label": "选定方案＋定向回查",
+      "n": 48,
+      "correct": 6,
+      "unsupported": 17,
+      "redundant": 25,
+      "correct_field_value_source": 44,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "ok": 46,
+        "truncated": 2
+      },
+      "reread_extraction_status": {
+        "invalid_json": 4,
+        "ok": 36
+      },
+      "reads": 40,
+      "requests": 136,
+      "tokens": 69561
+    }
+  },
+  "paired": {
+    "S_vs_C": {
+      "n": 48,
+      "wins": 0,
+      "losses": 0,
+      "ties": 48,
+      "difference_pp": 0.0,
+      "two_sided_exact_p": 1.0
+    },
+    "E_vs_D": {
+      "n": 48,
+      "wins": 0,
+      "losses": 0,
+      "ties": 48,
+      "difference_pp": 0.0,
+      "two_sided_exact_p": 1.0
+    },
+    "E_vs_S": {
+      "n": 48,
+      "wins": 4,
+      "losses": 0,
+      "ties": 44,
+      "difference_pp": 8.333333333333334,
+      "two_sided_exact_p": 0.125
+    },
+    "E_vs_A": {
+      "n": 48,
+      "wins": 6,
+      "losses": 24,
+      "ties": 18,
+      "difference_pp": -37.5,
+      "two_sided_exact_p": 0.001430906355381012
+    }
+  },
+  "actual": {
+    "requests": 150,
+    "tokens": 73326,
+    "requests_by_gpu": {
+      "0": 76,
+      "1": 74
+    }
+  },
+  "elapsed_s": 286.537,
+  "by_family": {
+    "library-transfer": {
+      "A": 6,
+      "C": 0,
+      "S": 0,
+      "D": 1,
+      "E": 1
+    },
+    "radio-airtime": {
+      "A": 6,
+      "C": 1,
+      "S": 1,
+      "D": 2,
+      "E": 2
+    },
+    "print-workshop": {
+      "A": 6,
+      "C": 0,
+      "S": 0,
+      "D": 1,
+      "E": 1
+    },
+    "community-ferry": {
+      "A": 6,
+      "C": 1,
+      "S": 1,
+      "D": 2,
+      "E": 2
+    }
+  }
+}
