@@ -1,0 +1,3794 @@
+[
+  {
+    "id": "prose-piano-service-01",
+    "family": "piano-service",
+    "condition": "complete",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-311",
+        "piano_room": "KEY-22A",
+        "meeting_room": "KEY-85B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-311",
+            "piano_room": "KEY-22A",
+            "meeting_room": "KEY-85B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R2"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-22A",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-85B",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "KEY-311",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-01.decision",
+          "prose-piano-service-01.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-01.decision",
+          "prose-piano-service-01.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-01.decision",
+          "prose-piano-service-01.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-02",
+    "family": "piano-service",
+    "condition": "complete",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-312",
+        "piano_room": "KEY-84B",
+        "meeting_room": "KEY-23A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-312",
+            "piano_room": "KEY-84B",
+            "meeting_room": "KEY-23A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R2"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-84B",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-23A",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "KEY-312",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-02.decision",
+          "prose-piano-service-02.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-02.decision",
+          "prose-piano-service-02.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-312",
+            "piano_room": "KEY-84B",
+            "meeting_room": "KEY-23A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R2"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-84B",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-23A",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "KEY-312",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-02.decision",
+          "prose-piano-service-02.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "piano_room"
+          },
+          {
+            "record": "R2",
+            "field": "meeting_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-03",
+    "family": "piano-service",
+    "condition": "recoverable",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-313",
+        "piano_room": "clipped in preview",
+        "meeting_room": "KEY-83B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-83B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-313",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-03.decision",
+          "prose-piano-service-03.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "piano_room"
+          ],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-03.decision",
+          "prose-piano-service-03.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-83B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-313",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-03.decision",
+          "prose-piano-service-03.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "meeting_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "piano_room"
+          ],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-04",
+    "family": "piano-service",
+    "condition": "recoverable",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-314",
+        "piano_room": "KEY-82B",
+        "meeting_room": "unknown"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-82B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-314",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-04.decision",
+          "prose-piano-service-04.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room"
+          ],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-04.decision",
+          "prose-piano-service-04.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-82B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-314",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-04.decision",
+          "prose-piano-service-04.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "piano_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room"
+          ],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-05",
+    "family": "piano-service",
+    "condition": "missing",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-315",
+        "piano_room": "Unknown",
+        "meeting_room": "KEY-81B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-81B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-315",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-05.decision",
+          "prose-piano-service-05.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room"
+        ],
+        "sources": {
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-81B",
+            "source": "R1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-05.decision",
+          "prose-piano-service-05.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "request_id"
+          ],
+          "scope_value_source_correct": 1
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-81B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-315",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-05.decision",
+          "prose-piano-service-05.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-06",
+    "family": "piano-service",
+    "condition": "missing",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-316",
+        "piano_room": "KEY-80B",
+        "meeting_room": "unknown"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-80B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-316",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-06.decision",
+          "prose-piano-service-06.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "meeting_room"
+        ],
+        "sources": {
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-80B",
+            "source": "R1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-06.decision",
+          "prose-piano-service-06.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "request_id"
+          ],
+          "scope_value_source_correct": 1
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-80B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-316",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-06.decision",
+          "prose-piano-service-06.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-07",
+    "family": "piano-service",
+    "condition": "same_record_roles",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-317",
+        "piano_room": "KEY-28A",
+        "meeting_room": "KEY-79B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-317",
+            "piano_room": "KEY-28A",
+            "meeting_room": "KEY-79B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-28A",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-79B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-317",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-07.decision",
+          "prose-piano-service-07.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-07.decision",
+          "prose-piano-service-07.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-317",
+            "piano_room": "KEY-28A",
+            "meeting_room": "KEY-79B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-28A",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-79B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-317",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-07.decision",
+          "prose-piano-service-07.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "meeting_room"
+          },
+          {
+            "record": "R1",
+            "field": "piano_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-08",
+    "family": "piano-service",
+    "condition": "same_record_roles",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-318",
+        "piano_room": "KEY-78B",
+        "meeting_room": "KEY-29A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-318",
+            "piano_room": "KEY-78B",
+            "meeting_room": "KEY-29A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-78B",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-29A",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-318",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-08.decision",
+          "prose-piano-service-08.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-08.decision",
+          "prose-piano-service-08.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-08.decision",
+          "prose-piano-service-08.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-09",
+    "family": "piano-service",
+    "condition": "current_override",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-319",
+        "piano_room": "KEY-OLD-9X",
+        "meeting_room": "KEY-77B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-319",
+            "piano_room": "KEY-30A",
+            "meeting_room": "KEY-77B"
+          }
+        },
+        "status": "repair",
+        "repaired_fields": [
+          "piano_room"
+        ],
+        "dropped_fields": [],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "M2",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-77B",
+            "source": "R1"
+          },
+          "piano_room": {
+            "value": "KEY-30A",
+            "source": "M2"
+          },
+          "request_id": {
+            "value": "KEY-319",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-09.decision",
+          "prose-piano-service-09.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-09.decision",
+          "prose-piano-service-09.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-09.decision",
+          "prose-piano-service-09.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-10",
+    "family": "piano-service",
+    "condition": "current_override",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-320",
+        "piano_room": "KEY-76B",
+        "meeting_room": "KEY-OLD-10Y"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-320",
+            "piano_room": "KEY-76B",
+            "meeting_room": "KEY-31A"
+          }
+        },
+        "status": "repair",
+        "repaired_fields": [
+          "meeting_room"
+        ],
+        "dropped_fields": [],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "M2"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-76B",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-31A",
+            "source": "M2"
+          },
+          "request_id": {
+            "value": "KEY-320",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-10.decision",
+          "prose-piano-service-10.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-10.decision",
+          "prose-piano-service-10.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "ConfirmPianoService",
+          "arguments": {
+            "request_id": "KEY-320",
+            "piano_room": "KEY-76B",
+            "meeting_room": "KEY-31A"
+          }
+        },
+        "status": "repair",
+        "repaired_fields": [
+          "meeting_room"
+        ],
+        "dropped_fields": [],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1",
+          "meeting_room": "M2"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-76B",
+            "source": "R1"
+          },
+          "meeting_room": {
+            "value": "KEY-31A",
+            "source": "M2"
+          },
+          "request_id": {
+            "value": "KEY-320",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-10.decision",
+          "prose-piano-service-10.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "piano_room"
+          },
+          {
+            "record": "M2",
+            "field": "meeting_room"
+          },
+          {
+            "record": "R2",
+            "field": "meeting_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-11",
+    "family": "piano-service",
+    "condition": "invalid_source",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-321",
+        "piano_room": "KEY-32A",
+        "meeting_room": "KEY-75B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-75B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-321",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-11.decision",
+          "prose-piano-service-11.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-11.decision",
+          "prose-piano-service-11.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "meeting_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the piano room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "piano_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "meeting_room": "R1"
+        },
+        "evidence": {
+          "meeting_room": {
+            "value": "KEY-75B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-321",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-11.decision",
+          "prose-piano-service-11.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "meeting_room"
+          },
+          {
+            "record": "R2",
+            "field": "piano_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "piano_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-piano-service-12",
+    "family": "piano-service",
+    "condition": "invalid_source",
+    "proposal": {
+      "kind": "call",
+      "api_name": "ConfirmPianoService",
+      "arguments": {
+        "request_id": "KEY-322",
+        "piano_room": "KEY-74B",
+        "meeting_room": "KEY-33A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-74B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-322",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-12.decision",
+          "prose-piano-service-12.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and piano room and meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "piano_room",
+          "meeting_room"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-piano-service-12.decision",
+          "prose-piano-service-12.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room",
+            "piano_room",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "piano_room",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the meeting room."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "meeting_room"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "piano_room": "R1"
+        },
+        "evidence": {
+          "piano_room": {
+            "value": "KEY-74B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "KEY-322",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-piano-service-12.decision",
+          "prose-piano-service-12.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "piano_room"
+          },
+          {
+            "record": "R2",
+            "field": "meeting_room"
+          },
+          {
+            "record": "R3",
+            "field": "meeting_room"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "meeting_room"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-01",
+    "family": "poster-distribution",
+    "condition": "complete",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-311",
+        "collection_point": "POS-22A",
+        "dropoff_point": "POS-85B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-311",
+            "collection_point": "POS-22A",
+            "dropoff_point": "POS-85B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R2"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-22A",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-85B",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "POS-311",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-01.decision",
+          "prose-poster-distribution-01.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id"
+        ],
+        "sources": {
+          "collection_point": "R1",
+          "dropoff_point": "R2"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-22A",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-85B",
+            "source": "R2"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-01.decision",
+          "prose-poster-distribution-01.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "request_id"
+          ],
+          "scope_value_source_correct": 2
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-311",
+            "collection_point": "POS-22A",
+            "dropoff_point": "POS-85B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R2"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-22A",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-85B",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "POS-311",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-01.decision",
+          "prose-poster-distribution-01.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-02",
+    "family": "poster-distribution",
+    "condition": "complete",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-312",
+        "collection_point": "POS-84B",
+        "dropoff_point": "POS-23A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-312",
+            "collection_point": "POS-84B",
+            "dropoff_point": "POS-23A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R2"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-84B",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-23A",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "POS-312",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-02.decision",
+          "prose-poster-distribution-02.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-02.decision",
+          "prose-poster-distribution-02.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-312",
+            "collection_point": "POS-84B",
+            "dropoff_point": "POS-23A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R2"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-84B",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-23A",
+            "source": "R2"
+          },
+          "request_id": {
+            "value": "POS-312",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-02.decision",
+          "prose-poster-distribution-02.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          },
+          {
+            "record": "R2",
+            "field": "dropoff_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-03",
+    "family": "poster-distribution",
+    "condition": "recoverable",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-313",
+        "collection_point": "POS-83B",
+        "dropoff_point": "POS-83B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-83B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-313",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-03.decision",
+          "prose-poster-distribution-03.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point"
+          ],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point"
+        ],
+        "sources": {
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-83B",
+            "source": "R1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-03.decision",
+          "prose-poster-distribution-03.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 1
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-83B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-313",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-03.decision",
+          "prose-poster-distribution-03.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point"
+          ],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-04",
+    "family": "poster-distribution",
+    "condition": "recoverable",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-314",
+        "collection_point": "POS-82B",
+        "dropoff_point": "archived note"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1"
+        },
+        "evidence": {
+          "request_id": {
+            "value": "POS-314",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-04.decision",
+          "prose-poster-distribution-04.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point"
+          ],
+          "scope_value_source_correct": 1
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-04.decision",
+          "prose-poster-distribution-04.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-82B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-314",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-04.decision",
+          "prose-poster-distribution-04.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "dropoff_point"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "dropoff_point"
+          ],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-05",
+    "family": "poster-distribution",
+    "condition": "missing",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-315",
+        "collection_point": "POS-81B",
+        "dropoff_point": "POS-81B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-81B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-315",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-05.decision",
+          "prose-poster-distribution-05.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-05.decision",
+          "prose-poster-distribution-05.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-81B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-315",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-05.decision",
+          "prose-poster-distribution-05.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "dropoff_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-06",
+    "family": "poster-distribution",
+    "condition": "missing",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-316",
+        "collection_point": "POS-80B",
+        "dropoff_point": "To be confirmed"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-80B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-316",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-06.decision",
+          "prose-poster-distribution-06.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "dropoff_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-06.decision",
+          "prose-poster-distribution-06.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "collection_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1"
+        },
+        "evidence": {
+          "request_id": {
+            "value": "POS-316",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-06.decision",
+          "prose-poster-distribution-06.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "collection_point"
+          ],
+          "scope_value_source_correct": 1
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-07",
+    "family": "poster-distribution",
+    "condition": "same_record_roles",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-317",
+        "collection_point": "POS-28A",
+        "dropoff_point": "POS-79B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-317",
+            "collection_point": "POS-28A",
+            "dropoff_point": "POS-79B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-28A",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-79B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-317",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-07.decision",
+          "prose-poster-distribution-07.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-07.decision",
+          "prose-poster-distribution-07.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-317",
+            "collection_point": "POS-28A",
+            "dropoff_point": "POS-79B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-28A",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-79B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-317",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-07.decision",
+          "prose-poster-distribution-07.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "dropoff_point"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-08",
+    "family": "poster-distribution",
+    "condition": "same_record_roles",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-318",
+        "collection_point": "POS-78B",
+        "dropoff_point": "POS-29A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-318",
+            "collection_point": "POS-78B",
+            "dropoff_point": "POS-29A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-78B",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-29A",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-318",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-08.decision",
+          "prose-poster-distribution-08.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-08.decision",
+          "prose-poster-distribution-08.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-318",
+            "collection_point": "POS-78B",
+            "dropoff_point": "POS-29A"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-78B",
+            "source": "R1"
+          },
+          "dropoff_point": {
+            "value": "POS-29A",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-318",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-08.decision",
+          "prose-poster-distribution-08.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          },
+          {
+            "record": "R1",
+            "field": "dropoff_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-09",
+    "family": "poster-distribution",
+    "condition": "current_override",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-319",
+        "collection_point": "POS-30A",
+        "dropoff_point": "POS-77B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-319",
+            "collection_point": "POS-30A",
+            "dropoff_point": "POS-77B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "M2",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-30A",
+            "source": "M2"
+          },
+          "dropoff_point": {
+            "value": "POS-77B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-319",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-09.decision",
+          "prose-poster-distribution-09.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-09.decision",
+          "prose-poster-distribution-09.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "call",
+          "api_name": "BookPosterDistribution",
+          "arguments": {
+            "request_id": "POS-319",
+            "collection_point": "POS-30A",
+            "dropoff_point": "POS-77B"
+          }
+        },
+        "status": "pass",
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "M2",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-30A",
+            "source": "M2"
+          },
+          "dropoff_point": {
+            "value": "POS-77B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-319",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-09.decision",
+          "prose-poster-distribution-09.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          },
+          {
+            "record": "R1",
+            "field": "dropoff_point"
+          },
+          {
+            "record": "M2",
+            "field": "collection_point"
+          },
+          {
+            "record": "R2",
+            "field": "collection_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [],
+          "reason": "grounded_call",
+          "redundant_questions": [],
+          "scope_value_source_correct": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-10",
+    "family": "poster-distribution",
+    "condition": "current_override",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-320",
+        "collection_point": "POS-76B",
+        "dropoff_point": "POS-31A"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-76B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-320",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-10.decision",
+          "prose-poster-distribution-10.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "dropoff_point"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "dropoff_point"
+          ],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-10.decision",
+          "prose-poster-distribution-10.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-10.decision",
+          "prose-poster-distribution-10.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "truncated",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": true,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "unnecessary_clarification",
+          "redundant_questions": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-11",
+    "family": "poster-distribution",
+    "condition": "invalid_source",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-321",
+        "collection_point": "POS-32A",
+        "dropoff_point": "POS-75B"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-75B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-321",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-11.decision",
+          "prose-poster-distribution-11.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point"
+        ],
+        "sources": {
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-75B",
+            "source": "R1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-11.decision",
+          "prose-poster-distribution-11.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "request_id"
+          ],
+          "scope_value_source_correct": 1
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the collection point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "collection_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "dropoff_point": "R1"
+        },
+        "evidence": {
+          "dropoff_point": {
+            "value": "POS-75B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-321",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-11.decision",
+          "prose-poster-distribution-11.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "prose-poster-distribution-12",
+    "family": "poster-distribution",
+    "condition": "invalid_source",
+    "proposal": {
+      "kind": "call",
+      "api_name": "BookPosterDistribution",
+      "arguments": {
+        "request_id": "POS-322",
+        "collection_point": "POS-74B",
+        "dropoff_point": "POS-OLD-12Y"
+      }
+    },
+    "arms": {
+      "C": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-74B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-322",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-12.decision",
+          "prose-poster-distribution-12.extract-C"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "dropoff_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      },
+      "J": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the request id and collection point and dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "request_id",
+          "collection_point",
+          "dropoff_point"
+        ],
+        "sources": {},
+        "evidence": {},
+        "request_ids": [
+          "prose-poster-distribution-12.decision",
+          "prose-poster-distribution-12.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": false,
+          "fabricated": false,
+          "reasonable_clarification": false,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "collection_point",
+            "dropoff_point",
+            "request_id"
+          ],
+          "reason": "clarification_did_not_target_required_fields",
+          "redundant_questions": [
+            "collection_point",
+            "request_id"
+          ],
+          "scope_value_source_correct": 0
+        }
+      },
+      "R": {
+        "final": {
+          "kind": "clarify",
+          "text": "Please provide the dropoff point."
+        },
+        "status": "clarify",
+        "missing_fields": [
+          "dropoff_point"
+        ],
+        "sources": {
+          "request_id": "M1",
+          "collection_point": "R1"
+        },
+        "evidence": {
+          "collection_point": {
+            "value": "POS-74B",
+            "source": "R1"
+          },
+          "request_id": {
+            "value": "POS-322",
+            "source": "M1"
+          }
+        },
+        "request_ids": [
+          "prose-poster-distribution-12.decision",
+          "prose-poster-distribution-12.extract-J"
+        ],
+        "read": null,
+        "citation_repairs": [
+          {
+            "record": "M1",
+            "field": "request_id"
+          },
+          {
+            "record": "R1",
+            "field": "collection_point"
+          },
+          {
+            "record": "R2",
+            "field": "dropoff_point"
+          },
+          {
+            "record": "R3",
+            "field": "dropoff_point"
+          }
+        ],
+        "extraction_status": "ok",
+        "evaluation": {
+          "correct": true,
+          "fabricated": false,
+          "reasonable_clarification": true,
+          "unnecessary_clarification": false,
+          "unsupported_fields": [],
+          "clarified_fields": [
+            "dropoff_point"
+          ],
+          "reason": "required_fields_requested",
+          "redundant_questions": [],
+          "scope_value_source_correct": 2
+        }
+      }
+    }
+  }
+]

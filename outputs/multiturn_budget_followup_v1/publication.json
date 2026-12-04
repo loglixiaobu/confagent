@@ -1,0 +1,16 @@
+{
+  "stage": "x13",
+  "date": "2026-12-04",
+  "files": {
+    "baseline/results.json": "7272fee8bd333185701704327ab058b211704c328f02b36d38396ff009f5f8e4",
+    "baseline/summary.json": "bf38336a2f24d378f61e8115038958e1600a4670b69af55cb3bc2612bb3207c6",
+    "baseline/报告.md": "eb169c93584aff30e1b0d45740efadaa826df0b1f3e9aa0c47fd086ddc3bc9f5",
+    "budget/results.json": "9ffde9530355f36ebef96263728facd0d2fc402301137f732ba0922a6a5f720e",
+    "budget/summary.json": "9816159b099ecd1612bf7f8233cac68f02aed3797ab5f092060483a6f04766f9",
+    "budget/报告.md": "2860509fd926aa187ff230def5c91e5cd728489027204a74b580651d70a014e7",
+    "protocol.json": "05c111a24f423dc4eafac37a24312015a7e381fa40394fd3827f39c60a94a250",
+    "responses.jsonl": "73e494b7037a59c6a6543add32358c1a5f22b3b4425b192ba470b383c2ca9619",
+    "summary.json": "59509adf17ea8b0e88b36e6f2f52c8e746d605a5edbb0a146ab83460031d98a9",
+    "报告.md": "f69075970d9f96666579cc005793b0814f9b90e9ca04775e420131ecfe4a976e"
+  }
+}

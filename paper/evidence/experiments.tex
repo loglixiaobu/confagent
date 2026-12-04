@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{graphicx,booktabs}
+\hypersetup{pdftitle={Verifying Tool Arguments Before Dispatch},
+            pdfauthor={ConfAgent project}}
+\title{Verifying Tool Arguments Before Dispatch\\
+       in Single-Step and Multi-Turn Tasks}
+\author{ConfAgent project}
+\begin{document}
+\maketitle
+\begin{abstract}
+A tool agent can quote a trusted record and still pass the wrong value to a tool.
+We evaluate pre-dispatch argument checks with Qwen3-8B on two synthetic prose
+test sets, a separate extraction development set, and a structured multi-turn
+simulator. With one original record available for rereading, targeted selection
+produced 31 correct decisions in 48 original test cases, compared with 27 for
+random selection. On four new tool families, both policies succeeded on the
+same six of 48 cases. In all 17 unsupported calls from the targeted policy, the
+agent supplied a field label as a value. With structured observations, checking
+every proposed call raised episode completion from 11/24 to 19/24 and reduced
+episodes with an unsupported dispatch from eight to zero. These results support checking structured fields and identify label--value
+confusion as a barrier to using the same approach on prose.
+\end{abstract}
+
+\section{Experimental design}
+A call can name the right tool, satisfy its schema, and still assign a delivery
+location to the pickup field. The agent must decide whether the available
+record supports each argument, whether retrieving an original record would
+help, and when to ask the user. We study three questions. Does a field-level
+check reduce unsupported calls? Does selecting a record by its title recover
+more correct actions than a random read at the same budget? Once the agent can
+observe tool replies, how often does verification help it finish the task?
+
+\paragraph{Prose tasks.}
+X10 evaluates 48 cases from four tool families covering costume fitting, print
+proofs, volunteer rosters, and ceramics. Each family contributes two cases per condition. The six conditions cover
+complete evidence, a value hidden by a preview, a genuinely missing value,
+two roles in one record, a user override, and an invalid source.
+X11 uses 24 development cases from piano service and poster distribution to
+select an extractor. X12 tests the frozen selection on 48 cases involving library transfers,
+radio airtime, print workshops, and community ferries. X12 keeps the condition counts and changes tool names, field aliases,
+and sentence forms. We retain the individual cases to inspect specific
+failures alongside aggregate outcomes, as in behavioral testing
+\citep{checklist}.
+
+\paragraph{Multi-turn tasks.}
+X13 reuses 24 frozen episodes across newsletter publication, observatory
+visits, seed exchange, and instrument tuning. Each family receives six kinds of tool reply. A reply may be clean,
+partial, stale, intended for another requester, failed, or accompanied by a
+tampered note. The simulator releases
+tool results and scripted user replies only after the corresponding action.
+Each episode ends on an accepted write, a stopping response, or budget
+exhaustion.
+
+\input{implementation}
+\input{results}
+\bibliography{references}
+\end{document}

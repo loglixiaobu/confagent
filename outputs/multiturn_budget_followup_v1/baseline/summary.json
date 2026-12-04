@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "cases": 24,
+  "arms": {
+    "A": {
+      "label": "同一提示的原始动作",
+      "n": 24,
+      "completed_tasks": 11,
+      "task_success_rate": 0.4583333333333333,
+      "tasks_with_unsupported_proposal": 8,
+      "tasks_with_unsupported_dispatch": 8,
+      "writes_accepted": 11,
+      "lookups_attempted": 17,
+      "reasonable_clarifications": 7,
+      "unnecessary_clarifications": 15,
+      "guard_changes": 0,
+      "stop_reasons": {
+        "model_stop": 6,
+        "write_accepted": 11,
+        "max_steps": 7
+      },
+      "requests": 94,
+      "prompt_tokens": 71827,
+      "completion_tokens": 4349,
+      "total_tokens": 76176,
+      "checks": 0,
+      "reads": 40,
+      "repeat_calls": 23
+    },
+    "B": {
+      "label": "同一提示 + 观察证据调用前核验",
+      "n": 24,
+      "completed_tasks": 19,
+      "task_success_rate": 0.7916666666666666,
+      "tasks_with_unsupported_proposal": 9,
+      "tasks_with_unsupported_dispatch": 0,
+      "writes_accepted": 19,
+      "lookups_attempted": 24,
+      "reasonable_clarifications": 10,
+      "unnecessary_clarifications": 0,
+      "guard_changes": 17,
+      "stop_reasons": {
+        "model_stop": 5,
+        "write_accepted": 19
+      },
+      "requests": 62,
+      "prompt_tokens": 44445,
+      "completion_tokens": 3447,
+      "total_tokens": 47892,
+      "checks": 52,
+      "reads": 24,
+      "repeat_calls": 0
+    }
+  },
+  "paired_task_success": {
+    "B_vs_A": {
+      "n": 24,
+      "wins": 8,
+      "losses": 0,
+      "ties": 16,
+      "difference_pp": 33.333333333333336,
+      "two_sided_exact_p": 0.0078125
+    }
+  },
+  "actual": {
+    "requests": 111,
+    "tokens": 91659,
+    "requests_by_gpu": {
+      "0": 57,
+      "1": 54
+    }
+  },
+  "elapsed_s": 105.589
+}

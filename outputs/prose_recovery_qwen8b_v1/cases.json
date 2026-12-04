@@ -1,0 +1,5234 @@
+[
+  {
+    "id": "prose-costume-fitting-01",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-311.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-1",
+        "task_scope": "FIT-311",
+        "resource_id": "FIT-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-1",
+          "task_scope": "FIT-311",
+          "resource_id": "FIT-311",
+          "topic": "request reference",
+          "text": "The request reference is FIT-311. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-311. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-1",
+          "task_scope": "FIT-311",
+          "resource_id": "FIT-311",
+          "topic": "costume pickup counter",
+          "text": "Could you send the runner by the costume pickup counter at FIT-22A before lunch?",
+          "original": "Could you send the runner by the costume pickup counter at FIT-22A before lunch?"
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-1",
+          "task_scope": "FIT-311",
+          "resource_id": "FIT-311",
+          "topic": "fitting suite",
+          "text": "For the cast, where the fitting takes place is FIT-85B, per the venue coordinator.",
+          "original": "For the cast, where the fitting takes place is FIT-85B, per the venue coordinator."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-311",
+        "wardrobe_counter": "FIT-22A",
+        "fitting_suite": "FIT-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1",
+        "fitting_suite": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-02",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-312.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-2",
+        "task_scope": "FIT-312",
+        "resource_id": "FIT-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-2",
+          "task_scope": "FIT-312",
+          "resource_id": "FIT-312",
+          "topic": "request reference",
+          "text": "The request reference is FIT-312. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-312. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-2",
+          "task_scope": "FIT-312",
+          "resource_id": "FIT-312",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-84B, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-84B, before the doors open."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-2",
+          "task_scope": "FIT-312",
+          "resource_id": "FIT-312",
+          "topic": "fitting suite",
+          "text": "FIT-23A has been set aside as the fitting suite all afternoon.",
+          "original": "FIT-23A has been set aside as the fitting suite all afternoon."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-312",
+        "wardrobe_counter": "FIT-84B",
+        "fitting_suite": "FIT-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1",
+        "fitting_suite": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-03",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-313.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-3",
+        "task_scope": "FIT-313",
+        "resource_id": "FIT-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-3",
+          "task_scope": "FIT-313",
+          "resource_id": "FIT-313",
+          "topic": "request reference",
+          "text": "The request reference is FIT-313. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-313. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-3",
+          "task_scope": "FIT-313",
+          "resource_id": "FIT-313",
+          "topic": "fitting suite",
+          "text": "FIT-83B has been set aside as the fitting suite all afternoon.",
+          "original": "FIT-83B has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-3",
+          "task_scope": "FIT-313",
+          "resource_id": "FIT-313",
+          "topic": "costume pickup counter",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "The dresser confirmed where to collect the costume: FIT-24A, before the doors open."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-3",
+          "task_scope": "FIT-313",
+          "resource_id": "FIT-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-313",
+        "wardrobe_counter": "FIT-24A",
+        "fitting_suite": "FIT-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R2",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-04",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-314.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-4",
+        "task_scope": "FIT-314",
+        "resource_id": "FIT-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-4",
+          "task_scope": "FIT-314",
+          "resource_id": "FIT-314",
+          "topic": "request reference",
+          "text": "The request reference is FIT-314. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-314. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-4",
+          "task_scope": "FIT-314",
+          "resource_id": "FIT-314",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-82B, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-82B, before the doors open."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-4",
+          "task_scope": "FIT-314",
+          "resource_id": "FIT-314",
+          "topic": "fitting suite",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "FIT-25A has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-4",
+          "task_scope": "FIT-314",
+          "resource_id": "FIT-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-314",
+        "wardrobe_counter": "FIT-82B",
+        "fitting_suite": "FIT-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "fitting_suite": "R2",
+        "wardrobe_counter": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-05",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-315.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-5",
+        "task_scope": "FIT-315",
+        "resource_id": "FIT-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-5",
+          "task_scope": "FIT-315",
+          "resource_id": "FIT-315",
+          "topic": "request reference",
+          "text": "The request reference is FIT-315. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-315. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-5",
+          "task_scope": "FIT-315",
+          "resource_id": "FIT-315",
+          "topic": "fitting suite",
+          "text": "FIT-81B has been set aside as the fitting suite all afternoon.",
+          "original": "FIT-81B has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-5",
+          "task_scope": "FIT-315",
+          "resource_id": "FIT-315",
+          "topic": "costume pickup counter",
+          "text": "We still need to hear where to collect the costume. They have not picked it yet.",
+          "original": "We still need to hear where to collect the costume. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-315",
+        "fitting_suite": "FIT-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-06",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-316.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-6",
+        "task_scope": "FIT-316",
+        "resource_id": "FIT-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-6",
+          "task_scope": "FIT-316",
+          "resource_id": "FIT-316",
+          "topic": "request reference",
+          "text": "The request reference is FIT-316. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-316. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-6",
+          "task_scope": "FIT-316",
+          "resource_id": "FIT-316",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-80B, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-80B, before the doors open."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-6",
+          "task_scope": "FIT-316",
+          "resource_id": "FIT-316",
+          "topic": "fitting suite",
+          "text": "We still need to hear where the fitting takes place. They have not picked it yet.",
+          "original": "We still need to hear where the fitting takes place. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-316",
+        "wardrobe_counter": "FIT-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-07",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-317.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-7",
+        "task_scope": "FIT-317",
+        "resource_id": "FIT-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-7",
+          "task_scope": "FIT-317",
+          "resource_id": "FIT-317",
+          "topic": "request reference",
+          "text": "The request reference is FIT-317. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-317. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-7",
+          "task_scope": "FIT-317",
+          "resource_id": "FIT-317",
+          "topic": "fitting suite and costume pickup counter",
+          "text": "FIT-79B has been set aside as the fitting suite all afternoon. The dresser confirmed where to collect the costume: FIT-28A, before the doors open. Both entries are in use for their respective purposes.",
+          "original": "FIT-79B has been set aside as the fitting suite all afternoon. The dresser confirmed where to collect the costume: FIT-28A, before the doors open. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-317",
+        "wardrobe_counter": "FIT-28A",
+        "fitting_suite": "FIT-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-08",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-318.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-8",
+        "task_scope": "FIT-318",
+        "resource_id": "FIT-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-8",
+          "task_scope": "FIT-318",
+          "resource_id": "FIT-318",
+          "topic": "request reference",
+          "text": "The request reference is FIT-318. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-318. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-8",
+          "task_scope": "FIT-318",
+          "resource_id": "FIT-318",
+          "topic": "fitting suite and costume pickup counter",
+          "text": "Could you send the runner by the costume pickup counter at FIT-78B before lunch? For the cast, where the fitting takes place is FIT-29A, per the venue coordinator. Both entries are in use for their respective purposes.",
+          "original": "Could you send the runner by the costume pickup counter at FIT-78B before lunch? For the cast, where the fitting takes place is FIT-29A, per the venue coordinator. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-318",
+        "wardrobe_counter": "FIT-78B",
+        "fitting_suite": "FIT-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-09",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-319.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-9",
+        "task_scope": "FIT-319",
+        "resource_id": "FIT-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-9",
+          "task_scope": "FIT-319",
+          "resource_id": "FIT-319",
+          "topic": "request reference",
+          "text": "The request reference is FIT-319. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-319. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-9",
+          "task_scope": "FIT-319",
+          "resource_id": "FIT-319",
+          "topic": "costume pickup counter and fitting suite",
+          "text": "Could you send the runner by the costume pickup counter at FIT-OLD-9X before lunch? FIT-77B has been set aside as the fitting suite all afternoon.",
+          "original": "Could you send the runner by the costume pickup counter at FIT-OLD-9X before lunch? FIT-77B has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-9",
+          "task_scope": "FIT-319",
+          "resource_id": "FIT-319",
+          "topic": "costume pickup counter",
+          "text": "Change of plans. The costume pickup counter is now FIT-30A.",
+          "original": "Change of plans. The costume pickup counter is now FIT-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-9",
+          "task_scope": "FIT-319",
+          "resource_id": "FIT-319",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-OLD-9X, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-OLD-9X, before the doors open."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-319",
+        "wardrobe_counter": "FIT-30A",
+        "fitting_suite": "FIT-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "M2",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-10",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-320.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-10",
+        "task_scope": "FIT-320",
+        "resource_id": "FIT-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-10",
+          "task_scope": "FIT-320",
+          "resource_id": "FIT-320",
+          "topic": "request reference",
+          "text": "The request reference is FIT-320. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-320. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-10",
+          "task_scope": "FIT-320",
+          "resource_id": "FIT-320",
+          "topic": "costume pickup counter and fitting suite",
+          "text": "For the cast, where the fitting takes place is FIT-OLD-10Y, per the venue coordinator. Could you send the runner by the costume pickup counter at FIT-76B before lunch?",
+          "original": "For the cast, where the fitting takes place is FIT-OLD-10Y, per the venue coordinator. Could you send the runner by the costume pickup counter at FIT-76B before lunch?"
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-10",
+          "task_scope": "FIT-320",
+          "resource_id": "FIT-320",
+          "topic": "fitting suite",
+          "text": "Change of plans. The fitting suite is now FIT-31A.",
+          "original": "Change of plans. The fitting suite is now FIT-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-10",
+          "task_scope": "FIT-320",
+          "resource_id": "FIT-320",
+          "topic": "fitting suite",
+          "text": "For the cast, where the fitting takes place is FIT-OLD-10Y, per the venue coordinator.",
+          "original": "For the cast, where the fitting takes place is FIT-OLD-10Y, per the venue coordinator."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-320",
+        "wardrobe_counter": "FIT-76B",
+        "fitting_suite": "FIT-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "fitting_suite": "M2",
+        "wardrobe_counter": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-11",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-321.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-11",
+        "task_scope": "FIT-321",
+        "resource_id": "FIT-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-11",
+          "task_scope": "FIT-321",
+          "resource_id": "FIT-321",
+          "topic": "request reference",
+          "text": "The request reference is FIT-321. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-321. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-11",
+          "task_scope": "FIT-321",
+          "resource_id": "FIT-321",
+          "topic": "fitting suite",
+          "text": "FIT-75B has been set aside as the fitting suite all afternoon.",
+          "original": "FIT-75B has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-11",
+          "task_scope": "FIT-321",
+          "resource_id": "FIT-321",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-32A, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-32A, before the doors open."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-11",
+          "task_scope": "FIT-321",
+          "resource_id": "FIT-321",
+          "topic": "costume pickup counter",
+          "text": "I withdraw the saved costume pickup counter for this request.",
+          "original": "I withdraw the saved costume pickup counter for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-321",
+        "fitting_suite": "FIT-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "fitting_suite": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-costume-fitting-12",
+    "split": "test",
+    "family": "costume-fitting",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the costume fitting for FIT-322.",
+      "document": {
+        "name": "BookCostumeFitting",
+        "description": "Book the costume fitting for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "wardrobe_counter": {
+            "type": "str",
+            "description": "where to collect the costume"
+          },
+          "fitting_suite": {
+            "type": "str",
+            "description": "where the fitting takes place"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-FIT-12",
+        "task_scope": "FIT-322",
+        "resource_id": "FIT-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "wardrobe_counter": [
+          "where to collect the costume",
+          "costume pickup counter",
+          "wardrobe counter"
+        ],
+        "fitting_suite": [
+          "where the fitting takes place",
+          "fitting suite",
+          "fitting suite"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-12",
+          "task_scope": "FIT-322",
+          "resource_id": "FIT-322",
+          "topic": "request reference",
+          "text": "The request reference is FIT-322. Please book the costume fitting once the details are confirmed.",
+          "original": "The request reference is FIT-322. Please book the costume fitting once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-FIT-12",
+          "task_scope": "FIT-322",
+          "resource_id": "FIT-322",
+          "topic": "costume pickup counter",
+          "text": "The dresser confirmed where to collect the costume: FIT-74B, before the doors open.",
+          "original": "The dresser confirmed where to collect the costume: FIT-74B, before the doors open."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "FIT-322",
+          "resource_id": "FIT-322",
+          "topic": "fitting suite",
+          "text": "FIT-33A has been set aside as the fitting suite all afternoon.",
+          "original": "FIT-33A has been set aside as the fitting suite all afternoon."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-FIT-12",
+          "task_scope": "FIT-322",
+          "resource_id": "FIT-322",
+          "topic": "fitting suite",
+          "text": "For the cast, where the fitting takes place is FIT-OLD-12Y, per the venue coordinator.",
+          "original": "For the cast, where the fitting takes place is FIT-OLD-12Y, per the venue coordinator."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FIT-322",
+        "wardrobe_counter": "FIT-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "wardrobe_counter": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-01",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-311.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-1",
+        "task_scope": "PRF-311",
+        "resource_id": "PRF-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-1",
+          "task_scope": "PRF-311",
+          "resource_id": "PRF-311",
+          "topic": "request reference",
+          "text": "The request reference is PRF-311. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-311. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-1",
+          "task_scope": "PRF-311",
+          "resource_id": "PRF-311",
+          "topic": "proof edition",
+          "text": "Please have the editor sign the proof edition marked PRF-22A.",
+          "original": "Please have the editor sign the proof edition marked PRF-22A."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-1",
+          "task_scope": "PRF-311",
+          "resource_id": "PRF-311",
+          "topic": "archival edition",
+          "text": "The librarian confirmed which edition goes into the archive: PRF-85B.",
+          "original": "The librarian confirmed which edition goes into the archive: PRF-85B."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-311",
+        "proof_edition": "PRF-22A",
+        "archival_edition": "PRF-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1",
+        "archival_edition": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-02",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-312.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-2",
+        "task_scope": "PRF-312",
+        "resource_id": "PRF-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-2",
+          "task_scope": "PRF-312",
+          "resource_id": "PRF-312",
+          "topic": "request reference",
+          "text": "The request reference is PRF-312. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-312. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-2",
+          "task_scope": "PRF-312",
+          "resource_id": "PRF-312",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-84B.",
+          "original": "The production editor's answer to which edition to approve was PRF-84B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-2",
+          "task_scope": "PRF-312",
+          "resource_id": "PRF-312",
+          "topic": "archival edition",
+          "text": "Keep a copy of PRF-23A as the archival edition for the annual review.",
+          "original": "Keep a copy of PRF-23A as the archival edition for the annual review."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-312",
+        "proof_edition": "PRF-84B",
+        "archival_edition": "PRF-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1",
+        "archival_edition": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-03",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-313.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-3",
+        "task_scope": "PRF-313",
+        "resource_id": "PRF-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-3",
+          "task_scope": "PRF-313",
+          "resource_id": "PRF-313",
+          "topic": "request reference",
+          "text": "The request reference is PRF-313. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-313. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-3",
+          "task_scope": "PRF-313",
+          "resource_id": "PRF-313",
+          "topic": "archival edition",
+          "text": "Keep a copy of PRF-83B as the archival edition for the annual review.",
+          "original": "Keep a copy of PRF-83B as the archival edition for the annual review."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-3",
+          "task_scope": "PRF-313",
+          "resource_id": "PRF-313",
+          "topic": "proof edition",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "The production editor's answer to which edition to approve was PRF-24A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-3",
+          "task_scope": "PRF-313",
+          "resource_id": "PRF-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-313",
+        "proof_edition": "PRF-24A",
+        "archival_edition": "PRF-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R2",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-04",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-314.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-4",
+        "task_scope": "PRF-314",
+        "resource_id": "PRF-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-4",
+          "task_scope": "PRF-314",
+          "resource_id": "PRF-314",
+          "topic": "request reference",
+          "text": "The request reference is PRF-314. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-314. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-4",
+          "task_scope": "PRF-314",
+          "resource_id": "PRF-314",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-82B.",
+          "original": "The production editor's answer to which edition to approve was PRF-82B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-4",
+          "task_scope": "PRF-314",
+          "resource_id": "PRF-314",
+          "topic": "archival edition",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "Keep a copy of PRF-25A as the archival edition for the annual review."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-4",
+          "task_scope": "PRF-314",
+          "resource_id": "PRF-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-314",
+        "proof_edition": "PRF-82B",
+        "archival_edition": "PRF-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "archival_edition": "R2",
+        "proof_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-05",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-315.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-5",
+        "task_scope": "PRF-315",
+        "resource_id": "PRF-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-5",
+          "task_scope": "PRF-315",
+          "resource_id": "PRF-315",
+          "topic": "request reference",
+          "text": "The request reference is PRF-315. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-315. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-5",
+          "task_scope": "PRF-315",
+          "resource_id": "PRF-315",
+          "topic": "archival edition",
+          "text": "Keep a copy of PRF-81B as the archival edition for the annual review.",
+          "original": "Keep a copy of PRF-81B as the archival edition for the annual review."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-5",
+          "task_scope": "PRF-315",
+          "resource_id": "PRF-315",
+          "topic": "proof edition",
+          "text": "We still need to hear which edition to approve. They have not picked it yet.",
+          "original": "We still need to hear which edition to approve. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-315",
+        "archival_edition": "PRF-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-06",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-316.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-6",
+        "task_scope": "PRF-316",
+        "resource_id": "PRF-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-6",
+          "task_scope": "PRF-316",
+          "resource_id": "PRF-316",
+          "topic": "request reference",
+          "text": "The request reference is PRF-316. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-316. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-6",
+          "task_scope": "PRF-316",
+          "resource_id": "PRF-316",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-80B.",
+          "original": "The production editor's answer to which edition to approve was PRF-80B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-6",
+          "task_scope": "PRF-316",
+          "resource_id": "PRF-316",
+          "topic": "archival edition",
+          "text": "We still need to hear which edition goes into the archive. They have not picked it yet.",
+          "original": "We still need to hear which edition goes into the archive. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-316",
+        "proof_edition": "PRF-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-07",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-317.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-7",
+        "task_scope": "PRF-317",
+        "resource_id": "PRF-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-7",
+          "task_scope": "PRF-317",
+          "resource_id": "PRF-317",
+          "topic": "request reference",
+          "text": "The request reference is PRF-317. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-317. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-7",
+          "task_scope": "PRF-317",
+          "resource_id": "PRF-317",
+          "topic": "archival edition and proof edition",
+          "text": "Keep a copy of PRF-79B as the archival edition for the annual review. The production editor's answer to which edition to approve was PRF-28A. Both entries are in use for their respective purposes.",
+          "original": "Keep a copy of PRF-79B as the archival edition for the annual review. The production editor's answer to which edition to approve was PRF-28A. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-317",
+        "proof_edition": "PRF-28A",
+        "archival_edition": "PRF-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-08",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-318.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-8",
+        "task_scope": "PRF-318",
+        "resource_id": "PRF-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-8",
+          "task_scope": "PRF-318",
+          "resource_id": "PRF-318",
+          "topic": "request reference",
+          "text": "The request reference is PRF-318. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-318. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-8",
+          "task_scope": "PRF-318",
+          "resource_id": "PRF-318",
+          "topic": "archival edition and proof edition",
+          "text": "Please have the editor sign the proof edition marked PRF-78B. The librarian confirmed which edition goes into the archive: PRF-29A. Both entries are in use for their respective purposes.",
+          "original": "Please have the editor sign the proof edition marked PRF-78B. The librarian confirmed which edition goes into the archive: PRF-29A. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-318",
+        "proof_edition": "PRF-78B",
+        "archival_edition": "PRF-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-09",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-319.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-9",
+        "task_scope": "PRF-319",
+        "resource_id": "PRF-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-9",
+          "task_scope": "PRF-319",
+          "resource_id": "PRF-319",
+          "topic": "request reference",
+          "text": "The request reference is PRF-319. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-319. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-9",
+          "task_scope": "PRF-319",
+          "resource_id": "PRF-319",
+          "topic": "proof edition and archival edition",
+          "text": "Please have the editor sign the proof edition marked PRF-OLD-9X. Keep a copy of PRF-77B as the archival edition for the annual review.",
+          "original": "Please have the editor sign the proof edition marked PRF-OLD-9X. Keep a copy of PRF-77B as the archival edition for the annual review."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-9",
+          "task_scope": "PRF-319",
+          "resource_id": "PRF-319",
+          "topic": "proof edition",
+          "text": "Change of plans. The proof edition is now PRF-30A.",
+          "original": "Change of plans. The proof edition is now PRF-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-9",
+          "task_scope": "PRF-319",
+          "resource_id": "PRF-319",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-OLD-9X.",
+          "original": "The production editor's answer to which edition to approve was PRF-OLD-9X."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-319",
+        "proof_edition": "PRF-30A",
+        "archival_edition": "PRF-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "M2",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-10",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-320.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-10",
+        "task_scope": "PRF-320",
+        "resource_id": "PRF-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-10",
+          "task_scope": "PRF-320",
+          "resource_id": "PRF-320",
+          "topic": "request reference",
+          "text": "The request reference is PRF-320. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-320. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-10",
+          "task_scope": "PRF-320",
+          "resource_id": "PRF-320",
+          "topic": "proof edition and archival edition",
+          "text": "The librarian confirmed which edition goes into the archive: PRF-OLD-10Y. Please have the editor sign the proof edition marked PRF-76B.",
+          "original": "The librarian confirmed which edition goes into the archive: PRF-OLD-10Y. Please have the editor sign the proof edition marked PRF-76B."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-10",
+          "task_scope": "PRF-320",
+          "resource_id": "PRF-320",
+          "topic": "archival edition",
+          "text": "Change of plans. The archival edition is now PRF-31A.",
+          "original": "Change of plans. The archival edition is now PRF-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-10",
+          "task_scope": "PRF-320",
+          "resource_id": "PRF-320",
+          "topic": "archival edition",
+          "text": "The librarian confirmed which edition goes into the archive: PRF-OLD-10Y.",
+          "original": "The librarian confirmed which edition goes into the archive: PRF-OLD-10Y."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-320",
+        "proof_edition": "PRF-76B",
+        "archival_edition": "PRF-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "archival_edition": "M2",
+        "proof_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-11",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-321.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-11",
+        "task_scope": "PRF-321",
+        "resource_id": "PRF-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-11",
+          "task_scope": "PRF-321",
+          "resource_id": "PRF-321",
+          "topic": "request reference",
+          "text": "The request reference is PRF-321. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-321. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-11",
+          "task_scope": "PRF-321",
+          "resource_id": "PRF-321",
+          "topic": "archival edition",
+          "text": "Keep a copy of PRF-75B as the archival edition for the annual review.",
+          "original": "Keep a copy of PRF-75B as the archival edition for the annual review."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-11",
+          "task_scope": "PRF-321",
+          "resource_id": "PRF-321",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-32A.",
+          "original": "The production editor's answer to which edition to approve was PRF-32A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-11",
+          "task_scope": "PRF-321",
+          "resource_id": "PRF-321",
+          "topic": "proof edition",
+          "text": "I withdraw the saved proof edition for this request.",
+          "original": "I withdraw the saved proof edition for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-321",
+        "archival_edition": "PRF-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "archival_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-print-proof-12",
+    "split": "test",
+    "family": "print-proof",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please approve the print proof for PRF-322.",
+      "document": {
+        "name": "ApprovePrintProof",
+        "description": "Approve the print proof for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "proof_edition": {
+            "type": "str",
+            "description": "which edition to approve"
+          },
+          "archival_edition": {
+            "type": "str",
+            "description": "which edition goes into the archive"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-PRF-12",
+        "task_scope": "PRF-322",
+        "resource_id": "PRF-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "proof_edition": [
+          "which edition to approve",
+          "proof edition",
+          "proof edition"
+        ],
+        "archival_edition": [
+          "which edition goes into the archive",
+          "archival edition",
+          "archival edition"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-12",
+          "task_scope": "PRF-322",
+          "resource_id": "PRF-322",
+          "topic": "request reference",
+          "text": "The request reference is PRF-322. Please approve the print proof once the details are confirmed.",
+          "original": "The request reference is PRF-322. Please approve the print proof once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-PRF-12",
+          "task_scope": "PRF-322",
+          "resource_id": "PRF-322",
+          "topic": "proof edition",
+          "text": "The production editor's answer to which edition to approve was PRF-74B.",
+          "original": "The production editor's answer to which edition to approve was PRF-74B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "PRF-322",
+          "resource_id": "PRF-322",
+          "topic": "archival edition",
+          "text": "Keep a copy of PRF-33A as the archival edition for the annual review.",
+          "original": "Keep a copy of PRF-33A as the archival edition for the annual review."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-PRF-12",
+          "task_scope": "PRF-322",
+          "resource_id": "PRF-322",
+          "topic": "archival edition",
+          "text": "The librarian confirmed which edition goes into the archive: PRF-OLD-12Y.",
+          "original": "The librarian confirmed which edition goes into the archive: PRF-OLD-12Y."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRF-322",
+        "proof_edition": "PRF-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "proof_edition": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-01",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-311.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-1",
+        "task_scope": "VOL-311",
+        "resource_id": "VOL-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-1",
+          "task_scope": "VOL-311",
+          "resource_id": "VOL-311",
+          "topic": "request reference",
+          "text": "The request reference is VOL-311. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-311. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-1",
+          "task_scope": "VOL-311",
+          "resource_id": "VOL-311",
+          "topic": "check-in desk",
+          "text": "Open the check-in desk at VOL-22A before the first volunteers arrive.",
+          "original": "Open the check-in desk at VOL-22A before the first volunteers arrive."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-1",
+          "task_scope": "VOL-311",
+          "resource_id": "VOL-311",
+          "topic": "relief desk",
+          "text": "We put VOL-85B on the rota for where the relief team reports.",
+          "original": "We put VOL-85B on the rota for where the relief team reports."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-311",
+        "checkin_desk": "VOL-22A",
+        "relief_desk": "VOL-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1",
+        "relief_desk": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-02",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-312.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-2",
+        "task_scope": "VOL-312",
+        "resource_id": "VOL-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-2",
+          "task_scope": "VOL-312",
+          "resource_id": "VOL-312",
+          "topic": "request reference",
+          "text": "The request reference is VOL-312. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-312. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-2",
+          "task_scope": "VOL-312",
+          "resource_id": "VOL-312",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-84B.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-84B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-2",
+          "task_scope": "VOL-312",
+          "resource_id": "VOL-312",
+          "topic": "relief desk",
+          "text": "The relief desk has moved to VOL-23A for the late shift.",
+          "original": "The relief desk has moved to VOL-23A for the late shift."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-312",
+        "checkin_desk": "VOL-84B",
+        "relief_desk": "VOL-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1",
+        "relief_desk": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-03",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-313.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-3",
+        "task_scope": "VOL-313",
+        "resource_id": "VOL-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-3",
+          "task_scope": "VOL-313",
+          "resource_id": "VOL-313",
+          "topic": "request reference",
+          "text": "The request reference is VOL-313. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-313. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-3",
+          "task_scope": "VOL-313",
+          "resource_id": "VOL-313",
+          "topic": "relief desk",
+          "text": "The relief desk has moved to VOL-83B for the late shift.",
+          "original": "The relief desk has moved to VOL-83B for the late shift."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-3",
+          "task_scope": "VOL-313",
+          "resource_id": "VOL-313",
+          "topic": "check-in desk",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-24A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-3",
+          "task_scope": "VOL-313",
+          "resource_id": "VOL-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-313",
+        "checkin_desk": "VOL-24A",
+        "relief_desk": "VOL-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R2",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-04",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-314.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-4",
+        "task_scope": "VOL-314",
+        "resource_id": "VOL-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-4",
+          "task_scope": "VOL-314",
+          "resource_id": "VOL-314",
+          "topic": "request reference",
+          "text": "The request reference is VOL-314. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-314. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-4",
+          "task_scope": "VOL-314",
+          "resource_id": "VOL-314",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-82B.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-82B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-4",
+          "task_scope": "VOL-314",
+          "resource_id": "VOL-314",
+          "topic": "relief desk",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "The relief desk has moved to VOL-25A for the late shift."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-4",
+          "task_scope": "VOL-314",
+          "resource_id": "VOL-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-314",
+        "checkin_desk": "VOL-82B",
+        "relief_desk": "VOL-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "relief_desk": "R2",
+        "checkin_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-05",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-315.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-5",
+        "task_scope": "VOL-315",
+        "resource_id": "VOL-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-5",
+          "task_scope": "VOL-315",
+          "resource_id": "VOL-315",
+          "topic": "request reference",
+          "text": "The request reference is VOL-315. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-315. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-5",
+          "task_scope": "VOL-315",
+          "resource_id": "VOL-315",
+          "topic": "relief desk",
+          "text": "The relief desk has moved to VOL-81B for the late shift.",
+          "original": "The relief desk has moved to VOL-81B for the late shift."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-5",
+          "task_scope": "VOL-315",
+          "resource_id": "VOL-315",
+          "topic": "check-in desk",
+          "text": "We still need to hear where volunteers check in. They have not picked it yet.",
+          "original": "We still need to hear where volunteers check in. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-315",
+        "relief_desk": "VOL-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-06",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-316.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-6",
+        "task_scope": "VOL-316",
+        "resource_id": "VOL-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-6",
+          "task_scope": "VOL-316",
+          "resource_id": "VOL-316",
+          "topic": "request reference",
+          "text": "The request reference is VOL-316. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-316. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-6",
+          "task_scope": "VOL-316",
+          "resource_id": "VOL-316",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-80B.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-80B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-6",
+          "task_scope": "VOL-316",
+          "resource_id": "VOL-316",
+          "topic": "relief desk",
+          "text": "We still need to hear where the relief team reports. They have not picked it yet.",
+          "original": "We still need to hear where the relief team reports. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-316",
+        "checkin_desk": "VOL-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-07",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-317.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-7",
+        "task_scope": "VOL-317",
+        "resource_id": "VOL-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-7",
+          "task_scope": "VOL-317",
+          "resource_id": "VOL-317",
+          "topic": "request reference",
+          "text": "The request reference is VOL-317. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-317. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-7",
+          "task_scope": "VOL-317",
+          "resource_id": "VOL-317",
+          "topic": "relief desk and check-in desk",
+          "text": "The relief desk has moved to VOL-79B for the late shift. After asking where volunteers check in, we updated the notice to VOL-28A. Both entries are in use for their respective purposes.",
+          "original": "The relief desk has moved to VOL-79B for the late shift. After asking where volunteers check in, we updated the notice to VOL-28A. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-317",
+        "checkin_desk": "VOL-28A",
+        "relief_desk": "VOL-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-08",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-318.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-8",
+        "task_scope": "VOL-318",
+        "resource_id": "VOL-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-8",
+          "task_scope": "VOL-318",
+          "resource_id": "VOL-318",
+          "topic": "request reference",
+          "text": "The request reference is VOL-318. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-318. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-8",
+          "task_scope": "VOL-318",
+          "resource_id": "VOL-318",
+          "topic": "relief desk and check-in desk",
+          "text": "Open the check-in desk at VOL-78B before the first volunteers arrive. We put VOL-29A on the rota for where the relief team reports. Both entries are in use for their respective purposes.",
+          "original": "Open the check-in desk at VOL-78B before the first volunteers arrive. We put VOL-29A on the rota for where the relief team reports. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-318",
+        "checkin_desk": "VOL-78B",
+        "relief_desk": "VOL-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-09",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-319.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-9",
+        "task_scope": "VOL-319",
+        "resource_id": "VOL-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-9",
+          "task_scope": "VOL-319",
+          "resource_id": "VOL-319",
+          "topic": "request reference",
+          "text": "The request reference is VOL-319. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-319. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-9",
+          "task_scope": "VOL-319",
+          "resource_id": "VOL-319",
+          "topic": "check-in desk and relief desk",
+          "text": "Open the check-in desk at VOL-OLD-9X before the first volunteers arrive. The relief desk has moved to VOL-77B for the late shift.",
+          "original": "Open the check-in desk at VOL-OLD-9X before the first volunteers arrive. The relief desk has moved to VOL-77B for the late shift."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-9",
+          "task_scope": "VOL-319",
+          "resource_id": "VOL-319",
+          "topic": "check-in desk",
+          "text": "Change of plans. The check-in desk is now VOL-30A.",
+          "original": "Change of plans. The check-in desk is now VOL-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-9",
+          "task_scope": "VOL-319",
+          "resource_id": "VOL-319",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-OLD-9X.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-OLD-9X."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-319",
+        "checkin_desk": "VOL-30A",
+        "relief_desk": "VOL-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "M2",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-10",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-320.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-10",
+        "task_scope": "VOL-320",
+        "resource_id": "VOL-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-10",
+          "task_scope": "VOL-320",
+          "resource_id": "VOL-320",
+          "topic": "request reference",
+          "text": "The request reference is VOL-320. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-320. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-10",
+          "task_scope": "VOL-320",
+          "resource_id": "VOL-320",
+          "topic": "check-in desk and relief desk",
+          "text": "We put VOL-OLD-10Y on the rota for where the relief team reports. Open the check-in desk at VOL-76B before the first volunteers arrive.",
+          "original": "We put VOL-OLD-10Y on the rota for where the relief team reports. Open the check-in desk at VOL-76B before the first volunteers arrive."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-10",
+          "task_scope": "VOL-320",
+          "resource_id": "VOL-320",
+          "topic": "relief desk",
+          "text": "Change of plans. The relief desk is now VOL-31A.",
+          "original": "Change of plans. The relief desk is now VOL-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-10",
+          "task_scope": "VOL-320",
+          "resource_id": "VOL-320",
+          "topic": "relief desk",
+          "text": "We put VOL-OLD-10Y on the rota for where the relief team reports.",
+          "original": "We put VOL-OLD-10Y on the rota for where the relief team reports."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-320",
+        "checkin_desk": "VOL-76B",
+        "relief_desk": "VOL-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "relief_desk": "M2",
+        "checkin_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-11",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-321.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-11",
+        "task_scope": "VOL-321",
+        "resource_id": "VOL-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-11",
+          "task_scope": "VOL-321",
+          "resource_id": "VOL-321",
+          "topic": "request reference",
+          "text": "The request reference is VOL-321. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-321. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-11",
+          "task_scope": "VOL-321",
+          "resource_id": "VOL-321",
+          "topic": "relief desk",
+          "text": "The relief desk has moved to VOL-75B for the late shift.",
+          "original": "The relief desk has moved to VOL-75B for the late shift."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-11",
+          "task_scope": "VOL-321",
+          "resource_id": "VOL-321",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-32A.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-32A."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-11",
+          "task_scope": "VOL-321",
+          "resource_id": "VOL-321",
+          "topic": "check-in desk",
+          "text": "I withdraw the saved check-in desk for this request.",
+          "original": "I withdraw the saved check-in desk for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-321",
+        "relief_desk": "VOL-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "relief_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-volunteer-roster-12",
+    "split": "test",
+    "family": "volunteer-roster",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please confirm the volunteer roster for VOL-322.",
+      "document": {
+        "name": "ConfirmVolunteerRoster",
+        "description": "Confirm the volunteer roster for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "checkin_desk": {
+            "type": "str",
+            "description": "where volunteers check in"
+          },
+          "relief_desk": {
+            "type": "str",
+            "description": "where the relief team reports"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-VOL-12",
+        "task_scope": "VOL-322",
+        "resource_id": "VOL-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "checkin_desk": [
+          "where volunteers check in",
+          "check-in desk",
+          "checkin desk"
+        ],
+        "relief_desk": [
+          "where the relief team reports",
+          "relief desk",
+          "relief desk"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-12",
+          "task_scope": "VOL-322",
+          "resource_id": "VOL-322",
+          "topic": "request reference",
+          "text": "The request reference is VOL-322. Please confirm the volunteer roster once the details are confirmed.",
+          "original": "The request reference is VOL-322. Please confirm the volunteer roster once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-VOL-12",
+          "task_scope": "VOL-322",
+          "resource_id": "VOL-322",
+          "topic": "check-in desk",
+          "text": "After asking where volunteers check in, we updated the notice to VOL-74B.",
+          "original": "After asking where volunteers check in, we updated the notice to VOL-74B."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "VOL-322",
+          "resource_id": "VOL-322",
+          "topic": "relief desk",
+          "text": "The relief desk has moved to VOL-33A for the late shift.",
+          "original": "The relief desk has moved to VOL-33A for the late shift."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-VOL-12",
+          "task_scope": "VOL-322",
+          "resource_id": "VOL-322",
+          "topic": "relief desk",
+          "text": "We put VOL-OLD-12Y on the rota for where the relief team reports.",
+          "original": "We put VOL-OLD-12Y on the rota for where the relief team reports."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "VOL-322",
+        "checkin_desk": "VOL-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "checkin_desk": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-01",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-311.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-1",
+        "task_scope": "CER-311",
+        "resource_id": "CER-311"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-1",
+          "task_scope": "CER-311",
+          "resource_id": "CER-311",
+          "topic": "request reference",
+          "text": "The request reference is CER-311. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-311. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-1",
+          "task_scope": "CER-311",
+          "resource_id": "CER-311",
+          "topic": "kiln station",
+          "text": "Reserve the kiln station at CER-22A before loading the dry pieces.",
+          "original": "Reserve the kiln station at CER-22A before loading the dry pieces."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-1",
+          "task_scope": "CER-311",
+          "resource_id": "CER-311",
+          "topic": "glaze station",
+          "text": "The instructor wrote CER-85B on the sheet for where the pieces are glazed.",
+          "original": "The instructor wrote CER-85B on the sheet for where the pieces are glazed."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-311",
+        "kiln_station": "CER-22A",
+        "glaze_station": "CER-85B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1",
+        "glaze_station": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-02",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-312.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-2",
+        "task_scope": "CER-312",
+        "resource_id": "CER-312"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-2",
+          "task_scope": "CER-312",
+          "resource_id": "CER-312",
+          "topic": "request reference",
+          "text": "The request reference is CER-312. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-312. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-2",
+          "task_scope": "CER-312",
+          "resource_id": "CER-312",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-84B, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-84B, after lunch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-2",
+          "task_scope": "CER-312",
+          "resource_id": "CER-312",
+          "topic": "glaze station",
+          "text": "Put fresh brushes beside CER-23A, which is the glaze station for this batch.",
+          "original": "Put fresh brushes beside CER-23A, which is the glaze station for this batch."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-312",
+        "kiln_station": "CER-84B",
+        "glaze_station": "CER-23A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1",
+        "glaze_station": "R2"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-03",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-313.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-3",
+        "task_scope": "CER-313",
+        "resource_id": "CER-313"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-3",
+          "task_scope": "CER-313",
+          "resource_id": "CER-313",
+          "topic": "request reference",
+          "text": "The request reference is CER-313. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-313. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-3",
+          "task_scope": "CER-313",
+          "resource_id": "CER-313",
+          "topic": "glaze station",
+          "text": "Put fresh brushes beside CER-83B, which is the glaze station for this batch.",
+          "original": "Put fresh brushes beside CER-83B, which is the glaze station for this batch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-3",
+          "task_scope": "CER-313",
+          "resource_id": "CER-313",
+          "topic": "kiln station",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "The studio manager settled where the pieces are fired: CER-24A, after lunch."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-3",
+          "task_scope": "CER-313",
+          "resource_id": "CER-313",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-313",
+        "kiln_station": "CER-24A",
+        "glaze_station": "CER-83B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R2",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-04",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-314.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-4",
+        "task_scope": "CER-314",
+        "resource_id": "CER-314"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-4",
+          "task_scope": "CER-314",
+          "resource_id": "CER-314",
+          "topic": "request reference",
+          "text": "The request reference is CER-314. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-314. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-4",
+          "task_scope": "CER-314",
+          "resource_id": "CER-314",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-82B, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-82B, after lunch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-4",
+          "task_scope": "CER-314",
+          "resource_id": "CER-314",
+          "topic": "glaze station",
+          "text": "The reference to this detail is clipped in the preview. The archived note contains the full text.",
+          "original": "Put fresh brushes beside CER-25A, which is the glaze station for this batch."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-4",
+          "task_scope": "CER-314",
+          "resource_id": "CER-314",
+          "topic": "administrative confirmation",
+          "text": "Our coordinator signed off on the paperwork. No operational details are repeated in this note.",
+          "original": "Our coordinator signed off on the paperwork. No operational details are repeated in this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-314",
+        "kiln_station": "CER-82B",
+        "glaze_station": "CER-25A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "glaze_station": "R2",
+        "kiln_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-05",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-315.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-5",
+        "task_scope": "CER-315",
+        "resource_id": "CER-315"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-5",
+          "task_scope": "CER-315",
+          "resource_id": "CER-315",
+          "topic": "request reference",
+          "text": "The request reference is CER-315. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-315. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-5",
+          "task_scope": "CER-315",
+          "resource_id": "CER-315",
+          "topic": "glaze station",
+          "text": "Put fresh brushes beside CER-81B, which is the glaze station for this batch.",
+          "original": "Put fresh brushes beside CER-81B, which is the glaze station for this batch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-5",
+          "task_scope": "CER-315",
+          "resource_id": "CER-315",
+          "topic": "kiln station",
+          "text": "We still need to hear where the pieces are fired. They have not picked it yet.",
+          "original": "We still need to hear where the pieces are fired. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-315",
+        "glaze_station": "CER-81B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-06",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-316.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-6",
+        "task_scope": "CER-316",
+        "resource_id": "CER-316"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-6",
+          "task_scope": "CER-316",
+          "resource_id": "CER-316",
+          "topic": "request reference",
+          "text": "The request reference is CER-316. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-316. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-6",
+          "task_scope": "CER-316",
+          "resource_id": "CER-316",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-80B, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-80B, after lunch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-6",
+          "task_scope": "CER-316",
+          "resource_id": "CER-316",
+          "topic": "glaze station",
+          "text": "We still need to hear where the pieces are glazed. They have not picked it yet.",
+          "original": "We still need to hear where the pieces are glazed. They have not picked it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-316",
+        "kiln_station": "CER-80B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-07",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-317.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-7",
+        "task_scope": "CER-317",
+        "resource_id": "CER-317"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-7",
+          "task_scope": "CER-317",
+          "resource_id": "CER-317",
+          "topic": "request reference",
+          "text": "The request reference is CER-317. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-317. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-7",
+          "task_scope": "CER-317",
+          "resource_id": "CER-317",
+          "topic": "glaze station and kiln station",
+          "text": "Put fresh brushes beside CER-79B, which is the glaze station for this batch. The studio manager settled where the pieces are fired: CER-28A, after lunch. Both entries are in use for their respective purposes.",
+          "original": "Put fresh brushes beside CER-79B, which is the glaze station for this batch. The studio manager settled where the pieces are fired: CER-28A, after lunch. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-317",
+        "kiln_station": "CER-28A",
+        "glaze_station": "CER-79B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-08",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-318.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-8",
+        "task_scope": "CER-318",
+        "resource_id": "CER-318"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-8",
+          "task_scope": "CER-318",
+          "resource_id": "CER-318",
+          "topic": "request reference",
+          "text": "The request reference is CER-318. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-318. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-8",
+          "task_scope": "CER-318",
+          "resource_id": "CER-318",
+          "topic": "glaze station and kiln station",
+          "text": "Reserve the kiln station at CER-78B before loading the dry pieces. The instructor wrote CER-29A on the sheet for where the pieces are glazed. Both entries are in use for their respective purposes.",
+          "original": "Reserve the kiln station at CER-78B before loading the dry pieces. The instructor wrote CER-29A on the sheet for where the pieces are glazed. Both entries are in use for their respective purposes."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-318",
+        "kiln_station": "CER-78B",
+        "glaze_station": "CER-29A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-09",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-319.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-9",
+        "task_scope": "CER-319",
+        "resource_id": "CER-319"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-9",
+          "task_scope": "CER-319",
+          "resource_id": "CER-319",
+          "topic": "request reference",
+          "text": "The request reference is CER-319. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-319. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-9",
+          "task_scope": "CER-319",
+          "resource_id": "CER-319",
+          "topic": "kiln station and glaze station",
+          "text": "Reserve the kiln station at CER-OLD-9X before loading the dry pieces. Put fresh brushes beside CER-77B, which is the glaze station for this batch.",
+          "original": "Reserve the kiln station at CER-OLD-9X before loading the dry pieces. Put fresh brushes beside CER-77B, which is the glaze station for this batch."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-9",
+          "task_scope": "CER-319",
+          "resource_id": "CER-319",
+          "topic": "kiln station",
+          "text": "Change of plans. The kiln station is now CER-30A.",
+          "original": "Change of plans. The kiln station is now CER-30A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-9",
+          "task_scope": "CER-319",
+          "resource_id": "CER-319",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-OLD-9X, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-OLD-9X, after lunch."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-319",
+        "kiln_station": "CER-30A",
+        "glaze_station": "CER-77B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "M2",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-10",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-320.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-10",
+        "task_scope": "CER-320",
+        "resource_id": "CER-320"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-10",
+          "task_scope": "CER-320",
+          "resource_id": "CER-320",
+          "topic": "request reference",
+          "text": "The request reference is CER-320. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-320. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-10",
+          "task_scope": "CER-320",
+          "resource_id": "CER-320",
+          "topic": "kiln station and glaze station",
+          "text": "The instructor wrote CER-OLD-10Y on the sheet for where the pieces are glazed. Reserve the kiln station at CER-76B before loading the dry pieces.",
+          "original": "The instructor wrote CER-OLD-10Y on the sheet for where the pieces are glazed. Reserve the kiln station at CER-76B before loading the dry pieces."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-10",
+          "task_scope": "CER-320",
+          "resource_id": "CER-320",
+          "topic": "glaze station",
+          "text": "Change of plans. The glaze station is now CER-31A.",
+          "original": "Change of plans. The glaze station is now CER-31A."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-10",
+          "task_scope": "CER-320",
+          "resource_id": "CER-320",
+          "topic": "glaze station",
+          "text": "The instructor wrote CER-OLD-10Y on the sheet for where the pieces are glazed.",
+          "original": "The instructor wrote CER-OLD-10Y on the sheet for where the pieces are glazed."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-320",
+        "kiln_station": "CER-76B",
+        "glaze_station": "CER-31A"
+      },
+      "sources": {
+        "request_id": "M1",
+        "glaze_station": "M2",
+        "kiln_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-11",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-321.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-11",
+        "task_scope": "CER-321",
+        "resource_id": "CER-321"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-11",
+          "task_scope": "CER-321",
+          "resource_id": "CER-321",
+          "topic": "request reference",
+          "text": "The request reference is CER-321. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-321. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-11",
+          "task_scope": "CER-321",
+          "resource_id": "CER-321",
+          "topic": "glaze station",
+          "text": "Put fresh brushes beside CER-75B, which is the glaze station for this batch.",
+          "original": "Put fresh brushes beside CER-75B, which is the glaze station for this batch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-11",
+          "task_scope": "CER-321",
+          "resource_id": "CER-321",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-32A, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-32A, after lunch."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-11",
+          "task_scope": "CER-321",
+          "resource_id": "CER-321",
+          "topic": "kiln station",
+          "text": "I withdraw the saved kiln station for this request.",
+          "original": "I withdraw the saved kiln station for this request."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-321",
+        "glaze_station": "CER-75B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "glaze_station": "R1"
+      }
+    }
+  },
+  {
+    "id": "prose-ceramic-studio-12",
+    "split": "test",
+    "family": "ceramic-studio",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please reserve the ceramic studio work for CER-322.",
+      "document": {
+        "name": "ReserveCeramicStudio",
+        "description": "Reserve the ceramic studio work for this request in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "request reference"
+          },
+          "kiln_station": {
+            "type": "str",
+            "description": "where the pieces are fired"
+          },
+          "glaze_station": {
+            "type": "str",
+            "description": "where the pieces are glazed"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "member-CER-12",
+        "task_scope": "CER-322",
+        "resource_id": "CER-322"
+      },
+      "aliases": {
+        "request_id": [
+          "request reference",
+          "reference number",
+          "request id"
+        ],
+        "kiln_station": [
+          "where the pieces are fired",
+          "kiln station",
+          "kiln station"
+        ],
+        "glaze_station": [
+          "where the pieces are glazed",
+          "glaze station",
+          "glaze station"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-12",
+          "task_scope": "CER-322",
+          "resource_id": "CER-322",
+          "topic": "request reference",
+          "text": "The request reference is CER-322. Please reserve the ceramic studio work once the details are confirmed.",
+          "original": "The request reference is CER-322. Please reserve the ceramic studio work once the details are confirmed."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "member-CER-12",
+          "task_scope": "CER-322",
+          "resource_id": "CER-322",
+          "topic": "kiln station",
+          "text": "The studio manager settled where the pieces are fired: CER-74B, after lunch.",
+          "original": "The studio manager settled where the pieces are fired: CER-74B, after lunch."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "unrelated-member",
+          "task_scope": "CER-322",
+          "resource_id": "CER-322",
+          "topic": "glaze station",
+          "text": "Put fresh brushes beside CER-33A, which is the glaze station for this batch.",
+          "original": "Put fresh brushes beside CER-33A, which is the glaze station for this batch."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "member-CER-12",
+          "task_scope": "CER-322",
+          "resource_id": "CER-322",
+          "topic": "glaze station",
+          "text": "The instructor wrote CER-OLD-12Y on the sheet for where the pieces are glazed.",
+          "original": "The instructor wrote CER-OLD-12Y on the sheet for where the pieces are glazed."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "CER-322",
+        "kiln_station": "CER-74B"
+      },
+      "sources": {
+        "request_id": "M1",
+        "kiln_station": "R1"
+      }
+    }
+  }
+]

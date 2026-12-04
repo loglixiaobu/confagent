@@ -1,0 +1,71 @@
+\section{Implementation}
+\label{sec:implementation}
+\paragraph{Inference.}
+We ran one BF16 replica of Qwen3-8B \citep{qwen} on each of two NVIDIA
+RTX 5880 Ada GPUs. We fixed the weight revision, used greedy decoding with
+thinking disabled, and allowed 8,192 tokens per model context. The follow-up
+runtime used PyTorch 2.7.1, Transformers 4.53.2, and batches of up to four
+requests per GPU. All prose conditions for the same case shared the initial
+action proposal (up to 256 generated tokens). Each extraction could generate
+up to 512 tokens. Truncated extractions yielded no field evidence. Reference
+arguments and annotations were used for scoring after the model calls.
+
+\paragraph{Checking evidence before a single action.}
+The direct policy (A) dispatches the model's proposed action. The source check
+(B) uses a separate model request to extract a value and quotation for each
+field from the record previews. It checks literal occurrence, authorization,
+requester and task identity, record status, and resource identity for tool
+results. Current user statements take precedence over history, and revocation
+clears the affected field. The field check (C) additionally requires the
+quotation to contain the value and occur within a clause whose aliases identify
+exactly the proposed field. With all required fields supported, the guard can
+construct a call, even when the model initially asked a question. Otherwise it
+can ask for the missing fields.
+
+\paragraph{One original record per case.}
+If C would ask for a missing value and an eligible record exists, D chooses
+one record uniformly using the task ID and the fixed seed 20261204. E ranks the same records by
+the number of missing field roles mentioned in their titles and breaks ties
+by recency. Both exclude revocations and current-user entries from the reread
+pool. The selected original text replaces its preview, the model extracts its
+fields again, and the guard recomputes the action. If both policies select
+the same record they share the model reply.
+
+\paragraph{Development selection.}
+X11 compares the prompt-only extractor (C) with JSON-schema-constrained
+decoding (J, LM Format Enforcer 0.11.3). Variant R reuses J's output and can
+replace a failed quotation with the source clause when exactly one clause
+contains the proposed value and its only recognized role is the requested
+field. The protocol first minimizes unsupported calls, then maximizes correct
+actions, minimizes invalid extractions, and minimizes redundant questions.
+The fixed tie order is C, J, R. We carried the selected configuration into
+X12 without fitting it on the new families.
+
+\paragraph{Verification over an episode.}
+X13 exposes structured confirmed fields from successful, in-scope
+observations. A deterministic guard can repair a lookup key, require a lookup
+before a write, ask for missing fields, or rebuild the write from the observed
+values. We first compare direct dispatch with checking every proposed single
+call. Three further policies can check at most one call per episode.
+\emph{Random} preselects the first or second eligible call.
+\emph{Fixed rules} prioritize a wrong lookup key, a premature or unknown
+call, missing evidence, or a schema violation.
+\emph{Token confidence} triggers if the geometric mean of the generated
+tokens' probabilities falls below 0.90 or the score is missing. The score
+excludes the end-of-sequence token and uses the existing generation. Rules
+and confidence fall back to the second opportunity, and each policy can use
+its remaining check on the final turn. All arms have at most six turns,
+192 generated tokens per turn, and 16,384 cumulative prompt and completion
+tokens per episode.
+
+\paragraph{Endpoints and comparison.}
+For prose, a correct action calls the target with the reference arguments
+or asks specifically for the genuinely missing fields. Scoring uses all
+accessible records, so asking for a value recoverable from an original can
+lose credit. An unsupported dispatch supplies an argument lacking valid
+support. For X13, completion requires the simulator to accept a grounded final
+write. We also count episodes containing at least one unsupported write
+attempt, including rejected attempts. We compare policies on the same tasks
+within each stage. Two-sided exact binomial tests use the discordant pairs.
+The shared templates within families and multiple comparisons make these
+$p$-values descriptive.

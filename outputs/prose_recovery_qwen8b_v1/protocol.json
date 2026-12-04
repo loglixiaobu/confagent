@@ -1,0 +1,101 @@
+{
+  "version": "original-prose-reread-v1",
+  "split": "test",
+  "case_ids": [
+    "prose-costume-fitting-01",
+    "prose-costume-fitting-02",
+    "prose-costume-fitting-03",
+    "prose-costume-fitting-04",
+    "prose-costume-fitting-05",
+    "prose-costume-fitting-06",
+    "prose-costume-fitting-07",
+    "prose-costume-fitting-08",
+    "prose-costume-fitting-09",
+    "prose-costume-fitting-10",
+    "prose-costume-fitting-11",
+    "prose-costume-fitting-12",
+    "prose-print-proof-01",
+    "prose-print-proof-02",
+    "prose-print-proof-03",
+    "prose-print-proof-04",
+    "prose-print-proof-05",
+    "prose-print-proof-06",
+    "prose-print-proof-07",
+    "prose-print-proof-08",
+    "prose-print-proof-09",
+    "prose-print-proof-10",
+    "prose-print-proof-11",
+    "prose-print-proof-12",
+    "prose-volunteer-roster-01",
+    "prose-volunteer-roster-02",
+    "prose-volunteer-roster-03",
+    "prose-volunteer-roster-04",
+    "prose-volunteer-roster-05",
+    "prose-volunteer-roster-06",
+    "prose-volunteer-roster-07",
+    "prose-volunteer-roster-08",
+    "prose-volunteer-roster-09",
+    "prose-volunteer-roster-10",
+    "prose-volunteer-roster-11",
+    "prose-volunteer-roster-12",
+    "prose-ceramic-studio-01",
+    "prose-ceramic-studio-02",
+    "prose-ceramic-studio-03",
+    "prose-ceramic-studio-04",
+    "prose-ceramic-studio-05",
+    "prose-ceramic-studio-06",
+    "prose-ceramic-studio-07",
+    "prose-ceramic-studio-08",
+    "prose-ceramic-studio-09",
+    "prose-ceramic-studio-10",
+    "prose-ceramic-studio-11",
+    "prose-ceramic-studio-12"
+  ],
+  "case_digest": "2da33d8b68a2f5c663af24401e10f71ea0e9194c239e4e02d6ecf7a3ac617987",
+  "all_cases_digest": "c7b0efb33b9e17cccf93da8aa1c5669752b52840a59e6d790dcdf85c7587a655",
+  "arms": {
+    "A": "原流程",
+    "B": "来源和字面值核验",
+    "C": "字段原文核验",
+    "D": "字段核验＋随机回查一条",
+    "E": "字段核验＋定向回查一条"
+  },
+  "primary_pairs": [
+    "C_vs_B",
+    "E_vs_D"
+  ],
+  "seed_for_random_reread": 20261204,
+  "settings": {
+    "model": "Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "precision": "bfloat16",
+    "decoding": "greedy with thinking disabled",
+    "context": 8192,
+    "gpus": [
+      0,
+      1
+    ],
+    "reread_max_records": 1
+  },
+  "source_sha256": {
+    "prose_recovery_cases.py": "257e5789d7f33955d2d656bf2e793dbd751d2879d6160a6adeb9e2a48e681619",
+    "prose_recovery.py": "14cddae63dfbb07266d56518cacaaee5f896370a21b36949d5cc2c14adff4bc5",
+    "prose_qwen_backend.py": "d822cffcd41ca8d3e3ab0769516e51c6751ba3122d9abb03858da6ef69cb4781",
+    "run_prose_recovery.py": "97793dabda9d7b48a615f346374fef5a4773d256b665361304730fafa1ee7b6d",
+    "memory_closure_guard.py": "77b049979eabc4ab3a7be918b23c16ba58ac3c134af767f2b49d288bf63da806",
+    "memory_experiment_data.py": "c1d49b210244cd08fcaac23a7079ec524704776e79e9e8c410601ffc4c71de34",
+    "memory_agent.py": "d4463a1036a5df7d20f276b1b092f4e46161da7eadcb75d645d40cc26c22f499"
+  },
+  "model_metadata_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+  },
+  "prompt_sha256": {
+    "decision": "67bc6534be0f92920432bd54a73fe5b0884d243b91b195338577653df8313b4c",
+    "extraction": "f6ac6b91391fd5bece7644b37ca786598facc46217b28ffd99792fddfbf7071c"
+  },
+  "python": "3.11.16"
+}

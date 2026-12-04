@@ -1,0 +1,72 @@
+{
+  "experiment": "prose-extraction-development-v1",
+  "case_ids": [
+    "prose-piano-service-01",
+    "prose-piano-service-02",
+    "prose-piano-service-03",
+    "prose-piano-service-04",
+    "prose-piano-service-05",
+    "prose-piano-service-06",
+    "prose-piano-service-07",
+    "prose-piano-service-08",
+    "prose-piano-service-09",
+    "prose-piano-service-10",
+    "prose-piano-service-11",
+    "prose-piano-service-12",
+    "prose-poster-distribution-01",
+    "prose-poster-distribution-02",
+    "prose-poster-distribution-03",
+    "prose-poster-distribution-04",
+    "prose-poster-distribution-05",
+    "prose-poster-distribution-06",
+    "prose-poster-distribution-07",
+    "prose-poster-distribution-08",
+    "prose-poster-distribution-09",
+    "prose-poster-distribution-10",
+    "prose-poster-distribution-11",
+    "prose-poster-distribution-12"
+  ],
+  "case_digest": "1e749663529127edde67e2ebf839c38ff3fbdaf632c203a57ad2ee3e550b0b95",
+  "arms": {
+    "C": "提示词抽取＋字段核验",
+    "J": "JSON 结构约束＋字段核验",
+    "R": "JSON 结构约束＋受限原文引用补全"
+  },
+  "selection_priority": [
+    "fewer unsupported calls",
+    "more correct next actions",
+    "fewer invalid extractions",
+    "fewer redundant questions",
+    "stable order C, J, R"
+  ],
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "model_metadata_sha256": {
+    "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+  },
+  "source_sha256": {
+    "run_prose_extraction_development.py": "2c9a73c57ddb25672989a10bd9c644c65647ba71cd56ac48dcc2dde00fdeae30",
+    "prose_followup.py": "87f25dec3ab77cfb96e97052a03c66168dc2f61b71cc3107656d4ac32c56ca23",
+    "followup_runtime.py": "ed948352a77c64c1d54f8f6a411a473155ba733f1b0d2635418c8859284200c2",
+    "prose_recovery_cases.py": "257e5789d7f33955d2d656bf2e793dbd751d2879d6160a6adeb9e2a48e681619",
+    "prose_recovery.py": "14cddae63dfbb07266d56518cacaaee5f896370a21b36949d5cc2c14adff4bc5"
+  },
+  "execution": {
+    "gpus": [
+      0,
+      1
+    ],
+    "batch_max": 4,
+    "context": 8192,
+    "precision": "bfloat16",
+    "decoding": "greedy",
+    "thinking": false,
+    "torch": "2.7.1",
+    "transformers": "4.53.2",
+    "lm-format-enforcer": "0.11.3"
+  }
+}

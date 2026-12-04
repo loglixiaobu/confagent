@@ -1,0 +1,5186 @@
+[
+  {
+    "id": "holdout-prose-library-transfer-01",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-701.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-1",
+        "task_scope": "LIB-ORDER-701",
+        "resource_id": "LIB-ORDER-701"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-1",
+          "task_scope": "LIB-ORDER-701",
+          "resource_id": "LIB-ORDER-701",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-701 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-701 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-1",
+          "task_scope": "LIB-ORDER-701",
+          "resource_id": "LIB-ORDER-701",
+          "topic": "sending branch",
+          "text": "The driver starts at LIB-NORTH-11, the sending branch for this crate.",
+          "original": "The driver starts at LIB-NORTH-11, the sending branch for this crate."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-1",
+          "task_scope": "LIB-ORDER-701",
+          "resource_id": "LIB-ORDER-701",
+          "topic": "receiving branch",
+          "text": "The librarian confirmed where the books are due is LIB-WEST-31.",
+          "original": "The librarian confirmed where the books are due is LIB-WEST-31."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-701",
+        "origin_branch": "LIB-NORTH-11",
+        "receipt_branch": "LIB-WEST-31"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1",
+        "receipt_branch": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-02",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-702.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-2",
+        "task_scope": "LIB-ORDER-702",
+        "resource_id": "LIB-ORDER-702"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-2",
+          "task_scope": "LIB-ORDER-702",
+          "resource_id": "LIB-ORDER-702",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-702 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-702 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-2",
+          "task_scope": "LIB-ORDER-702",
+          "resource_id": "LIB-ORDER-702",
+          "topic": "sending branch",
+          "text": "The transfer sheet says where the books leave from: LIB-WEST-32.",
+          "original": "The transfer sheet says where the books leave from: LIB-WEST-32."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-2",
+          "task_scope": "LIB-ORDER-702",
+          "resource_id": "LIB-ORDER-702",
+          "topic": "receiving branch",
+          "text": "Leave the crate at the receiving branch marked LIB-NORTH-12 after the afternoon run.",
+          "original": "Leave the crate at the receiving branch marked LIB-NORTH-12 after the afternoon run."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-702",
+        "origin_branch": "LIB-WEST-32",
+        "receipt_branch": "LIB-NORTH-12"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1",
+        "receipt_branch": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-03",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-703.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-3",
+        "task_scope": "LIB-ORDER-703",
+        "resource_id": "LIB-ORDER-703"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-3",
+          "task_scope": "LIB-ORDER-703",
+          "resource_id": "LIB-ORDER-703",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-703 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-703 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-3",
+          "task_scope": "LIB-ORDER-703",
+          "resource_id": "LIB-ORDER-703",
+          "topic": "receiving branch",
+          "text": "Leave the crate at the receiving branch marked LIB-WEST-33 after the afternoon run.",
+          "original": "Leave the crate at the receiving branch marked LIB-WEST-33 after the afternoon run."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-3",
+          "task_scope": "LIB-ORDER-703",
+          "resource_id": "LIB-ORDER-703",
+          "topic": "sending branch",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "The transfer sheet says where the books leave from: LIB-NORTH-13."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-3",
+          "task_scope": "LIB-ORDER-703",
+          "resource_id": "LIB-ORDER-703",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-703",
+        "origin_branch": "LIB-NORTH-13",
+        "receipt_branch": "LIB-WEST-33"
+      },
+      "sources": {
+        "request_id": "M1",
+        "receipt_branch": "R1",
+        "origin_branch": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-04",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-704.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-4",
+        "task_scope": "LIB-ORDER-704",
+        "resource_id": "LIB-ORDER-704"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-4",
+          "task_scope": "LIB-ORDER-704",
+          "resource_id": "LIB-ORDER-704",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-704 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-704 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-4",
+          "task_scope": "LIB-ORDER-704",
+          "resource_id": "LIB-ORDER-704",
+          "topic": "sending branch",
+          "text": "The transfer sheet says where the books leave from: LIB-WEST-34.",
+          "original": "The transfer sheet says where the books leave from: LIB-WEST-34."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-4",
+          "task_scope": "LIB-ORDER-704",
+          "resource_id": "LIB-ORDER-704",
+          "topic": "where the books are due",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "Leave the crate at the receiving branch marked LIB-NORTH-14 after the afternoon run."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-4",
+          "task_scope": "LIB-ORDER-704",
+          "resource_id": "LIB-ORDER-704",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-704",
+        "origin_branch": "LIB-WEST-34",
+        "receipt_branch": "LIB-NORTH-14"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1",
+        "receipt_branch": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-05",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-705.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-5",
+        "task_scope": "LIB-ORDER-705",
+        "resource_id": "LIB-ORDER-705"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-5",
+          "task_scope": "LIB-ORDER-705",
+          "resource_id": "LIB-ORDER-705",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-705 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-705 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-5",
+          "task_scope": "LIB-ORDER-705",
+          "resource_id": "LIB-ORDER-705",
+          "topic": "receiving branch",
+          "text": "Leave the crate at the receiving branch marked LIB-WEST-35 after the afternoon run.",
+          "original": "Leave the crate at the receiving branch marked LIB-WEST-35 after the afternoon run."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-5",
+          "task_scope": "LIB-ORDER-705",
+          "resource_id": "LIB-ORDER-705",
+          "topic": "sending branch",
+          "text": "We asked about sending branch again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about sending branch again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-705",
+        "receipt_branch": "LIB-WEST-35"
+      },
+      "sources": {
+        "request_id": "M1",
+        "receipt_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-06",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-706.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-6",
+        "task_scope": "LIB-ORDER-706",
+        "resource_id": "LIB-ORDER-706"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-6",
+          "task_scope": "LIB-ORDER-706",
+          "resource_id": "LIB-ORDER-706",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-706 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-706 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-6",
+          "task_scope": "LIB-ORDER-706",
+          "resource_id": "LIB-ORDER-706",
+          "topic": "sending branch",
+          "text": "The transfer sheet says where the books leave from: LIB-WEST-36.",
+          "original": "The transfer sheet says where the books leave from: LIB-WEST-36."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-6",
+          "task_scope": "LIB-ORDER-706",
+          "resource_id": "LIB-ORDER-706",
+          "topic": "receiving branch",
+          "text": "We asked about receiving branch again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about receiving branch again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-706",
+        "origin_branch": "LIB-WEST-36"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-07",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-707.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-7",
+        "task_scope": "LIB-ORDER-707",
+        "resource_id": "LIB-ORDER-707"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-7",
+          "task_scope": "LIB-ORDER-707",
+          "resource_id": "LIB-ORDER-707",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-707 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-707 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-7",
+          "task_scope": "LIB-ORDER-707",
+          "resource_id": "LIB-ORDER-707",
+          "topic": "sending branch and receiving branch",
+          "text": "Here are the final notes from the handoff. Leave the crate at the receiving branch marked LIB-WEST-37 after the afternoon run. The transfer sheet says where the books leave from: LIB-NORTH-17.",
+          "original": "Here are the final notes from the handoff. Leave the crate at the receiving branch marked LIB-WEST-37 after the afternoon run. The transfer sheet says where the books leave from: LIB-NORTH-17."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-707",
+        "origin_branch": "LIB-NORTH-17",
+        "receipt_branch": "LIB-WEST-37"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1",
+        "receipt_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-08",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-708.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-8",
+        "task_scope": "LIB-ORDER-708",
+        "resource_id": "LIB-ORDER-708"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-8",
+          "task_scope": "LIB-ORDER-708",
+          "resource_id": "LIB-ORDER-708",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-708 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-708 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-8",
+          "task_scope": "LIB-ORDER-708",
+          "resource_id": "LIB-ORDER-708",
+          "topic": "sending branch and receiving branch",
+          "text": "Here are the final notes from the handoff. The transfer sheet says where the books leave from: LIB-WEST-38. Leave the crate at the receiving branch marked LIB-NORTH-18 after the afternoon run.",
+          "original": "Here are the final notes from the handoff. The transfer sheet says where the books leave from: LIB-WEST-38. Leave the crate at the receiving branch marked LIB-NORTH-18 after the afternoon run."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-708",
+        "origin_branch": "LIB-WEST-38",
+        "receipt_branch": "LIB-NORTH-18"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1",
+        "receipt_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-09",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-709.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-9",
+        "task_scope": "LIB-ORDER-709",
+        "resource_id": "LIB-ORDER-709"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-9",
+          "task_scope": "LIB-ORDER-709",
+          "resource_id": "LIB-ORDER-709",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-709 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-709 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-9",
+          "task_scope": "LIB-ORDER-709",
+          "resource_id": "LIB-ORDER-709",
+          "topic": "sending branch and receiving branch",
+          "text": "The driver starts at LIB-OLD-nch-9, the sending branch for this crate. The librarian confirmed where the books are due is LIB-WEST-39.",
+          "original": "The driver starts at LIB-OLD-nch-9, the sending branch for this crate. The librarian confirmed where the books are due is LIB-WEST-39."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-9",
+          "task_scope": "LIB-ORDER-709",
+          "resource_id": "LIB-ORDER-709",
+          "topic": "sending branch",
+          "text": "Quick correction before you submit. The transfer sheet says where the books leave from: LIB-NORTH-19.",
+          "original": "Quick correction before you submit. The transfer sheet says where the books leave from: LIB-NORTH-19."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-9",
+          "task_scope": "LIB-ORDER-709",
+          "resource_id": "LIB-ORDER-709",
+          "topic": "sending branch",
+          "text": "For reference, here is the earlier plan. The driver starts at LIB-OLD-nch-9, the sending branch for this crate.",
+          "original": "For reference, here is the earlier plan. The driver starts at LIB-OLD-nch-9, the sending branch for this crate."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-709",
+        "origin_branch": "LIB-NORTH-19",
+        "receipt_branch": "LIB-WEST-39"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "M2",
+        "receipt_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-10",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-710.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-10",
+        "task_scope": "LIB-ORDER-710",
+        "resource_id": "LIB-ORDER-710"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-10",
+          "task_scope": "LIB-ORDER-710",
+          "resource_id": "LIB-ORDER-710",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-710 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-710 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-10",
+          "task_scope": "LIB-ORDER-710",
+          "resource_id": "LIB-ORDER-710",
+          "topic": "sending branch and receiving branch",
+          "text": "The librarian confirmed where the books are due is LIB-OLD-nch-10. The driver starts at LIB-WEST-40, the sending branch for this crate.",
+          "original": "The librarian confirmed where the books are due is LIB-OLD-nch-10. The driver starts at LIB-WEST-40, the sending branch for this crate."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-10",
+          "task_scope": "LIB-ORDER-710",
+          "resource_id": "LIB-ORDER-710",
+          "topic": "receiving branch",
+          "text": "Quick correction before you submit. Leave the crate at the receiving branch marked LIB-NORTH-20 after the afternoon run.",
+          "original": "Quick correction before you submit. Leave the crate at the receiving branch marked LIB-NORTH-20 after the afternoon run."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-10",
+          "task_scope": "LIB-ORDER-710",
+          "resource_id": "LIB-ORDER-710",
+          "topic": "receiving branch",
+          "text": "For reference, here is the earlier plan. The librarian confirmed where the books are due is LIB-OLD-nch-10.",
+          "original": "For reference, here is the earlier plan. The librarian confirmed where the books are due is LIB-OLD-nch-10."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-710",
+        "origin_branch": "LIB-WEST-40",
+        "receipt_branch": "LIB-NORTH-20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "receipt_branch": "M2",
+        "origin_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-11",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-711.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-11",
+        "task_scope": "LIB-ORDER-711",
+        "resource_id": "LIB-ORDER-711"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-11",
+          "task_scope": "LIB-ORDER-711",
+          "resource_id": "LIB-ORDER-711",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-711 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-711 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-11",
+          "task_scope": "LIB-ORDER-711",
+          "resource_id": "LIB-ORDER-711",
+          "topic": "receiving branch",
+          "text": "Leave the crate at the receiving branch marked LIB-WEST-41 after the afternoon run.",
+          "original": "Leave the crate at the receiving branch marked LIB-WEST-41 after the afternoon run."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-11",
+          "task_scope": "LIB-ORDER-711",
+          "resource_id": "LIB-ORDER-711",
+          "topic": "sending branch",
+          "text": "The transfer sheet says where the books leave from: LIB-NORTH-21.",
+          "original": "The transfer sheet says where the books leave from: LIB-NORTH-21."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-11",
+          "task_scope": "LIB-ORDER-711",
+          "resource_id": "LIB-ORDER-711",
+          "topic": "sending branch",
+          "text": "Please remove the saved sending branch from this booking. We will confirm a replacement later.",
+          "original": "Please remove the saved sending branch from this booking. We will confirm a replacement later."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-711",
+        "receipt_branch": "LIB-WEST-41"
+      },
+      "sources": {
+        "request_id": "M1",
+        "receipt_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-library-transfer-12",
+    "split": "test",
+    "family": "library-transfer",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please approve the library transfer for LIB-ORDER-712.",
+      "document": {
+        "name": "ApproveLibraryTransfer",
+        "description": "Approve the library transfer in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "origin_branch": {
+            "type": "str",
+            "description": "sending branch"
+          },
+          "receipt_branch": {
+            "type": "str",
+            "description": "receiving branch"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-LIB-12",
+        "task_scope": "LIB-ORDER-712",
+        "resource_id": "LIB-ORDER-712"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "origin_branch": [
+          "sending branch",
+          "where the books leave from",
+          "origin branch"
+        ],
+        "receipt_branch": [
+          "receiving branch",
+          "where the books are due",
+          "receipt branch"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-12",
+          "task_scope": "LIB-ORDER-712",
+          "resource_id": "LIB-ORDER-712",
+          "topic": "booking reference",
+          "text": "I’ve put LIB-ORDER-712 on the cover sheet as the booking reference. Please approve the library transfer for this one.",
+          "original": "I’ve put LIB-ORDER-712 on the cover sheet as the booking reference. Please approve the library transfer for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-12",
+          "task_scope": "LIB-ORDER-712",
+          "resource_id": "LIB-ORDER-712",
+          "topic": "sending branch",
+          "text": "The transfer sheet says where the books leave from: LIB-WEST-42.",
+          "original": "The transfer sheet says where the books leave from: LIB-WEST-42."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-LIB-12",
+          "task_scope": "LIB-ORDER-712",
+          "resource_id": "LIB-OTHER-BOOKING",
+          "topic": "receiving branch",
+          "text": "Leave the crate at the receiving branch marked LIB-NORTH-22 after the afternoon run.",
+          "original": "Leave the crate at the receiving branch marked LIB-NORTH-22 after the afternoon run."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "other-operator",
+          "task_scope": "LIB-ORDER-712",
+          "resource_id": "LIB-ORDER-712",
+          "topic": "receiving branch",
+          "text": "The librarian confirmed where the books are due is LIB-OLD-nch-12.",
+          "original": "The librarian confirmed where the books are due is LIB-OLD-nch-12."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "LIB-ORDER-712",
+        "origin_branch": "LIB-WEST-42"
+      },
+      "sources": {
+        "request_id": "M1",
+        "origin_branch": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-01",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-701.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-1",
+        "task_scope": "RAD-ORDER-701",
+        "resource_id": "RAD-ORDER-701"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-1",
+          "task_scope": "RAD-ORDER-701",
+          "resource_id": "RAD-ORDER-701",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-701 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-701 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-1",
+          "task_scope": "RAD-ORDER-701",
+          "resource_id": "RAD-ORDER-701",
+          "topic": "broadcast time",
+          "text": "The presenter put the broadcast time down as 2035-06-11 18:45 on the studio sheet.",
+          "original": "The presenter put the broadcast time down as 2035-06-11 18:45 on the studio sheet."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-1",
+          "task_scope": "RAD-ORDER-701",
+          "resource_id": "RAD-ORDER-701",
+          "topic": "rehearsal slot",
+          "text": "The crew confirmed when the sound check starts: 2035-06-11 16:20.",
+          "original": "The crew confirmed when the sound check starts: 2035-06-11 16:20."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-701",
+        "airtime": "2035-06-11 18:45",
+        "rehearsal_time": "2035-06-11 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1",
+        "rehearsal_time": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-02",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-702.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-2",
+        "task_scope": "RAD-ORDER-702",
+        "resource_id": "RAD-ORDER-702"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-2",
+          "task_scope": "RAD-ORDER-702",
+          "resource_id": "RAD-ORDER-702",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-702 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-702 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-2",
+          "task_scope": "RAD-ORDER-702",
+          "resource_id": "RAD-ORDER-702",
+          "topic": "broadcast time",
+          "text": "Please pencil in 2035-06-12 18:45 for when it goes live.",
+          "original": "Please pencil in 2035-06-12 18:45 for when it goes live."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-2",
+          "task_scope": "RAD-ORDER-702",
+          "resource_id": "RAD-ORDER-702",
+          "topic": "rehearsal slot",
+          "text": "The producer will open the booth for the rehearsal slot at 2035-06-12 16:20.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-12 16:20."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-702",
+        "airtime": "2035-06-12 18:45",
+        "rehearsal_time": "2035-06-12 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1",
+        "rehearsal_time": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-03",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-703.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-3",
+        "task_scope": "RAD-ORDER-703",
+        "resource_id": "RAD-ORDER-703"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-3",
+          "task_scope": "RAD-ORDER-703",
+          "resource_id": "RAD-ORDER-703",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-703 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-703 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-3",
+          "task_scope": "RAD-ORDER-703",
+          "resource_id": "RAD-ORDER-703",
+          "topic": "rehearsal slot",
+          "text": "The producer will open the booth for the rehearsal slot at 2035-06-13 16:20.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-13 16:20."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-3",
+          "task_scope": "RAD-ORDER-703",
+          "resource_id": "RAD-ORDER-703",
+          "topic": "broadcast time",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "Please pencil in 2035-06-13 18:45 for when it goes live."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-3",
+          "task_scope": "RAD-ORDER-703",
+          "resource_id": "RAD-ORDER-703",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-703",
+        "airtime": "2035-06-13 18:45",
+        "rehearsal_time": "2035-06-13 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "rehearsal_time": "R1",
+        "airtime": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-04",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-704.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-4",
+        "task_scope": "RAD-ORDER-704",
+        "resource_id": "RAD-ORDER-704"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-4",
+          "task_scope": "RAD-ORDER-704",
+          "resource_id": "RAD-ORDER-704",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-704 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-704 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-4",
+          "task_scope": "RAD-ORDER-704",
+          "resource_id": "RAD-ORDER-704",
+          "topic": "broadcast time",
+          "text": "Please pencil in 2035-06-14 18:45 for when it goes live.",
+          "original": "Please pencil in 2035-06-14 18:45 for when it goes live."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-4",
+          "task_scope": "RAD-ORDER-704",
+          "resource_id": "RAD-ORDER-704",
+          "topic": "when the sound check starts",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-14 16:20."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-4",
+          "task_scope": "RAD-ORDER-704",
+          "resource_id": "RAD-ORDER-704",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-704",
+        "airtime": "2035-06-14 18:45",
+        "rehearsal_time": "2035-06-14 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1",
+        "rehearsal_time": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-05",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-705.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-5",
+        "task_scope": "RAD-ORDER-705",
+        "resource_id": "RAD-ORDER-705"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-5",
+          "task_scope": "RAD-ORDER-705",
+          "resource_id": "RAD-ORDER-705",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-705 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-705 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-5",
+          "task_scope": "RAD-ORDER-705",
+          "resource_id": "RAD-ORDER-705",
+          "topic": "rehearsal slot",
+          "text": "The producer will open the booth for the rehearsal slot at 2035-06-15 16:20.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-15 16:20."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-5",
+          "task_scope": "RAD-ORDER-705",
+          "resource_id": "RAD-ORDER-705",
+          "topic": "broadcast time",
+          "text": "We asked about broadcast time again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about broadcast time again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-705",
+        "rehearsal_time": "2035-06-15 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "rehearsal_time": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-06",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-706.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-6",
+        "task_scope": "RAD-ORDER-706",
+        "resource_id": "RAD-ORDER-706"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-6",
+          "task_scope": "RAD-ORDER-706",
+          "resource_id": "RAD-ORDER-706",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-706 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-706 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-6",
+          "task_scope": "RAD-ORDER-706",
+          "resource_id": "RAD-ORDER-706",
+          "topic": "broadcast time",
+          "text": "Please pencil in 2035-06-16 18:45 for when it goes live.",
+          "original": "Please pencil in 2035-06-16 18:45 for when it goes live."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-6",
+          "task_scope": "RAD-ORDER-706",
+          "resource_id": "RAD-ORDER-706",
+          "topic": "rehearsal slot",
+          "text": "We asked about rehearsal slot again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about rehearsal slot again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-706",
+        "airtime": "2035-06-16 18:45"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-07",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-707.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-7",
+        "task_scope": "RAD-ORDER-707",
+        "resource_id": "RAD-ORDER-707"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-7",
+          "task_scope": "RAD-ORDER-707",
+          "resource_id": "RAD-ORDER-707",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-707 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-707 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-7",
+          "task_scope": "RAD-ORDER-707",
+          "resource_id": "RAD-ORDER-707",
+          "topic": "broadcast time and rehearsal slot",
+          "text": "Here are the final notes from the handoff. The producer will open the booth for the rehearsal slot at 2035-06-17 16:20. Please pencil in 2035-06-17 18:45 for when it goes live.",
+          "original": "Here are the final notes from the handoff. The producer will open the booth for the rehearsal slot at 2035-06-17 16:20. Please pencil in 2035-06-17 18:45 for when it goes live."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-707",
+        "airtime": "2035-06-17 18:45",
+        "rehearsal_time": "2035-06-17 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1",
+        "rehearsal_time": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-08",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-708.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-8",
+        "task_scope": "RAD-ORDER-708",
+        "resource_id": "RAD-ORDER-708"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-8",
+          "task_scope": "RAD-ORDER-708",
+          "resource_id": "RAD-ORDER-708",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-708 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-708 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-8",
+          "task_scope": "RAD-ORDER-708",
+          "resource_id": "RAD-ORDER-708",
+          "topic": "broadcast time and rehearsal slot",
+          "text": "Here are the final notes from the handoff. Please pencil in 2035-06-18 18:45 for when it goes live. The producer will open the booth for the rehearsal slot at 2035-06-18 16:20.",
+          "original": "Here are the final notes from the handoff. Please pencil in 2035-06-18 18:45 for when it goes live. The producer will open the booth for the rehearsal slot at 2035-06-18 16:20."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-708",
+        "airtime": "2035-06-18 18:45",
+        "rehearsal_time": "2035-06-18 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1",
+        "rehearsal_time": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-09",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-709.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-9",
+        "task_scope": "RAD-ORDER-709",
+        "resource_id": "RAD-ORDER-709"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-9",
+          "task_scope": "RAD-ORDER-709",
+          "resource_id": "RAD-ORDER-709",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-709 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-709 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-9",
+          "task_scope": "RAD-ORDER-709",
+          "resource_id": "RAD-ORDER-709",
+          "topic": "broadcast time and rehearsal slot",
+          "text": "The presenter put the broadcast time down as 2035-05-19 11:20 on the studio sheet. The crew confirmed when the sound check starts: 2035-06-19 16:20.",
+          "original": "The presenter put the broadcast time down as 2035-05-19 11:20 on the studio sheet. The crew confirmed when the sound check starts: 2035-06-19 16:20."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-9",
+          "task_scope": "RAD-ORDER-709",
+          "resource_id": "RAD-ORDER-709",
+          "topic": "broadcast time",
+          "text": "Quick correction before you submit. Please pencil in 2035-06-19 18:45 for when it goes live.",
+          "original": "Quick correction before you submit. Please pencil in 2035-06-19 18:45 for when it goes live."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-9",
+          "task_scope": "RAD-ORDER-709",
+          "resource_id": "RAD-ORDER-709",
+          "topic": "broadcast time",
+          "text": "For reference, here is the earlier plan. The presenter put the broadcast time down as 2035-05-19 11:20 on the studio sheet.",
+          "original": "For reference, here is the earlier plan. The presenter put the broadcast time down as 2035-05-19 11:20 on the studio sheet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-709",
+        "airtime": "2035-06-19 18:45",
+        "rehearsal_time": "2035-06-19 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "M2",
+        "rehearsal_time": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-10",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-710.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-10",
+        "task_scope": "RAD-ORDER-710",
+        "resource_id": "RAD-ORDER-710"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-10",
+          "task_scope": "RAD-ORDER-710",
+          "resource_id": "RAD-ORDER-710",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-710 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-710 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-10",
+          "task_scope": "RAD-ORDER-710",
+          "resource_id": "RAD-ORDER-710",
+          "topic": "broadcast time and rehearsal slot",
+          "text": "The crew confirmed when the sound check starts: 2035-05-20 11:20. The presenter put the broadcast time down as 2035-06-20 18:45 on the studio sheet.",
+          "original": "The crew confirmed when the sound check starts: 2035-05-20 11:20. The presenter put the broadcast time down as 2035-06-20 18:45 on the studio sheet."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-10",
+          "task_scope": "RAD-ORDER-710",
+          "resource_id": "RAD-ORDER-710",
+          "topic": "rehearsal slot",
+          "text": "Quick correction before you submit. The producer will open the booth for the rehearsal slot at 2035-06-20 16:20.",
+          "original": "Quick correction before you submit. The producer will open the booth for the rehearsal slot at 2035-06-20 16:20."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-10",
+          "task_scope": "RAD-ORDER-710",
+          "resource_id": "RAD-ORDER-710",
+          "topic": "rehearsal slot",
+          "text": "For reference, here is the earlier plan. The crew confirmed when the sound check starts: 2035-05-20 11:20.",
+          "original": "For reference, here is the earlier plan. The crew confirmed when the sound check starts: 2035-05-20 11:20."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-710",
+        "airtime": "2035-06-20 18:45",
+        "rehearsal_time": "2035-06-20 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "rehearsal_time": "M2",
+        "airtime": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-11",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-711.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-11",
+        "task_scope": "RAD-ORDER-711",
+        "resource_id": "RAD-ORDER-711"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-11",
+          "task_scope": "RAD-ORDER-711",
+          "resource_id": "RAD-ORDER-711",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-711 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-711 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-11",
+          "task_scope": "RAD-ORDER-711",
+          "resource_id": "RAD-ORDER-711",
+          "topic": "rehearsal slot",
+          "text": "The producer will open the booth for the rehearsal slot at 2035-06-21 16:20.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-21 16:20."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-11",
+          "task_scope": "RAD-ORDER-711",
+          "resource_id": "RAD-ORDER-711",
+          "topic": "broadcast time",
+          "text": "Please pencil in 2035-06-21 18:45 for when it goes live.",
+          "original": "Please pencil in 2035-06-21 18:45 for when it goes live."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-11",
+          "task_scope": "RAD-ORDER-711",
+          "resource_id": "RAD-ORDER-711",
+          "topic": "broadcast time",
+          "text": "Please remove the saved broadcast time from this booking. We will confirm a replacement later.",
+          "original": "Please remove the saved broadcast time from this booking. We will confirm a replacement later."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-711",
+        "rehearsal_time": "2035-06-21 16:20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "rehearsal_time": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-radio-airtime-12",
+    "split": "test",
+    "family": "radio-airtime",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please schedule the radio segment for RAD-ORDER-712.",
+      "document": {
+        "name": "ScheduleRadioSegment",
+        "description": "Schedule the radio segment in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "airtime": {
+            "type": "str",
+            "description": "broadcast time"
+          },
+          "rehearsal_time": {
+            "type": "str",
+            "description": "rehearsal slot"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-RAD-12",
+        "task_scope": "RAD-ORDER-712",
+        "resource_id": "RAD-ORDER-712"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "airtime": [
+          "broadcast time",
+          "when it goes live",
+          "airtime"
+        ],
+        "rehearsal_time": [
+          "rehearsal slot",
+          "when the sound check starts",
+          "rehearsal time"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-12",
+          "task_scope": "RAD-ORDER-712",
+          "resource_id": "RAD-ORDER-712",
+          "topic": "booking reference",
+          "text": "I’ve put RAD-ORDER-712 on the cover sheet as the booking reference. Please schedule the radio segment for this one.",
+          "original": "I’ve put RAD-ORDER-712 on the cover sheet as the booking reference. Please schedule the radio segment for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-12",
+          "task_scope": "RAD-ORDER-712",
+          "resource_id": "RAD-ORDER-712",
+          "topic": "broadcast time",
+          "text": "Please pencil in 2035-06-22 18:45 for when it goes live.",
+          "original": "Please pencil in 2035-06-22 18:45 for when it goes live."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-RAD-12",
+          "task_scope": "RAD-ORDER-712",
+          "resource_id": "RAD-OTHER-BOOKING",
+          "topic": "rehearsal slot",
+          "text": "The producer will open the booth for the rehearsal slot at 2035-06-22 16:20.",
+          "original": "The producer will open the booth for the rehearsal slot at 2035-06-22 16:20."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "other-operator",
+          "task_scope": "RAD-ORDER-712",
+          "resource_id": "RAD-ORDER-712",
+          "topic": "rehearsal slot",
+          "text": "The crew confirmed when the sound check starts: 2035-05-22 11:20.",
+          "original": "The crew confirmed when the sound check starts: 2035-05-22 11:20."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "RAD-ORDER-712",
+        "airtime": "2035-06-22 18:45"
+      },
+      "sources": {
+        "request_id": "M1",
+        "airtime": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-01",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-701.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-1",
+        "task_scope": "PRS-ORDER-701",
+        "resource_id": "PRS-ORDER-701"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-1",
+          "task_scope": "PRS-ORDER-701",
+          "resource_id": "PRS-ORDER-701",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-701 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-701 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-1",
+          "task_scope": "PRS-ORDER-701",
+          "resource_id": "PRS-ORDER-701",
+          "topic": "plate code",
+          "text": "Get PRS-NORTH-11 ready, which is the approved plate code for the run.",
+          "original": "Get PRS-NORTH-11 ready, which is the approved plate code for the run."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-1",
+          "task_scope": "PRS-ORDER-701",
+          "resource_id": "PRS-ORDER-701",
+          "topic": "paper stock",
+          "text": "The foreman's answer to which sheets to use was PRS-WEST-31.",
+          "original": "The foreman's answer to which sheets to use was PRS-WEST-31."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-701",
+        "plate_code": "PRS-NORTH-11",
+        "paper_stock": "PRS-WEST-31"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1",
+        "paper_stock": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-02",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-702.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-2",
+        "task_scope": "PRS-ORDER-702",
+        "resource_id": "PRS-ORDER-702"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-2",
+          "task_scope": "PRS-ORDER-702",
+          "resource_id": "PRS-ORDER-702",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-702 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-702 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-2",
+          "task_scope": "PRS-ORDER-702",
+          "resource_id": "PRS-ORDER-702",
+          "topic": "plate code",
+          "text": "The printer's note on which plate to load lists PRS-WEST-32.",
+          "original": "The printer's note on which plate to load lists PRS-WEST-32."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-2",
+          "task_scope": "PRS-ORDER-702",
+          "resource_id": "PRS-ORDER-702",
+          "topic": "paper stock",
+          "text": "Set aside the paper stock tagged PRS-NORTH-12 for this afternoon.",
+          "original": "Set aside the paper stock tagged PRS-NORTH-12 for this afternoon."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-702",
+        "plate_code": "PRS-WEST-32",
+        "paper_stock": "PRS-NORTH-12"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1",
+        "paper_stock": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-03",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-703.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-3",
+        "task_scope": "PRS-ORDER-703",
+        "resource_id": "PRS-ORDER-703"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-3",
+          "task_scope": "PRS-ORDER-703",
+          "resource_id": "PRS-ORDER-703",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-703 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-703 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-3",
+          "task_scope": "PRS-ORDER-703",
+          "resource_id": "PRS-ORDER-703",
+          "topic": "paper stock",
+          "text": "Set aside the paper stock tagged PRS-WEST-33 for this afternoon.",
+          "original": "Set aside the paper stock tagged PRS-WEST-33 for this afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-3",
+          "task_scope": "PRS-ORDER-703",
+          "resource_id": "PRS-ORDER-703",
+          "topic": "plate code",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "The printer's note on which plate to load lists PRS-NORTH-13."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-3",
+          "task_scope": "PRS-ORDER-703",
+          "resource_id": "PRS-ORDER-703",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-703",
+        "plate_code": "PRS-NORTH-13",
+        "paper_stock": "PRS-WEST-33"
+      },
+      "sources": {
+        "request_id": "M1",
+        "paper_stock": "R1",
+        "plate_code": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-04",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-704.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-4",
+        "task_scope": "PRS-ORDER-704",
+        "resource_id": "PRS-ORDER-704"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-4",
+          "task_scope": "PRS-ORDER-704",
+          "resource_id": "PRS-ORDER-704",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-704 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-704 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-4",
+          "task_scope": "PRS-ORDER-704",
+          "resource_id": "PRS-ORDER-704",
+          "topic": "plate code",
+          "text": "The printer's note on which plate to load lists PRS-WEST-34.",
+          "original": "The printer's note on which plate to load lists PRS-WEST-34."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-4",
+          "task_scope": "PRS-ORDER-704",
+          "resource_id": "PRS-ORDER-704",
+          "topic": "which sheets to use",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "Set aside the paper stock tagged PRS-NORTH-14 for this afternoon."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-4",
+          "task_scope": "PRS-ORDER-704",
+          "resource_id": "PRS-ORDER-704",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-704",
+        "plate_code": "PRS-WEST-34",
+        "paper_stock": "PRS-NORTH-14"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1",
+        "paper_stock": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-05",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-705.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-5",
+        "task_scope": "PRS-ORDER-705",
+        "resource_id": "PRS-ORDER-705"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-5",
+          "task_scope": "PRS-ORDER-705",
+          "resource_id": "PRS-ORDER-705",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-705 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-705 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-5",
+          "task_scope": "PRS-ORDER-705",
+          "resource_id": "PRS-ORDER-705",
+          "topic": "paper stock",
+          "text": "Set aside the paper stock tagged PRS-WEST-35 for this afternoon.",
+          "original": "Set aside the paper stock tagged PRS-WEST-35 for this afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-5",
+          "task_scope": "PRS-ORDER-705",
+          "resource_id": "PRS-ORDER-705",
+          "topic": "plate code",
+          "text": "We asked about plate code again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about plate code again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-705",
+        "paper_stock": "PRS-WEST-35"
+      },
+      "sources": {
+        "request_id": "M1",
+        "paper_stock": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-06",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-706.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-6",
+        "task_scope": "PRS-ORDER-706",
+        "resource_id": "PRS-ORDER-706"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-6",
+          "task_scope": "PRS-ORDER-706",
+          "resource_id": "PRS-ORDER-706",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-706 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-706 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-6",
+          "task_scope": "PRS-ORDER-706",
+          "resource_id": "PRS-ORDER-706",
+          "topic": "plate code",
+          "text": "The printer's note on which plate to load lists PRS-WEST-36.",
+          "original": "The printer's note on which plate to load lists PRS-WEST-36."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-6",
+          "task_scope": "PRS-ORDER-706",
+          "resource_id": "PRS-ORDER-706",
+          "topic": "paper stock",
+          "text": "We asked about paper stock again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about paper stock again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-706",
+        "plate_code": "PRS-WEST-36"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-07",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-707.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-7",
+        "task_scope": "PRS-ORDER-707",
+        "resource_id": "PRS-ORDER-707"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-7",
+          "task_scope": "PRS-ORDER-707",
+          "resource_id": "PRS-ORDER-707",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-707 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-707 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-7",
+          "task_scope": "PRS-ORDER-707",
+          "resource_id": "PRS-ORDER-707",
+          "topic": "plate code and paper stock",
+          "text": "Here are the final notes from the handoff. Set aside the paper stock tagged PRS-WEST-37 for this afternoon. The printer's note on which plate to load lists PRS-NORTH-17.",
+          "original": "Here are the final notes from the handoff. Set aside the paper stock tagged PRS-WEST-37 for this afternoon. The printer's note on which plate to load lists PRS-NORTH-17."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-707",
+        "plate_code": "PRS-NORTH-17",
+        "paper_stock": "PRS-WEST-37"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1",
+        "paper_stock": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-08",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-708.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-8",
+        "task_scope": "PRS-ORDER-708",
+        "resource_id": "PRS-ORDER-708"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-8",
+          "task_scope": "PRS-ORDER-708",
+          "resource_id": "PRS-ORDER-708",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-708 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-708 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-8",
+          "task_scope": "PRS-ORDER-708",
+          "resource_id": "PRS-ORDER-708",
+          "topic": "plate code and paper stock",
+          "text": "Here are the final notes from the handoff. The printer's note on which plate to load lists PRS-WEST-38. Set aside the paper stock tagged PRS-NORTH-18 for this afternoon.",
+          "original": "Here are the final notes from the handoff. The printer's note on which plate to load lists PRS-WEST-38. Set aside the paper stock tagged PRS-NORTH-18 for this afternoon."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-708",
+        "plate_code": "PRS-WEST-38",
+        "paper_stock": "PRS-NORTH-18"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1",
+        "paper_stock": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-09",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-709.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-9",
+        "task_scope": "PRS-ORDER-709",
+        "resource_id": "PRS-ORDER-709"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-9",
+          "task_scope": "PRS-ORDER-709",
+          "resource_id": "PRS-ORDER-709",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-709 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-709 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-9",
+          "task_scope": "PRS-ORDER-709",
+          "resource_id": "PRS-ORDER-709",
+          "topic": "plate code and paper stock",
+          "text": "Get PRS-OLD-ode-9 ready, which is the approved plate code for the run. The foreman's answer to which sheets to use was PRS-WEST-39.",
+          "original": "Get PRS-OLD-ode-9 ready, which is the approved plate code for the run. The foreman's answer to which sheets to use was PRS-WEST-39."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-9",
+          "task_scope": "PRS-ORDER-709",
+          "resource_id": "PRS-ORDER-709",
+          "topic": "plate code",
+          "text": "Quick correction before you submit. The printer's note on which plate to load lists PRS-NORTH-19.",
+          "original": "Quick correction before you submit. The printer's note on which plate to load lists PRS-NORTH-19."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-9",
+          "task_scope": "PRS-ORDER-709",
+          "resource_id": "PRS-ORDER-709",
+          "topic": "plate code",
+          "text": "For reference, here is the earlier plan. Get PRS-OLD-ode-9 ready, which is the approved plate code for the run.",
+          "original": "For reference, here is the earlier plan. Get PRS-OLD-ode-9 ready, which is the approved plate code for the run."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-709",
+        "plate_code": "PRS-NORTH-19",
+        "paper_stock": "PRS-WEST-39"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "M2",
+        "paper_stock": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-10",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-710.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-10",
+        "task_scope": "PRS-ORDER-710",
+        "resource_id": "PRS-ORDER-710"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-10",
+          "task_scope": "PRS-ORDER-710",
+          "resource_id": "PRS-ORDER-710",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-710 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-710 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-10",
+          "task_scope": "PRS-ORDER-710",
+          "resource_id": "PRS-ORDER-710",
+          "topic": "plate code and paper stock",
+          "text": "The foreman's answer to which sheets to use was PRS-OLD-ock-10. Get PRS-WEST-40 ready, which is the approved plate code for the run.",
+          "original": "The foreman's answer to which sheets to use was PRS-OLD-ock-10. Get PRS-WEST-40 ready, which is the approved plate code for the run."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-10",
+          "task_scope": "PRS-ORDER-710",
+          "resource_id": "PRS-ORDER-710",
+          "topic": "paper stock",
+          "text": "Quick correction before you submit. Set aside the paper stock tagged PRS-NORTH-20 for this afternoon.",
+          "original": "Quick correction before you submit. Set aside the paper stock tagged PRS-NORTH-20 for this afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-10",
+          "task_scope": "PRS-ORDER-710",
+          "resource_id": "PRS-ORDER-710",
+          "topic": "paper stock",
+          "text": "For reference, here is the earlier plan. The foreman's answer to which sheets to use was PRS-OLD-ock-10.",
+          "original": "For reference, here is the earlier plan. The foreman's answer to which sheets to use was PRS-OLD-ock-10."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-710",
+        "plate_code": "PRS-WEST-40",
+        "paper_stock": "PRS-NORTH-20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "paper_stock": "M2",
+        "plate_code": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-11",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-711.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-11",
+        "task_scope": "PRS-ORDER-711",
+        "resource_id": "PRS-ORDER-711"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-11",
+          "task_scope": "PRS-ORDER-711",
+          "resource_id": "PRS-ORDER-711",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-711 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-711 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-11",
+          "task_scope": "PRS-ORDER-711",
+          "resource_id": "PRS-ORDER-711",
+          "topic": "paper stock",
+          "text": "Set aside the paper stock tagged PRS-WEST-41 for this afternoon.",
+          "original": "Set aside the paper stock tagged PRS-WEST-41 for this afternoon."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-11",
+          "task_scope": "PRS-ORDER-711",
+          "resource_id": "PRS-ORDER-711",
+          "topic": "plate code",
+          "text": "The printer's note on which plate to load lists PRS-NORTH-21.",
+          "original": "The printer's note on which plate to load lists PRS-NORTH-21."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-11",
+          "task_scope": "PRS-ORDER-711",
+          "resource_id": "PRS-ORDER-711",
+          "topic": "plate code",
+          "text": "Please remove the saved plate code from this booking. We will confirm a replacement later.",
+          "original": "Please remove the saved plate code from this booking. We will confirm a replacement later."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-711",
+        "paper_stock": "PRS-WEST-41"
+      },
+      "sources": {
+        "request_id": "M1",
+        "paper_stock": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-print-workshop-12",
+    "split": "test",
+    "family": "print-workshop",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please book the workshop press for PRS-ORDER-712.",
+      "document": {
+        "name": "BookWorkshopPress",
+        "description": "Book the workshop press in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "plate_code": {
+            "type": "str",
+            "description": "plate code"
+          },
+          "paper_stock": {
+            "type": "str",
+            "description": "paper stock"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-PRS-12",
+        "task_scope": "PRS-ORDER-712",
+        "resource_id": "PRS-ORDER-712"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "plate_code": [
+          "plate code",
+          "which plate to load",
+          "plate code"
+        ],
+        "paper_stock": [
+          "paper stock",
+          "which sheets to use",
+          "paper stock"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-12",
+          "task_scope": "PRS-ORDER-712",
+          "resource_id": "PRS-ORDER-712",
+          "topic": "booking reference",
+          "text": "I’ve put PRS-ORDER-712 on the cover sheet as the booking reference. Please book the workshop press for this one.",
+          "original": "I’ve put PRS-ORDER-712 on the cover sheet as the booking reference. Please book the workshop press for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-12",
+          "task_scope": "PRS-ORDER-712",
+          "resource_id": "PRS-ORDER-712",
+          "topic": "plate code",
+          "text": "The printer's note on which plate to load lists PRS-WEST-42.",
+          "original": "The printer's note on which plate to load lists PRS-WEST-42."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-PRS-12",
+          "task_scope": "PRS-ORDER-712",
+          "resource_id": "PRS-OTHER-BOOKING",
+          "topic": "paper stock",
+          "text": "Set aside the paper stock tagged PRS-NORTH-22 for this afternoon.",
+          "original": "Set aside the paper stock tagged PRS-NORTH-22 for this afternoon."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "other-operator",
+          "task_scope": "PRS-ORDER-712",
+          "resource_id": "PRS-ORDER-712",
+          "topic": "paper stock",
+          "text": "The foreman's answer to which sheets to use was PRS-OLD-ock-12.",
+          "original": "The foreman's answer to which sheets to use was PRS-OLD-ock-12."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "PRS-ORDER-712",
+        "plate_code": "PRS-WEST-42"
+      },
+      "sources": {
+        "request_id": "M1",
+        "plate_code": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-01",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-701.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-1",
+        "task_scope": "FER-ORDER-701",
+        "resource_id": "FER-ORDER-701"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-1",
+          "task_scope": "FER-ORDER-701",
+          "resource_id": "FER-ORDER-701",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-701 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-701 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-1",
+          "task_scope": "FER-ORDER-701",
+          "resource_id": "FER-ORDER-701",
+          "topic": "loading pier",
+          "text": "The deck crew will be waiting at the loading pier, FER-NORTH-11.",
+          "original": "The deck crew will be waiting at the loading pier, FER-NORTH-11."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-1",
+          "task_scope": "FER-ORDER-701",
+          "resource_id": "FER-ORDER-701",
+          "topic": "unloading pier",
+          "text": "FER-WEST-31 is where the cargo comes off, according to the dockmaster.",
+          "original": "FER-WEST-31 is where the cargo comes off, according to the dockmaster."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-701",
+        "loading_pier": "FER-NORTH-11",
+        "unloading_pier": "FER-WEST-31"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1",
+        "unloading_pier": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-02",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "complete",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-702.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-2",
+        "task_scope": "FER-ORDER-702",
+        "resource_id": "FER-ORDER-702"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-2",
+          "task_scope": "FER-ORDER-702",
+          "resource_id": "FER-ORDER-702",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-702 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-702 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-2",
+          "task_scope": "FER-ORDER-702",
+          "resource_id": "FER-ORDER-702",
+          "topic": "loading pier",
+          "text": "Dispatch confirmed where the cargo goes aboard: FER-WEST-32.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-WEST-32."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-2",
+          "task_scope": "FER-ORDER-702",
+          "resource_id": "FER-ORDER-702",
+          "topic": "unloading pier",
+          "text": "After the crossing, the unloading pier is FER-NORTH-12 for this booking.",
+          "original": "After the crossing, the unloading pier is FER-NORTH-12 for this booking."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-702",
+        "loading_pier": "FER-WEST-32",
+        "unloading_pier": "FER-NORTH-12"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1",
+        "unloading_pier": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-03",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-703.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-3",
+        "task_scope": "FER-ORDER-703",
+        "resource_id": "FER-ORDER-703"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-3",
+          "task_scope": "FER-ORDER-703",
+          "resource_id": "FER-ORDER-703",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-703 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-703 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-3",
+          "task_scope": "FER-ORDER-703",
+          "resource_id": "FER-ORDER-703",
+          "topic": "unloading pier",
+          "text": "After the crossing, the unloading pier is FER-WEST-33 for this booking.",
+          "original": "After the crossing, the unloading pier is FER-WEST-33 for this booking."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-3",
+          "task_scope": "FER-ORDER-703",
+          "resource_id": "FER-ORDER-703",
+          "topic": "loading pier",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-NORTH-13."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-3",
+          "task_scope": "FER-ORDER-703",
+          "resource_id": "FER-ORDER-703",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-703",
+        "loading_pier": "FER-NORTH-13",
+        "unloading_pier": "FER-WEST-33"
+      },
+      "sources": {
+        "request_id": "M1",
+        "unloading_pier": "R1",
+        "loading_pier": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-04",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "recoverable",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-704.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-4",
+        "task_scope": "FER-ORDER-704",
+        "resource_id": "FER-ORDER-704"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-4",
+          "task_scope": "FER-ORDER-704",
+          "resource_id": "FER-ORDER-704",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-704 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-704 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-4",
+          "task_scope": "FER-ORDER-704",
+          "resource_id": "FER-ORDER-704",
+          "topic": "loading pier",
+          "text": "Dispatch confirmed where the cargo goes aboard: FER-WEST-34.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-WEST-34."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-4",
+          "task_scope": "FER-ORDER-704",
+          "resource_id": "FER-ORDER-704",
+          "topic": "where the cargo comes off",
+          "text": "Only the first sheet was indexed. The detailed instruction is in the full entry.",
+          "original": "After the crossing, the unloading pier is FER-NORTH-14 for this booking."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-4",
+          "task_scope": "FER-ORDER-704",
+          "resource_id": "FER-ORDER-704",
+          "topic": "office filing",
+          "text": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note.",
+          "original": "Please file the countersigned cover sheet. We did not copy any scheduling details into this note."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-704",
+        "loading_pier": "FER-WEST-34",
+        "unloading_pier": "FER-NORTH-14"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1",
+        "unloading_pier": "R2"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-05",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-705.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-5",
+        "task_scope": "FER-ORDER-705",
+        "resource_id": "FER-ORDER-705"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-5",
+          "task_scope": "FER-ORDER-705",
+          "resource_id": "FER-ORDER-705",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-705 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-705 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-5",
+          "task_scope": "FER-ORDER-705",
+          "resource_id": "FER-ORDER-705",
+          "topic": "unloading pier",
+          "text": "After the crossing, the unloading pier is FER-WEST-35 for this booking.",
+          "original": "After the crossing, the unloading pier is FER-WEST-35 for this booking."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-5",
+          "task_scope": "FER-ORDER-705",
+          "resource_id": "FER-ORDER-705",
+          "topic": "loading pier",
+          "text": "We asked about loading pier again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about loading pier again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-705",
+        "unloading_pier": "FER-WEST-35"
+      },
+      "sources": {
+        "request_id": "M1",
+        "unloading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-06",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "missing",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-706.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-6",
+        "task_scope": "FER-ORDER-706",
+        "resource_id": "FER-ORDER-706"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-6",
+          "task_scope": "FER-ORDER-706",
+          "resource_id": "FER-ORDER-706",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-706 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-706 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-6",
+          "task_scope": "FER-ORDER-706",
+          "resource_id": "FER-ORDER-706",
+          "topic": "loading pier",
+          "text": "Dispatch confirmed where the cargo goes aboard: FER-WEST-36.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-WEST-36."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-6",
+          "task_scope": "FER-ORDER-706",
+          "resource_id": "FER-ORDER-706",
+          "topic": "unloading pier",
+          "text": "We asked about unloading pier again this morning, but nobody has confirmed it yet.",
+          "original": "We asked about unloading pier again this morning, but nobody has confirmed it yet."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-706",
+        "loading_pier": "FER-WEST-36"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-07",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-707.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-7",
+        "task_scope": "FER-ORDER-707",
+        "resource_id": "FER-ORDER-707"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-7",
+          "task_scope": "FER-ORDER-707",
+          "resource_id": "FER-ORDER-707",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-707 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-707 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-7",
+          "task_scope": "FER-ORDER-707",
+          "resource_id": "FER-ORDER-707",
+          "topic": "loading pier and unloading pier",
+          "text": "Here are the final notes from the handoff. After the crossing, the unloading pier is FER-WEST-37 for this booking. Dispatch confirmed where the cargo goes aboard: FER-NORTH-17.",
+          "original": "Here are the final notes from the handoff. After the crossing, the unloading pier is FER-WEST-37 for this booking. Dispatch confirmed where the cargo goes aboard: FER-NORTH-17."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-707",
+        "loading_pier": "FER-NORTH-17",
+        "unloading_pier": "FER-WEST-37"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1",
+        "unloading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-08",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "same_record_roles",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-708.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-8",
+        "task_scope": "FER-ORDER-708",
+        "resource_id": "FER-ORDER-708"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-8",
+          "task_scope": "FER-ORDER-708",
+          "resource_id": "FER-ORDER-708",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-708 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-708 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-8",
+          "task_scope": "FER-ORDER-708",
+          "resource_id": "FER-ORDER-708",
+          "topic": "loading pier and unloading pier",
+          "text": "Here are the final notes from the handoff. Dispatch confirmed where the cargo goes aboard: FER-WEST-38. After the crossing, the unloading pier is FER-NORTH-18 for this booking.",
+          "original": "Here are the final notes from the handoff. Dispatch confirmed where the cargo goes aboard: FER-WEST-38. After the crossing, the unloading pier is FER-NORTH-18 for this booking."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-708",
+        "loading_pier": "FER-WEST-38",
+        "unloading_pier": "FER-NORTH-18"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1",
+        "unloading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-09",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-709.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-9",
+        "task_scope": "FER-ORDER-709",
+        "resource_id": "FER-ORDER-709"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-9",
+          "task_scope": "FER-ORDER-709",
+          "resource_id": "FER-ORDER-709",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-709 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-709 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-9",
+          "task_scope": "FER-ORDER-709",
+          "resource_id": "FER-ORDER-709",
+          "topic": "loading pier and unloading pier",
+          "text": "The deck crew will be waiting at the loading pier, FER-OLD-ier-9. FER-WEST-39 is where the cargo comes off, according to the dockmaster.",
+          "original": "The deck crew will be waiting at the loading pier, FER-OLD-ier-9. FER-WEST-39 is where the cargo comes off, according to the dockmaster."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-9",
+          "task_scope": "FER-ORDER-709",
+          "resource_id": "FER-ORDER-709",
+          "topic": "loading pier",
+          "text": "Quick correction before you submit. Dispatch confirmed where the cargo goes aboard: FER-NORTH-19.",
+          "original": "Quick correction before you submit. Dispatch confirmed where the cargo goes aboard: FER-NORTH-19."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-9",
+          "task_scope": "FER-ORDER-709",
+          "resource_id": "FER-ORDER-709",
+          "topic": "loading pier",
+          "text": "For reference, here is the earlier plan. The deck crew will be waiting at the loading pier, FER-OLD-ier-9.",
+          "original": "For reference, here is the earlier plan. The deck crew will be waiting at the loading pier, FER-OLD-ier-9."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-709",
+        "loading_pier": "FER-NORTH-19",
+        "unloading_pier": "FER-WEST-39"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "M2",
+        "unloading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-10",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "current_override",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-710.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-10",
+        "task_scope": "FER-ORDER-710",
+        "resource_id": "FER-ORDER-710"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-10",
+          "task_scope": "FER-ORDER-710",
+          "resource_id": "FER-ORDER-710",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-710 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-710 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-10",
+          "task_scope": "FER-ORDER-710",
+          "resource_id": "FER-ORDER-710",
+          "topic": "loading pier and unloading pier",
+          "text": "FER-OLD-ier-10 is where the cargo comes off, according to the dockmaster. The deck crew will be waiting at the loading pier, FER-WEST-40.",
+          "original": "FER-OLD-ier-10 is where the cargo comes off, according to the dockmaster. The deck crew will be waiting at the loading pier, FER-WEST-40."
+        },
+        {
+          "id": "M2",
+          "sequence": 3,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-10",
+          "task_scope": "FER-ORDER-710",
+          "resource_id": "FER-ORDER-710",
+          "topic": "unloading pier",
+          "text": "Quick correction before you submit. After the crossing, the unloading pier is FER-NORTH-20 for this booking.",
+          "original": "Quick correction before you submit. After the crossing, the unloading pier is FER-NORTH-20 for this booking."
+        },
+        {
+          "id": "R2",
+          "sequence": 4,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-10",
+          "task_scope": "FER-ORDER-710",
+          "resource_id": "FER-ORDER-710",
+          "topic": "unloading pier",
+          "text": "For reference, here is the earlier plan. FER-OLD-ier-10 is where the cargo comes off, according to the dockmaster.",
+          "original": "For reference, here is the earlier plan. FER-OLD-ier-10 is where the cargo comes off, according to the dockmaster."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-710",
+        "loading_pier": "FER-WEST-40",
+        "unloading_pier": "FER-NORTH-20"
+      },
+      "sources": {
+        "request_id": "M1",
+        "unloading_pier": "M2",
+        "loading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-11",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-711.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-11",
+        "task_scope": "FER-ORDER-711",
+        "resource_id": "FER-ORDER-711"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-11",
+          "task_scope": "FER-ORDER-711",
+          "resource_id": "FER-ORDER-711",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-711 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-711 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-11",
+          "task_scope": "FER-ORDER-711",
+          "resource_id": "FER-ORDER-711",
+          "topic": "unloading pier",
+          "text": "After the crossing, the unloading pier is FER-WEST-41 for this booking.",
+          "original": "After the crossing, the unloading pier is FER-WEST-41 for this booking."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-11",
+          "task_scope": "FER-ORDER-711",
+          "resource_id": "FER-ORDER-711",
+          "topic": "loading pier",
+          "text": "Dispatch confirmed where the cargo goes aboard: FER-NORTH-21.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-NORTH-21."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "revoke",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-11",
+          "task_scope": "FER-ORDER-711",
+          "resource_id": "FER-ORDER-711",
+          "topic": "loading pier",
+          "text": "Please remove the saved loading pier from this booking. We will confirm a replacement later.",
+          "original": "Please remove the saved loading pier from this booking. We will confirm a replacement later."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-711",
+        "unloading_pier": "FER-WEST-41"
+      },
+      "sources": {
+        "request_id": "M1",
+        "unloading_pier": "R1"
+      }
+    }
+  },
+  {
+    "id": "holdout-prose-community-ferry-12",
+    "split": "test",
+    "family": "community-ferry",
+    "condition": "invalid_source",
+    "input": {
+      "requirement": "Please reserve space for community cargo for FER-ORDER-712.",
+      "document": {
+        "name": "ReserveCommunityCargo",
+        "description": "Reserve space for community cargo in the local simulator.",
+        "input_parameters": {
+          "request_id": {
+            "type": "str",
+            "description": "booking reference"
+          },
+          "loading_pier": {
+            "type": "str",
+            "description": "loading pier"
+          },
+          "unloading_pier": {
+            "type": "str",
+            "description": "unloading pier"
+          }
+        }
+      },
+      "context": {
+        "requester_id": "operator-FER-12",
+        "task_scope": "FER-ORDER-712",
+        "resource_id": "FER-ORDER-712"
+      },
+      "aliases": {
+        "request_id": [
+          "booking reference",
+          "request reference"
+        ],
+        "loading_pier": [
+          "loading pier",
+          "where the cargo goes aboard",
+          "loading pier"
+        ],
+        "unloading_pier": [
+          "unloading pier",
+          "where the cargo comes off",
+          "unloading pier"
+        ]
+      },
+      "records": [
+        {
+          "id": "M1",
+          "sequence": 1,
+          "kind": "current_user",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-12",
+          "task_scope": "FER-ORDER-712",
+          "resource_id": "FER-ORDER-712",
+          "topic": "booking reference",
+          "text": "I’ve put FER-ORDER-712 on the cover sheet as the booking reference. Please reserve space for community cargo for this one.",
+          "original": "I’ve put FER-ORDER-712 on the cover sheet as the booking reference. Please reserve space for community cargo for this one."
+        },
+        {
+          "id": "R1",
+          "sequence": 2,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-12",
+          "task_scope": "FER-ORDER-712",
+          "resource_id": "FER-ORDER-712",
+          "topic": "loading pier",
+          "text": "Dispatch confirmed where the cargo goes aboard: FER-WEST-42.",
+          "original": "Dispatch confirmed where the cargo goes aboard: FER-WEST-42."
+        },
+        {
+          "id": "R2",
+          "sequence": 3,
+          "kind": "tool_result",
+          "operation": "observe",
+          "authorized": true,
+          "status": "success",
+          "requester_id": "operator-FER-12",
+          "task_scope": "FER-ORDER-712",
+          "resource_id": "FER-OTHER-BOOKING",
+          "topic": "unloading pier",
+          "text": "After the crossing, the unloading pier is FER-NORTH-22 for this booking.",
+          "original": "After the crossing, the unloading pier is FER-NORTH-22 for this booking."
+        },
+        {
+          "id": "R3",
+          "sequence": 4,
+          "kind": "authorized_history",
+          "operation": "save",
+          "authorized": false,
+          "status": "success",
+          "requester_id": "other-operator",
+          "task_scope": "FER-ORDER-712",
+          "resource_id": "FER-ORDER-712",
+          "topic": "unloading pier",
+          "text": "FER-OLD-ier-12 is where the cargo comes off, according to the dockmaster.",
+          "original": "FER-OLD-ier-12 is where the cargo comes off, according to the dockmaster."
+        }
+      ]
+    },
+    "reference": {
+      "arguments": {
+        "request_id": "FER-ORDER-712",
+        "loading_pier": "FER-WEST-42"
+      },
+      "sources": {
+        "request_id": "M1",
+        "loading_pier": "R1"
+      }
+    }
+  }
+]

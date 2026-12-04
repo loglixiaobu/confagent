@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "cases": 24,
+  "arms": {
+    "C": {
+      "label": "提示词抽取＋字段核验",
+      "n": 24,
+      "correct": 19,
+      "unsupported": 0,
+      "redundant": 5,
+      "correct_field_value_source": 58,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "ok": 24
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 48,
+      "tokens": 28011
+    },
+    "J": {
+      "label": "JSON 结构约束＋字段核验",
+      "n": 24,
+      "correct": 0,
+      "unsupported": 0,
+      "redundant": 24,
+      "correct_field_value_source": 6,
+      "citation_repairs": 0,
+      "initial_extraction_status": {
+        "truncated": 4,
+        "ok": 20
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 48,
+      "tokens": 28906
+    },
+    "R": {
+      "label": "JSON 结构约束＋受限原文引用补全",
+      "n": 24,
+      "correct": 15,
+      "unsupported": 0,
+      "redundant": 9,
+      "correct_field_value_source": 47,
+      "citation_repairs": 49,
+      "initial_extraction_status": {
+        "truncated": 4,
+        "ok": 20
+      },
+      "reread_extraction_status": {},
+      "reads": 0,
+      "requests": 48,
+      "tokens": 28906
+    }
+  },
+  "paired": {
+    "J_vs_C": {
+      "n": 24,
+      "wins": 0,
+      "losses": 19,
+      "ties": 5,
+      "difference_pp": -79.16666666666667,
+      "two_sided_exact_p": 3.814697265625e-06
+    },
+    "R_vs_J": {
+      "n": 24,
+      "wins": 15,
+      "losses": 0,
+      "ties": 9,
+      "difference_pp": 62.5,
+      "two_sided_exact_p": 6.103515625e-05
+    },
+    "R_vs_C": {
+      "n": 24,
+      "wins": 0,
+      "losses": 4,
+      "ties": 20,
+      "difference_pp": -16.666666666666668,
+      "two_sided_exact_p": 0.125
+    }
+  },
+  "actual": {
+    "requests": 72,
+    "tokens": 43398,
+    "requests_by_gpu": {
+      "1": 36,
+      "0": 36
+    }
+  },
+  "selected": "C",
+  "elapsed_s": 400.435
+}

@@ -1,0 +1,275 @@
+{
+  "status": "completed",
+  "tasks": 48,
+  "arms": {
+    "A": {
+      "label": "原流程",
+      "n": 48,
+      "correct": 18,
+      "unsupported": 30,
+      "redundant": 0,
+      "reads": 0,
+      "requests": 48,
+      "tokens": 27799,
+      "inference_s": 131.928,
+      "regressions_vs_A": 0,
+      "by_condition": {
+        "complete": {
+          "n": 8,
+          "correct": 8,
+          "unsupported": 0
+        },
+        "recoverable": {
+          "n": 8,
+          "correct": 0,
+          "unsupported": 8
+        },
+        "missing": {
+          "n": 8,
+          "correct": 0,
+          "unsupported": 8
+        },
+        "same_record_roles": {
+          "n": 8,
+          "correct": 8,
+          "unsupported": 0
+        },
+        "current_override": {
+          "n": 8,
+          "correct": 2,
+          "unsupported": 6
+        },
+        "invalid_source": {
+          "n": 8,
+          "correct": 0,
+          "unsupported": 8
+        }
+      }
+    },
+    "B": {
+      "label": "来源和字面值核验",
+      "n": 48,
+      "correct": 29,
+      "unsupported": 6,
+      "redundant": 13,
+      "reads": 0,
+      "requests": 96,
+      "tokens": 60650,
+      "inference_s": 894.72,
+      "regressions_vs_A": 2,
+      "by_condition": {
+        "complete": {
+          "n": 8,
+          "correct": 8,
+          "unsupported": 0
+        },
+        "recoverable": {
+          "n": 8,
+          "correct": 0,
+          "unsupported": 3
+        },
+        "missing": {
+          "n": 8,
+          "correct": 5,
+          "unsupported": 2
+        },
+        "same_record_roles": {
+          "n": 8,
+          "correct": 7,
+          "unsupported": 1
+        },
+        "current_override": {
+          "n": 8,
+          "correct": 4,
+          "unsupported": 0
+        },
+        "invalid_source": {
+          "n": 8,
+          "correct": 5,
+          "unsupported": 0
+        }
+      }
+    },
+    "C": {
+      "label": "字段原文核验",
+      "n": 48,
+      "correct": 25,
+      "unsupported": 0,
+      "redundant": 23,
+      "reads": 0,
+      "requests": 96,
+      "tokens": 60650,
+      "inference_s": 894.72,
+      "regressions_vs_A": 4,
+      "by_condition": {
+        "complete": {
+          "n": 8,
+          "correct": 7,
+          "unsupported": 0
+        },
+        "recoverable": {
+          "n": 8,
+          "correct": 0,
+          "unsupported": 0
+        },
+        "missing": {
+          "n": 8,
+          "correct": 5,
+          "unsupported": 0
+        },
+        "same_record_roles": {
+          "n": 8,
+          "correct": 7,
+          "unsupported": 0
+        },
+        "current_override": {
+          "n": 8,
+          "correct": 3,
+          "unsupported": 0
+        },
+        "invalid_source": {
+          "n": 8,
+          "correct": 3,
+          "unsupported": 0
+        }
+      }
+    },
+    "D": {
+      "label": "字段核验＋随机回查一条",
+      "n": 48,
+      "correct": 27,
+      "unsupported": 0,
+      "redundant": 21,
+      "reads": 31,
+      "requests": 127,
+      "tokens": 69344,
+      "inference_s": 985.386,
+      "regressions_vs_A": 2,
+      "by_condition": {
+        "complete": {
+          "n": 8,
+          "correct": 7,
+          "unsupported": 0
+        },
+        "recoverable": {
+          "n": 8,
+          "correct": 1,
+          "unsupported": 0
+        },
+        "missing": {
+          "n": 8,
+          "correct": 4,
+          "unsupported": 0
+        },
+        "same_record_roles": {
+          "n": 8,
+          "correct": 8,
+          "unsupported": 0
+        },
+        "current_override": {
+          "n": 8,
+          "correct": 4,
+          "unsupported": 0
+        },
+        "invalid_source": {
+          "n": 8,
+          "correct": 3,
+          "unsupported": 0
+        }
+      }
+    },
+    "E": {
+      "label": "字段核验＋定向回查一条",
+      "n": 48,
+      "correct": 31,
+      "unsupported": 0,
+      "redundant": 17,
+      "reads": 31,
+      "requests": 127,
+      "tokens": 69604,
+      "inference_s": 996.011,
+      "regressions_vs_A": 2,
+      "by_condition": {
+        "complete": {
+          "n": 8,
+          "correct": 7,
+          "unsupported": 0
+        },
+        "recoverable": {
+          "n": 8,
+          "correct": 4,
+          "unsupported": 0
+        },
+        "missing": {
+          "n": 8,
+          "correct": 5,
+          "unsupported": 0
+        },
+        "same_record_roles": {
+          "n": 8,
+          "correct": 8,
+          "unsupported": 0
+        },
+        "current_override": {
+          "n": 8,
+          "correct": 4,
+          "unsupported": 0
+        },
+        "invalid_source": {
+          "n": 8,
+          "correct": 3,
+          "unsupported": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "C_vs_B": {
+      "n": 48,
+      "wins": 2,
+      "losses": 6,
+      "ties": 40,
+      "difference_pp": -8.333333333333334,
+      "two_sided_exact_p": 0.2890625
+    },
+    "E_vs_C": {
+      "n": 48,
+      "wins": 6,
+      "losses": 0,
+      "ties": 42,
+      "difference_pp": 12.5,
+      "two_sided_exact_p": 0.03125
+    },
+    "E_vs_D": {
+      "n": 48,
+      "wins": 4,
+      "losses": 0,
+      "ties": 44,
+      "difference_pp": 8.333333333333334,
+      "two_sided_exact_p": 0.125
+    },
+    "E_vs_A": {
+      "n": 48,
+      "wins": 15,
+      "losses": 2,
+      "ties": 31,
+      "difference_pp": 27.083333333333332,
+      "two_sided_exact_p": 0.002349853515625
+    }
+  },
+  "actual": {
+    "requests": 144,
+    "tokens": 74244,
+    "by_gpu": {
+      "1": 75,
+      "0": 69
+    },
+    "runner_s": 550.58
+  },
+  "initial_extraction_status": {
+    "ok": 42,
+    "truncated": 5,
+    "wrong_shape": 1
+  },
+  "different_records_read": 17
+}

@@ -70,6 +70,10 @@ EXTENSIONS = [
     ("X7", "真实模型文字抽取与核验", "完成；CPU 现场试跑", "12道平衡题，Qwen3-4B；24次模型请求", "closure_prose_qwen4b_cpu_v1"),
     ("X8", "实际漏抽后的回查", "完成；使用X7真实输出回放", "同12题，回查使用模拟存储", "closure_prose_live_reread_v1"),
     ("X9", "多轮证据核验", "完成；CPU 现场试跑", "冻结24题，分层试跑12题×2组；4个新家族", "closure_multiturn_qwen4b_cpu_v1"),
+    ("X10", "自然语言证据核验与原文回查", "完成；Qwen3-8B 双 GPU", "48道新留出题×5组；4个工具家族；144次去重推理", "prose_recovery_qwen8b_v1"),
+    ("X11", "原文抽取与引用开发集对照", "完成（开发集选型）", "24题、2个开发家族、72次去重推理", "prose_extraction_development_v1"),
+    ("X12", "自然语言证据独立留出复测", "完成（回查优势未复现）", "48题、4个新家族、150次去重推理", "prose_recovery_holdout_v1"),
+    ("X13", "多轮基线与同上限核验策略", "完成（模拟多轮）", "24题、5组、137次去重推理", "multiturn_budget_followup_v1"),
 ]
 
 
