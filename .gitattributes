@@ -3,3 +3,8 @@
 *.png binary
 *.svg whitespace=-blank-at-eol
 *.csv whitespace=cr-at-eol
+
+# Generated per-case and model-response snapshots for X10.
+outputs/prose_recovery_qwen8b_v1/cases.json linguist-generated=true
+outputs/prose_recovery_qwen8b_v1/responses.jsonl linguist-generated=true
+outputs/prose_recovery_qwen8b_v1/results.json linguist-generated=true

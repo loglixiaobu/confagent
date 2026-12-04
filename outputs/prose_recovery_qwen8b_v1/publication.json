@@ -1,0 +1,41 @@
+{
+  "experiment": "original-prose-reread-v1",
+  "run_date": "2026-12-04",
+  "model": "Qwen/Qwen3-8B",
+  "source_protocol_sha256": "ab1a748b551940580807422cd6246af24bdfbe294f72da5d7091dcdb8c0e4215",
+  "redactions": [
+    "machine-local model path",
+    "duplicate request bodies",
+    "duplicate decoded response text"
+  ],
+  "files": {
+    "cases.json": {
+      "bytes": 170596,
+      "sha256": "5dd2e7e9bd87f4d4297ad462ee1480185facd6f01405af222d06ab8deafe0885"
+    },
+    "results.json": {
+      "bytes": 340772,
+      "sha256": "fbdd9bfd64fee7658be5c89ac4a32b639c6367230f1330941231dcc5335c945c"
+    },
+    "case_metrics.csv": {
+      "bytes": 29963,
+      "sha256": "5cfebf2e0dfbbbee337b9096655ead1197cbac0e2dbc8624575d1558c842e495"
+    },
+    "summary.json": {
+      "bytes": 5683,
+      "sha256": "5a639ea4384fbd359c201bd43c105597055990a45c07c4c461b614227db702dc"
+    },
+    "protocol.json": {
+      "bytes": 3735,
+      "sha256": "d1c6a71a1c382a0398f139951011138a380af1e7199cc939c54442d3a78351ae"
+    },
+    "responses.jsonl": {
+      "bytes": 135434,
+      "sha256": "3b33700d18f0d365ff2b33981b3927a20aa19104789b38ba9f62b74b4652e074"
+    },
+    "model-sha256.txt": {
+      "bytes": 495,
+      "sha256": "8f51132290852a4ab4070da7e075f9a6e14f2e14553663e25211fdd99c170222"
+    }
+  }
+}
