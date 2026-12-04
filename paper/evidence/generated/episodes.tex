@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Policy & Complete & Unsupported & Checks & Lookups & Repeat calls & Requests & Tokens \\
+\midrule
+Direct & 11/24 & 8/24 & 0 & 40 & 23 & 94 & 76,176 \\
+Check every call & 19/24 & 0/24 & 52 & 24 & 0 & 62 & 47,892 \\
+\midrule
+Random & 15/24 & 5/24 & 21 & 27 & 6 & 77 & 63,484 \\
+Fixed rules & 18/24 & 2/24 & 20 & 24 & 2 & 66 & 52,112 \\
+Token confidence & 13/24 & 5/24 & 20 & 32 & 10 & 85 & 70,466 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,147 @@
+\section{Results}
+\label{sec:results}
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{generated/prose-transfer.pdf}
+  \caption{Single-step outcomes on two disjoint sets of 48 cases. Each point
+  counts cases. Higher is better in (a), lower in (b). The source-only check
+  ran in X10. The random and targeted policies each read 31 records in X10 and
+  40 in X12. The X12 field check also served as the selected extractor baseline.}
+  \label{fig:transfer}
+\end{figure*}
+
+\subsection{Verification and rereading on prose}
+In X10, adding a field check to the source check reduced unsupported calls
+from 6 to 0 but also reduced correct next actions from 29 to 25
+(Figure~\ref{fig:transfer}). The stricter check increased cases with a
+redundant question from 13 to 23. A verifier can therefore prevent a wrong
+write while making the user repeat information that the agent could have
+recovered.
+
+Random and targeted rereading differed in their choice of record on 17 cases.
+The targeted policy gained four correct decisions over random selection and
+lost none ($+8.3$ percentage points, $p=0.125$). On the eight cases where a
+preview omitted a recoverable value, targeted selection succeeded on four and
+random selection on one. Six of the 31 targeted rereads produced invalid JSON.
+
+One costume-fitting case illustrates when a title helps. Both policies needed
+the wardrobe counter. The random read returned an administrative confirmation
+and the agent asked for the counter. The targeted read returned a pickup note
+that explicitly named \texttt{FIT-24A}. Combining that value with the suite
+already in the preview produced the correct booking.
+
+\begin{table}[ht]
+  \centering\small
+  \setlength{\tabcolsep}{3pt}
+  \input{generated/development}
+  \caption{X11 development results. Parsed, correct, and redundant re-asks
+  count cases out of 24. Repairs count individual quotations. All three
+  extractors had zero unsupported calls.}
+  \label{tab:dev}
+\end{table}
+
+\paragraph{Extractor selection.}
+The prompt-only extractor produced 19 correct actions in 24 development
+cases (Table~\ref{tab:dev}). The schema-constrained extractor produced
+20 parseable responses and four truncations. None of its 24 final actions
+was correct. Replacing 49 citations recovered 15 correct actions from the
+same outputs. A post-hoc check found 44 quotations with surrounding
+whitespace. Trimming the whitespace restored 18 clause matches but recovered
+zero correct actions for J. The predeclared selection rule retained C.
+
+\paragraph{Independent replication.}
+X12 changed the record wording and tools. Targeted and random selection read
+different records on 14 cases, yet both succeeded on exactly the same six
+cases (12.5\%). Their success counts by family matched at 1/12 for library
+transfers, 2/12 for radio, 1/12 for print workshops, and 2/12 for ferries.
+Direct dispatch scored 24/48 and made 24 unsupported calls. The field check
+alone scored 2/48, made eight unsupported calls, and redundantly asked for
+known fields in 38 cases. Targeted rereading recovered four correct actions
+over the field check alone and introduced nine additional unsupported calls.
+
+\paragraph{What passed the check?}
+In a library-transfer case, the current user called the identifier
+\texttt{LIB-ORDER-708} the \emph{booking reference}. The targeted policy supplied
+\texttt{booking reference} as the value of \texttt{request\_id}. Both branch
+arguments were correct. The field label occurred in the authorized record and
+the clause mentioned the required role, so the quotation passed both checks.
+All 17 unsupported targeted calls in X12 exhibited at least one instance of
+this error. Fourteen of these cases also had an unsupported random-policy
+call. Matching the role and finding a literal in the same clause leaves the
+relation between that role and its value unresolved.
+
+\begin{table*}[t]
+  \centering\small
+  \input{generated/episodes}
+  \caption{X13 outcomes and resource use on the same 24 episodes. Unsupported
+  counts episodes with at least one unsupported dispatch. Checks and lookups
+  count actions. Repeat calls count uses of a tool name after its first use
+  in the episode. Requests and tokens are charged independently to each policy.
+  The bottom three rows share a one-check cap.}
+  \label{tab:episodes}
+\end{table*}
+
+\subsection{Multi-turn completion and verification cost}
+Checking every proposed single call increased completion from 11/24 (45.8\%)
+to 19/24 (79.2\%) on structured observations (Table~\ref{tab:episodes}).
+Eight episodes changed from failure to completion. Every episode completed
+under direct dispatch also completed with the guard.
+Episodes with an unsupported dispatch fell from eight to zero. The agent used
+52 checks and made 24 lookups, compared with 40 lookups under direct
+dispatch. The guard changed 17 proposals by repairing eight lookup keys and replacing
+nine premature writes with questions about missing fields. The model
+proposed unsupported writes in nine guarded episodes, and none reached the
+simulator. Five episodes still ended on a model stop before an accepted write.
+
+With one check available, fixed rules completed 18/24 episodes, random
+timing completed 15/24, and token confidence completed 13/24. Fixed rules
+gained three episodes over random timing and lost none ($p=0.25$,
+Table~\ref{tab:paired}). Fixed rules and confidence each spent 20 checks.
+The confidence policy used 70,466 tokens and repeated a tool name ten times,
+compared with 52,112 tokens and two repeats under fixed rules. The comparison therefore fixes the available budget, while realized costs
+depend on the sequence of actions and observations.
+
+\begin{table}[ht]
+  \centering\small
+  \setlength{\tabcolsep}{3pt}
+  \input{generated/paired}
+  \caption{Within-task comparisons. W, L, and T count wins, losses, and ties
+  for the first policy on correct action (X10/X12) or completion (X13).
+  Exact two-sided $p$-values are descriptive.}
+  \label{tab:paired}
+\end{table}
+
+\paragraph{Inference accounting.}
+Shared initial actions, identical rereads and matching multi-turn prompts
+were evaluated once per case and reused across arms. Across X10--X13 this
+required 503 physical model requests and 310,488 tokens
+(Table~\ref{tab:inference}). A policy's logical cost includes every request
+on its own execution path. Summing these policy costs would count shared
+work multiple times.
+
+\begin{table}[ht]
+  \centering\small
+  \input{generated/inference}
+  \caption{Physical inference after reuse across policies. X13 counts each
+  request once across its baseline and one-check phases. Tokens include
+  prompts and completions.}
+  \label{tab:inference}
+\end{table}
+
+\section*{Limitations}
+Each evaluation uses one model revision, greedy decoding, a small number of
+synthetic tool families, and a single seeded random policy. The prose splits
+share condition templates and use explicit record metadata, local reads and
+string-valued arguments. Family and wording change together in X12, so their
+individual effects cannot be estimated from these two test sets. The X12
+example identifies a concrete failure to bind labels to values. Any proposed
+repair requires a fresh held-out test. X13 supplies structured confirmed
+fields and scripted replies. Its gain applies to that setting, while the
+measured transfer of targeted rereading on prose remains inconclusive.
+
+\paragraph{Reproducibility.}
+The release includes the frozen task protocols, model responses, per-case
+decisions and scoring code. Both the single-step and multi-turn results can
+be replayed on CPU. The accompanying plotting script rebuilds all four
+tables and the figure from the published summaries. The \href{https://github.com/loglixiaobu/confagent/tree/9fadb30057288161a93d4b17350c009466630cbd}{ConfAgent
+experiment snapshot} contains the code and per-case data.
