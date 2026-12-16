@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plot digitizer workbench</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f7f8fa; --panel: #ffffff; --text: #1f2937; --muted: #6b7280; --border: #d1d5db; --accent: #2563eb; --accent-ink: #ffffff; --warn: #92400e; --warn-bg: #fffbeb; --code: #f3f4f6; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0f1115; --panel: #171a21; --text: #e5e7eb; --muted: #9ca3af; --border: #374151; --accent: #60a5fa; --accent-ink: #0b1220; --warn: #fcd34d; --warn-bg: #2b2412; --code: #111827; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; }
+    header { padding: 18px 24px 10px; border-bottom: 1px solid var(--border); background: var(--panel); }
+    h1 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.01em; }
+    header p { margin: 0; color: var(--muted); }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 18px; padding: 18px 24px 40px; max-width: 1500px; margin: 0 auto; }
+    @media (max-width: 980px) { main { grid-template-columns: 1fr; } }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .stage { min-width: 0; }
+    .stage .card { padding: 10px; }
+    #canvas { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: contain; background: repeating-conic-gradient(#e5e7eb 0 25%, #f9fafb 0 50%) 0 0 / 20px 20px; border-radius: 8px; cursor: crosshair; touch-action: none; }
+    .hint { min-height: 21px; margin: 8px 4px 0; color: var(--muted); }
+    .side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    h2 { margin: 0 0 8px; font-size: 14px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); }
+    input, select { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 7px; padding: 5px 7px; min-width: 0; }
+    input[type="color"] { padding: 2px; width: 44px; height: 32px; }
+    input[type="range"] { padding: 0; }
+    button { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 5px 9px; cursor: pointer; }
+    button:hover:not(:disabled) { border-color: var(--accent); }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    button:disabled { opacity: 0.45; cursor: default; }
+    button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+    button.active { outline: 2px solid var(--accent); outline-offset: 1px; background: var(--code); }
+    .muted { color: var(--muted); }
+    code { background: var(--code); border-radius: 4px; padding: 1px 4px; font-size: 12px; }
+    .swatches { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .swatch { width: 24px; height: 24px; padding: 0; border-radius: 6px; border: 1px solid rgba(0,0,0,0.25); }
+    #warnings { color: var(--warn); background: var(--warn-bg); border-radius: 8px; padding: 7px 9px; margin-top: 8px; font-size: 12px; }
+    #warnings ul { margin: 0; padding-left: 18px; }
+    .table-wrap { max-height: 260px; overflow: auto; border: 1px solid var(--border); border-radius: 8px; margin-top: 8px; }
+    table { border-collapse: collapse; width: 100%; font-size: 12px; }
+    th, td { padding: 4px 6px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { position: sticky; top: 0; background: var(--panel); z-index: 1; }
+    td:first-child, th:first-child { text-align: left; }
+    tr { cursor: pointer; }
+    tr.selected { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+    .small { font-size: 12px; }
+    .footer-note { color: var(--muted); font-size: 12px; padding: 0 24px 24px; max-width: 1500px; margin: 0 auto; }
+    .pixel { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Plot digitizer workbench</h1>
+    <p>Calibrate a single-panel paper plot, extract one colored series, correct points, and export CSV with provenance. Runs locally in this browser tab.</p>
+  </header>
+  <main>
+    <section class="stage" aria-label="Plot image and extraction preview">
+      <div class="card">
+        <input id="file" type="file" accept="image/png,image/jpeg" aria-label="Choose a PNG or JPEG plot image">
+        <canvas id="canvas" width="900" height="560" aria-label="Plot image preview with calibration and extracted points"></canvas>
+        <p id="hint" class="hint" role="status"></p>
+      </div>
+      <div class="card" style="margin-top: 12px">
+        <div class="row" style="justify-content: space-between">
+          <h2 style="margin: 0">Extracted points</h2>
+          <div class="row" style="margin: 0">
+            <button id="undo" type="button">Undo</button>
+            <button id="deletePoint" type="button" disabled>Delete selected</button>
+            <button id="exportCsv" type="button" disabled>Export CSV</button>
+            <button id="exportJson" type="button" disabled>Export JSON</button>
+          </div>
+        </div>
+        <div id="stats" class="small" style="margin-top: 8px"><span class="muted">No extraction yet.</span></div>
+        <div id="warnings"><span class="muted">Warnings will appear here.</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>x</th><th>y</th><th>pixel x, y</th><th>confidence</th></tr></thead>
+            <tbody id="pointBody"></tbody>
+          </table>
+        </div>
+        <p id="tableNote" class="small muted" style="margin: 6px 0 0"></p>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="card" aria-labelledby="cal-title">
+        <h2 id="cal-title">1 · Calibrate axes</h2>
+        <p class="small muted" style="margin-top: 0">Pick three pixels, then enter the data value at each point. The origin is usually the bottom-left corner of the axes.</p>
+        <div class="row">
+          <button id="pickOrigin" type="button">Pick origin</button>
+          <span class="pixel" id="originPixel">not picked</span>
+        </div>
+        <div class="grid2">
+          <label>x at origin <input id="xOrigin" type="number" step="any" value="0"></label>
+          <label>x at x-point <input id="xPointValue" type="number" step="any" value="10"></label>
+        </div>
+        <div class="row">
+          <button id="pickX" type="button">Pick x-axis point</button>
+          <span class="pixel" id="xPixel">not picked</span>
+        </div>
+        <div class="row">
+          <label style="flex:1">x scale <select id="xScale"><option value="linear">linear</option><option value="log">log10</option></select></label>
+        </div>
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0">
+        <div class="grid2">
+          <label>y at origin <input id="yOrigin" type="number" step="any" value="0"></label>
+          <label>y at y-point <input id="yPointValue" type="number" step="any" value="10"></label>
+        </div>
+        <div class="row">
+          <button id="pickY" type="button">Pick y-axis point</button>
+          <span class="pixel" id="yPixel">not picked</span>
+        </div>
+        <div class="row">
+          <label style="flex:1">y scale <select id="yScale"><option value="linear">linear</option><option value="log">log10</option></select></label>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="series-title">
+        <h2 id="series-title">2 · Choose the series</h2>
+        <div class="row">
+          <label>Series color <input id="color" type="color" value="#d62728"></label>
+          <button id="pickColor" type="button">Pick from image</button>
+        </div>
+        <div class="swatches" id="swatches" aria-label="Dominant image colors"></div>
+        <label style="margin-top: 10px">Color tolerance <span id="toleranceValue">45</span> / 255
+          <input id="tolerance" type="range" min="5" max="160" step="1" value="45">
+        </label>
+        <div class="row" style="margin-top: 8px">
+          <button id="pickBackground" type="button">Pick background</button>
+          <button id="drawRoi" type="button">Draw ROI</button>
+          <button id="fullRoi" type="button">Full image</button>
+        </div>
+        <div class="grid2" style="margin-top: 6px">
+          <label>ROI x <input id="roiX" type="number" step="1"></label>
+          <label>ROI y <input id="roiY" type="number" step="1"></label>
+          <label>ROI width <input id="roiW" type="number" step="1"></label>
+          <label>ROI height <input id="roiH" type="number" step="1"></label>
+        </div>
+        <div class="row" style="margin-top: 8px">
+          <button id="applyRoi" type="button">Apply ROI</button>
+          <label style="flex:1">Extraction mode
+            <select id="mode"><option value="auto">auto</option><option value="line">line</option><option value="markers">markers</option></select>
+          </label>
+        </div>
+        <div class="row" style="margin-top: 10px">
+          <button id="extract" class="primary" type="button">Extract series</button>
+          <button id="addPoint" type="button">Add point</button>
+          <button id="editPoints" type="button">Edit points</button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="limits-title">
+        <h2 id="limits-title">Scope &amp; privacy</h2>
+        <p class="small muted" style="margin: 0">Single-panel 2-D Cartesian plots only. Linear or log10 axes. One solid-color or marker series per extraction. Multi-panel, polar, stacked, gradient, and error-bar-only figures are out of scope. Images and edits never leave this tab; export files are written by your browser.</p>
+      </section>
+    </aside>
+  </main>
+  <p class="footer-note">Tip: run extraction once, then use <strong>Edit points</strong> to drag a point, <strong>Add point</strong> to fill a gap, or select a table row and press Delete. Export includes the image SHA-256, calibration, color, tolerance, ROI, and per-point pixel uncertainty.</p>
+  <script>
+/*__CLIENT_JS__*/
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plot digitizer",
+    "description": "Digitize one colored series from a single-panel 2-D paper plot: click three axis calibration points, preview and correct extracted points, and export CSV with image hash, calibration, per-point uncertainty, and warnings. PNG/JPEG, linear or log10 axes, local-only; multi-panel, polar, stacked, gradient, and error-bar-only figures are out of scope."
+  }
+}

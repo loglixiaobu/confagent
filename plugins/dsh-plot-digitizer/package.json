@@ -1,0 +1,74 @@
+{
+  "name": "dsh-plot-digitizer",
+  "version": "0.1.0",
+  "description": "Agent-native local plot digitization for DeepSeek Harness: calibrate axes on a paper figure, extract a colored series, and export CSV with provenance.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "scripts",
+    "locale",
+    "docs",
+    "examples/workbench-screenshot.png",
+    "examples/demo-plot.png",
+    "icon.svg",
+    "cordis.patch.yml",
+    "screenshots.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "icon.svg",
+  "license": "MIT",
+  "author": "loglixiaobu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loglixiaobu/confagent.git",
+    "directory": "plugins/dsh-plot-digitizer"
+  },
+  "homepage": "https://github.com/loglixiaobu/confagent/tree/main/plugins/dsh-plot-digitizer#readme",
+  "bugs": {
+    "url": "https://github.com/loglixiaobu/confagent/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "plot-digitizer",
+    "paper-figures",
+    "data-extraction",
+    "research-tools"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "ui-test": "node scripts/ui-test.mjs",
+    "demo": "node scripts/make-demo.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  }
+}
